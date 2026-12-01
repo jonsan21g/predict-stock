@@ -24,8 +24,20 @@
     "history": []
   },
   "bot": {
-    "cash": 29482.659999999996,
-    "positions": [],
+    "cash": 22336.029999999995,
+    "positions": [
+      {
+        "ticker": "TSLA",
+        "shares": 17,
+        "avg_price": 420.39,
+        "cost_basis": 7146.63,
+        "opened_at": "2026-12-01 16:01 UTC",
+        "peak_price": 420.39,
+        "partial_harvested": false,
+        "trailing_stop": 409.88,
+        "sector": "MEGACAP_INFRASTRUCTURE"
+      }
+    ],
     "history": [
       {
         "id": "tx_b_1",
@@ -158,6 +170,17 @@
         "price": 339.67,
         "total_usd": 3057.03,
         "realized_pnl": 195.39
+      },
+      {
+        "id": "tx_b_13",
+        "time": "2026-12-01 16:01 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "TSLA",
+        "shares": 17,
+        "price": 420.39,
+        "total_usd": 7146.63,
+        "realized_pnl": 0.0
       }
     ],
     "decision_logs": [
@@ -2155,6 +2178,17 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-01 16:01 UTC",
+        "action": "BUY",
+        "ticker": "TSLA",
+        "shares": 17,
+        "price": 420.39,
+        "total_usd": 7146.63,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 95.0%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $7,146.63 (25% of cash) on high conviction.",
+        "composite_score": 100,
+        "wave_probability": 95.0
       }
     ],
     "quarantine": {
@@ -2162,6 +2196,6 @@
       "ONTO": "2026-11-26T14:35:55.077787+00:00",
       "CRWD": "2026-11-27T14:35:46.887331+00:00"
     },
-    "last_evaluated_at": "2026-12-01 15:01 UTC"
+    "last_evaluated_at": "2026-12-01 16:01 UTC"
   }
 }
