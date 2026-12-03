@@ -32,7 +32,7 @@
         "avg_price": 87.34,
         "cost_basis": 5502.42,
         "opened_at": "2026-12-03 16:49 UTC",
-        "peak_price": 87.67,
+        "peak_price": 88.02,
         "partial_harvested": false,
         "trailing_stop": 85.16,
         "sector": "CLOUD_SOFTWARE"
@@ -2305,6 +2305,6 @@
       "ONTO": "2026-11-26T14:35:55.077787+00:00",
       "CRWD": "2026-11-27T14:35:46.887331+00:00"
     },
-    "last_evaluated_at": "2026-12-03 18:01 UTC"
+    "last_evaluated_at": "2026-12-03 19:01 UTC"
   }
 }
