@@ -24,19 +24,8 @@
     "history": []
   },
   "bot": {
-    "cash": 16833.609999999993,
+    "cash": 18121.129999999994,
     "positions": [
-      {
-        "ticker": "TSLA",
-        "shares": 17,
-        "avg_price": 420.39,
-        "cost_basis": 7146.63,
-        "opened_at": "2026-12-01 16:01 UTC",
-        "peak_price": 429.48,
-        "partial_harvested": false,
-        "trailing_stop": 409.88,
-        "sector": "MEGACAP_INFRASTRUCTURE"
-      },
       {
         "ticker": "NOW",
         "shares": 63,
@@ -47,6 +36,17 @@
         "partial_harvested": false,
         "trailing_stop": 85.16,
         "sector": "CLOUD_SOFTWARE"
+      },
+      {
+        "ticker": "TSLA",
+        "shares": 14,
+        "avg_price": 428.38,
+        "cost_basis": 5997.32,
+        "opened_at": "2026-12-03 16:58 UTC",
+        "peak_price": 428.38,
+        "partial_harvested": false,
+        "trailing_stop": 417.67,
+        "sector": "MEGACAP_INFRASTRUCTURE"
       }
     ],
     "history": [
@@ -202,6 +202,28 @@
         "shares": 63,
         "price": 87.34,
         "total_usd": 5502.42,
+        "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_15",
+        "time": "2026-12-03 16:58 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "TSLA",
+        "shares": 17,
+        "price": 428.52,
+        "total_usd": 7284.84,
+        "realized_pnl": 138.21
+      },
+      {
+        "id": "tx_b_16",
+        "time": "2026-12-03 16:58 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "TSLA",
+        "shares": 14,
+        "price": 428.38,
+        "total_usd": 5997.32,
         "realized_pnl": 0.0
       }
     ],
@@ -2222,6 +2244,27 @@
         "rationale": "Day-1 Wave Ignition: REVERSAL_SNAPBACK with RVOL 1.00x and P(Wave) of 89.4%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $5,502.42 (25% of cash) on high conviction.",
         "composite_score": 100,
         "wave_probability": 89.4
+      },
+      {
+        "time": "2026-12-03 16:58 UTC",
+        "action": "SELL",
+        "ticker": "TSLA",
+        "shares": 17,
+        "price": 428.52,
+        "rationale": "48-Hour Momentum Stagnation Harvest (+1.9% gain after 48h). Recycled capital for fresh Day-1 wave ignition.",
+        "realized_pnl": 138.21,
+        "pnl_pct": 1.93
+      },
+      {
+        "time": "2026-12-03 16:58 UTC",
+        "action": "BUY",
+        "ticker": "TSLA",
+        "shares": 14,
+        "price": 428.38,
+        "total_usd": 5997.32,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 95.0%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $5,997.32 (25% of cash) on high conviction.",
+        "composite_score": 100,
+        "wave_probability": 95.0
       }
     ],
     "quarantine": {
@@ -2229,6 +2272,6 @@
       "ONTO": "2026-11-26T14:35:55.077787+00:00",
       "CRWD": "2026-11-27T14:35:46.887331+00:00"
     },
-    "last_evaluated_at": "2026-12-03 16:49 UTC"
+    "last_evaluated_at": "2026-12-03 16:58 UTC"
   }
 }
