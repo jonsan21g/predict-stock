@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 18121.129999999994,
+    "cash": 13629.169999999995,
     "positions": [
       {
         "ticker": "NOW",
@@ -32,7 +32,7 @@
         "avg_price": 87.34,
         "cost_basis": 5502.42,
         "opened_at": "2026-12-03 16:49 UTC",
-        "peak_price": 87.34,
+        "peak_price": 87.67,
         "partial_harvested": false,
         "trailing_stop": 85.16,
         "sector": "CLOUD_SOFTWARE"
@@ -46,6 +46,17 @@
         "peak_price": 429.23,
         "partial_harvested": false,
         "trailing_stop": 417.67,
+        "sector": "MEGACAP_INFRASTRUCTURE"
+      },
+      {
+        "ticker": "ANET",
+        "shares": 22,
+        "avg_price": 204.18,
+        "cost_basis": 4491.96,
+        "opened_at": "2026-12-03 18:01 UTC",
+        "peak_price": 204.18,
+        "partial_harvested": false,
+        "trailing_stop": 199.08,
         "sector": "MEGACAP_INFRASTRUCTURE"
       }
     ],
@@ -224,6 +235,17 @@
         "shares": 14,
         "price": 428.38,
         "total_usd": 5997.32,
+        "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_17",
+        "time": "2026-12-03 18:01 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "ANET",
+        "shares": 22,
+        "price": 204.18,
+        "total_usd": 4491.96,
         "realized_pnl": 0.0
       }
     ],
@@ -2265,6 +2287,17 @@
         "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 95.0%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $5,997.32 (25% of cash) on high conviction.",
         "composite_score": 100,
         "wave_probability": 95.0
+      },
+      {
+        "time": "2026-12-03 18:01 UTC",
+        "action": "BUY",
+        "ticker": "ANET",
+        "shares": 22,
+        "price": 204.18,
+        "total_usd": 4491.96,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 82.4%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $4,491.96 (25% of cash) on high conviction.",
+        "composite_score": 89,
+        "wave_probability": 82.4
       }
     ],
     "quarantine": {
@@ -2272,6 +2305,6 @@
       "ONTO": "2026-11-26T14:35:55.077787+00:00",
       "CRWD": "2026-11-27T14:35:46.887331+00:00"
     },
-    "last_evaluated_at": "2026-12-03 17:01 UTC"
+    "last_evaluated_at": "2026-12-03 18:01 UTC"
   }
 }
