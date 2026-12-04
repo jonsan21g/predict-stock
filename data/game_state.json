@@ -24,20 +24,8 @@
     "history": []
   },
   "bot": {
-    "cash": 23618.109999999993,
-    "positions": [
-      {
-        "ticker": "NOW",
-        "shares": 63,
-        "avg_price": 87.34,
-        "cost_basis": 5502.42,
-        "opened_at": "2026-12-03 16:49 UTC",
-        "peak_price": 89.21,
-        "partial_harvested": false,
-        "trailing_stop": 85.16,
-        "sector": "CLOUD_SOFTWARE"
-      }
-    ],
+    "cash": 28939.089999999993,
+    "positions": [],
     "history": [
       {
         "id": "tx_b_1",
@@ -247,6 +235,17 @@
         "price": 191.46,
         "total_usd": 4212.12,
         "realized_pnl": -279.84
+      },
+      {
+        "id": "tx_b_20",
+        "time": "2026-12-04 21:05 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "NOW",
+        "shares": 63,
+        "price": 84.46,
+        "total_usd": 5320.98,
+        "realized_pnl": -181.44
       }
     ],
     "decision_logs": [
@@ -2388,6 +2387,26 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-04 21:05 UTC",
+        "action": "SELL",
+        "ticker": "NOW",
+        "shares": 63,
+        "price": 84.46,
+        "rationale": "Stop Loss Triggered (-3.3% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -181.44,
+        "pnl_pct": -3.3
+      },
+      {
+        "time": "2026-12-04 21:05 UTC",
+        "action": "MACRO_HOLD",
+        "ticker": "QQQ",
+        "shares": 0,
+        "price": 0.0,
+        "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
+        "composite_score": 0,
+        "wave_probability": 0.0
       }
     ],
     "quarantine": {
@@ -2395,8 +2414,9 @@
       "ONTO": "2026-11-26T14:35:55.077787+00:00",
       "CRWD": "2026-11-27T14:35:46.887331+00:00",
       "TSLA": "2026-12-06T09:08:07.197523+00:00",
-      "ANET": "2026-12-06T09:08:07.431453+00:00"
+      "ANET": "2026-12-06T09:08:07.431453+00:00",
+      "NOW": "2026-12-06T21:05:49.195141+00:00"
     },
-    "last_evaluated_at": "2026-12-04 20:01 UTC"
+    "last_evaluated_at": "2026-12-04 21:05 UTC"
   }
 }
