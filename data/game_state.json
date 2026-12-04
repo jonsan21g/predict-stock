@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 13629.169999999995,
+    "cash": 23618.109999999993,
     "positions": [
       {
         "ticker": "NOW",
@@ -36,28 +36,6 @@
         "partial_harvested": false,
         "trailing_stop": 85.16,
         "sector": "CLOUD_SOFTWARE"
-      },
-      {
-        "ticker": "TSLA",
-        "shares": 14,
-        "avg_price": 428.38,
-        "cost_basis": 5997.32,
-        "opened_at": "2026-12-03 16:58 UTC",
-        "peak_price": 429.23,
-        "partial_harvested": false,
-        "trailing_stop": 417.67,
-        "sector": "MEGACAP_INFRASTRUCTURE"
-      },
-      {
-        "ticker": "ANET",
-        "shares": 22,
-        "avg_price": 204.18,
-        "cost_basis": 4491.96,
-        "opened_at": "2026-12-03 18:01 UTC",
-        "peak_price": 204.18,
-        "partial_harvested": false,
-        "trailing_stop": 199.08,
-        "sector": "MEGACAP_INFRASTRUCTURE"
       }
     ],
     "history": [
@@ -247,6 +225,28 @@
         "price": 204.18,
         "total_usd": 4491.96,
         "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_18",
+        "time": "2026-12-04 09:08 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "TSLA",
+        "shares": 14,
+        "price": 412.63,
+        "total_usd": 5776.82,
+        "realized_pnl": -220.5
+      },
+      {
+        "id": "tx_b_19",
+        "time": "2026-12-04 09:08 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "ANET",
+        "shares": 22,
+        "price": 191.46,
+        "total_usd": 4212.12,
+        "realized_pnl": -279.84
       }
     ],
     "decision_logs": [
@@ -2298,13 +2298,35 @@
         "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 82.4%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $4,491.96 (25% of cash) on high conviction.",
         "composite_score": 89,
         "wave_probability": 82.4
+      },
+      {
+        "time": "2026-12-04 09:08 UTC",
+        "action": "SELL",
+        "ticker": "TSLA",
+        "shares": 14,
+        "price": 412.63,
+        "rationale": "Stop Loss Triggered (-3.7% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -220.5,
+        "pnl_pct": -3.68
+      },
+      {
+        "time": "2026-12-04 09:08 UTC",
+        "action": "SELL",
+        "ticker": "ANET",
+        "shares": 22,
+        "price": 191.46,
+        "rationale": "Stop Loss Triggered (-6.2% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -279.84,
+        "pnl_pct": -6.23
       }
     ],
     "quarantine": {
       "ARM": "2026-11-19T17:01:34.067324+00:00",
       "ONTO": "2026-11-26T14:35:55.077787+00:00",
-      "CRWD": "2026-11-27T14:35:46.887331+00:00"
+      "CRWD": "2026-11-27T14:35:46.887331+00:00",
+      "TSLA": "2026-12-06T09:08:07.197523+00:00",
+      "ANET": "2026-12-06T09:08:07.431453+00:00"
     },
-    "last_evaluated_at": "2026-12-03 21:05 UTC"
+    "last_evaluated_at": "2026-12-04 09:08 UTC"
   }
 }
