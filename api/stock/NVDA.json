@@ -1,0 +1,833 @@
+{
+  "ticker": "NVDA",
+  "date": "2026-12-04",
+  "current_price": 138.81,
+  "change_pct": -7.81,
+  "is_ignition": false,
+  "ignition_type": "NONE",
+  "wave_probability": 39.7,
+  "composite_score": 36,
+  "rvol": 0.8969782522577217,
+  "crr": 0.49250619990655214,
+  "target_1": 143.67,
+  "target_2": 147.14,
+  "stop_loss": 135.34,
+  "smart_money": {
+    "politician_buy": false,
+    "jurisdiction_match": false,
+    "matched_committees": [],
+    "congress_score": 0,
+    "politicians": [],
+    "high_jurisdiction_buyers": [],
+    "congress_buy_count": 0,
+    "congress_sell_count": 0,
+    "congress_total_trades": 0,
+    "congress_trades": [],
+    "quiver_stock_url": "https://www.quiverquant.com/congresstrading/stock/NVDA",
+    "capitoltrades_url": "https://www.capitoltrades.com/issuers",
+    "house_disclosure_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+    "senate_disclosure_url": "https://efdsearch.senate.gov/search/",
+    "insider_buy": false,
+    "insider_cluster": false,
+    "insider_score": 0,
+    "total_buy_value_usd": 0,
+    "c_suite_buyers": [],
+    "insider_buy_count": 0,
+    "insider_sell_count": 3,
+    "net_shares": -1426460,
+    "unique_buyers": 0,
+    "recent_buys": [],
+    "recent_transactions": [
+      {
+        "date": "2026-11-19",
+        "insider": "TETER TIMOTHY S",
+        "position": "General Counsel",
+        "type": "SELL",
+        "shares": 30000,
+        "value_usd": 4542781.0,
+        "text": "Sale at price 146.03 - 157.49 per share."
+      },
+      {
+        "date": "2026-09-21",
+        "insider": "TETER TIMOTHY S",
+        "position": "General Counsel",
+        "type": "SELL",
+        "shares": 30460,
+        "value_usd": 6786533.0,
+        "text": "Sale at price 222.19 - 223.75 per share."
+      },
+      {
+        "date": "2026-09-18",
+        "insider": "STEVENS MARK A",
+        "position": "Director",
+        "type": "SELL",
+        "shares": 1366000,
+        "value_usd": 300147095.0,
+        "text": "Sale at price 219.72 - 220.42 per share."
+      },
+      {
+        "date": "2026-09-09",
+        "insider": "PARKER NICHOLAS P",
+        "position": "Officer",
+        "type": "GRANT",
+        "shares": 172507,
+        "value_usd": 0.0,
+        "text": "Stock Award(Grant) at price 0.00 per share."
+      },
+      {
+        "date": "2026-09-09",
+        "insider": "PARKER NICHOLAS P",
+        "position": "Officer",
+        "type": "GRANT",
+        "shares": 160418,
+        "value_usd": 0.0,
+        "text": "Stock Award(Grant) at price 0.00 per share."
+      }
+    ],
+    "openinsider_purchases_url": "http://openinsider.com/screener?s=NVDA&tc=P&xp=1",
+    "openinsider_all_url": "http://openinsider.com/screener?s=NVDA",
+    "sec_edgar_url": "https://www.sec.gov/edgar/browse/?CIK=NVDA",
+    "sentiment_label": "BULLISH",
+    "sentiment_score": 0.157,
+    "discussion_velocity": 0.0,
+    "viral_politician_buzz": true,
+    "is_pelosi_effect": false,
+    "retail_hype_score": 55,
+    "buzz_keywords": [
+      "congress"
+    ],
+    "social_volume": 40,
+    "pelosi_effect": {
+      "is_active": false,
+      "intensity": "MODERATE_INTEREST",
+      "hype_score": 55,
+      "primary_catalyst": "CAPITOL_HILL_DISCLOSURE",
+      "prominent_figures": [
+        "Corporate CEO / C-Suite"
+      ],
+      "lifecycle_stage": "EMERGING_AWARENESS",
+      "narrative_summary": "Emerging Smart-Money Chatter (MODERATE_INTEREST - Hype Score: 55/100): Traders are discussing smart-money catalysts (congress). Retail awareness is building but remains below the peak viral copy-trading herd threshold.",
+      "matched_keywords": [
+        "congress"
+      ],
+      "mentions_count": 1,
+      "verbatim_quotes": [
+        {
+          "text": "Why Jensen Huang will always be a 'lingering threat' to Nvidia. Kevin Kelly and his panel of experts weigh in on what Jensen Hu...",
+          "url": "https://finance.yahoo.com/video/why-jensen-huang-will-always-be-a-lingering-threat-to-nvidia-184242463.html",
+          "source": "News (Yahoo Finance Video)",
+          "author": "Yahoo Finance Video"
+        }
+      ]
+    },
+    "recent_headlines": [],
+    "contracts": {
+      "total_value_usd": 174819.76,
+      "contract_count": 4,
+      "has_major_contract": false,
+      "is_defense_contract": true,
+      "contract_score": 35,
+      "top_agencies": [
+        "General Services Administration",
+        "Department of Defense"
+      ],
+      "top_award_amount_usd": 129610.8,
+      "recent_contracts": [
+        {
+          "award_id": "FA489024F0153",
+          "generated_internal_id": "CONT_AWD_FA489024F0153_9700_NNG15SD09B_8000",
+          "award_permalink_id": "CONT_AWD_FA489024F0153_9700_NNG15SD09B_8000",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_FA489024F0153_9700_NNG15SD09B_8000",
+          "recipient": "BAHFED CORP",
+          "amount_usd": 129610.8,
+          "agency": "Department of Defense",
+          "sub_agency": "Department of the Air Force",
+          "description": "NVIDIA CORPORATION | NVIDIA A40 AMPERE - 48 GB GDDR6 - DUAL SLOT - PCIE 4.0 GRAPHIC CARD EXXACT CORPORATION - 900-2G133-0000-100 (026869002G1330000100_090324)",
+          "action_date": "Active"
+        },
+        {
+          "award_id": "47QSSC25F2KFW",
+          "generated_internal_id": "CONT_AWD_47QSSC25F2KFW_4732_47QSWA18D008F_4732",
+          "award_permalink_id": "CONT_AWD_47QSSC25F2KFW_4732_47QSWA18D008F_4732",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_47QSSC25F2KFW_4732_47QSWA18D008F_4732",
+          "recipient": "CARAHSOFT TECHNOLOGY CORP",
+          "amount_usd": 21259.14,
+          "agency": "General Services Administration",
+          "sub_agency": "Federal Acquisition Service",
+          "description": "RFQ1733182 SOLICITATION NO. 47QSSC24Q2329  MANUFAC. NVIDIA CORPORATION  PART NUMBER: 711-DWS022+P2CMR12 ITEM:  QUADRO VIRTUAL DATA CENTER WORKSTATION,",
+          "action_date": "Active"
+        },
+        {
+          "award_id": "W9124P26FA539",
+          "generated_internal_id": "CONT_AWD_W9124P26FA539_9700_W52P1J20D0060_9700",
+          "award_permalink_id": "CONT_AWD_W9124P26FA539_9700_W52P1J20D0060_9700",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_W9124P26FA539_9700_W52P1J20D0060_9700",
+          "recipient": "MICROTECHNOLOGIES LLC",
+          "amount_usd": 15161.04,
+          "agency": "Department of Defense",
+          "sub_agency": "Department of the Army",
+          "description": "NVIDIA VPC PERPETUAL LICENSE, 1 CCU NVIDIA CORPORATION - 711-VPC021+P2CMI00 NVIDIA VPC PRODUCTION SUMS 5 YEARS 1CCU NVIDIA CORPORATION - 712-VPC003+P2CMI60",
+          "action_date": "Active"
+        },
+        {
+          "award_id": "47QSWA26F1NZT",
+          "generated_internal_id": "CONT_AWD_47QSWA26F1NZT_4732_47QTCA19D00MM_4732",
+          "award_permalink_id": "CONT_AWD_47QSWA26F1NZT_4732_47QTCA19D00MM_4732",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_47QSWA26F1NZT_4732_47QTCA19D00MM_4732",
+          "recipient": "TD SYNNEX CORPORATION",
+          "amount_usd": 8788.78,
+          "agency": "General Services Administration",
+          "sub_agency": "Federal Acquisition Service",
+          "description": "PN:  711-DWS022+P2CMR12; NVIDIA CORPORATION | NVIDIA RTX VWS SUBSCRIPTION LICENSE, 1 CCU, RENEW, 1 YEAR (02094711DWS022 PLUS P2CMR12),",
+          "action_date": "Active"
+        }
+      ],
+      "usaspending_search_url": "https://www.usaspending.gov/search/?keyword=NVDA",
+      "usaspending_recipient_url": "https://www.usaspending.gov/recipient"
+    }
+  },
+  "checks": [
+    {
+      "rule": "Institutional Volume Surge",
+      "passed": false,
+      "detail": "RVOL is 0.90x (required >= 1.50x or >= 1.30x on squeeze)"
+    },
+    {
+      "rule": "Closing Range Strength",
+      "passed": false,
+      "detail": "Finished at 49.3% of daily range (required >= 68%)"
+    },
+    {
+      "rule": "Structural Range Expansion",
+      "passed": false,
+      "detail": "Inside existing range"
+    },
+    {
+      "rule": "Fast EMA Trend Stack",
+      "passed": false,
+      "detail": "Price ($138.81) > 5 EMA ($147.57) >= 20 EMA ($160.36)"
+    },
+    {
+      "rule": "Anti-Exhaustion Safe Zone",
+      "passed": true,
+      "detail": "Price is -13.4% from 20 EMA (max safe limit +8.5%)"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-09-11",
+      "open": 220.89,
+      "high": 221.65,
+      "low": 217.8,
+      "close": 217.94,
+      "volume": 89060100,
+      "ema5": 220.79,
+      "ema20": 219.35
+    },
+    {
+      "date": "2026-09-14",
+      "open": 210.9,
+      "high": 212.43,
+      "low": 208.6,
+      "close": 210.62,
+      "volume": 132267200,
+      "ema5": 217.4,
+      "ema20": 218.52
+    },
+    {
+      "date": "2026-09-15",
+      "open": 213.04,
+      "high": 213.6,
+      "low": 210.82,
+      "close": 211.83,
+      "volume": 88059700,
+      "ema5": 215.55,
+      "ema20": 217.88
+    },
+    {
+      "date": "2026-09-16",
+      "open": 213.8,
+      "high": 216.41,
+      "low": 212.16,
+      "close": 213.56,
+      "volume": 96563600,
+      "ema5": 214.88,
+      "ema20": 217.47
+    },
+    {
+      "date": "2026-09-17",
+      "open": 218.03,
+      "high": 219.56,
+      "low": 216.8,
+      "close": 218.99,
+      "volume": 94191300,
+      "ema5": 216.25,
+      "ema20": 217.62
+    },
+    {
+      "date": "2026-09-18",
+      "open": 219.0,
+      "high": 222.37,
+      "low": 217.68,
+      "close": 221.92,
+      "volume": 190287400,
+      "ema5": 218.14,
+      "ema20": 218.03
+    },
+    {
+      "date": "2026-09-21",
+      "open": 222.58,
+      "high": 228.14,
+      "low": 221.21,
+      "close": 227.02,
+      "volume": 109806100,
+      "ema5": 221.1,
+      "ema20": 218.88
+    },
+    {
+      "date": "2026-09-22",
+      "open": 226.49,
+      "high": 229.61,
+      "low": 226.14,
+      "close": 228.5,
+      "volume": 95746700,
+      "ema5": 223.57,
+      "ema20": 219.8
+    },
+    {
+      "date": "2026-09-23",
+      "open": 227.67,
+      "high": 228.58,
+      "low": 223.66,
+      "close": 225.15,
+      "volume": 89547300,
+      "ema5": 224.1,
+      "ema20": 220.31
+    },
+    {
+      "date": "2026-09-24",
+      "open": 221.73,
+      "high": 224.58,
+      "low": 220.74,
+      "close": 224.22,
+      "volume": 77469900,
+      "ema5": 224.14,
+      "ema20": 220.68
+    },
+    {
+      "date": "2026-09-25",
+      "open": 224.77,
+      "high": 226.58,
+      "low": 222.77,
+      "close": 224.71,
+      "volume": 89947700,
+      "ema5": 224.33,
+      "ema20": 221.06
+    },
+    {
+      "date": "2026-09-28",
+      "open": 229.38,
+      "high": 232.84,
+      "low": 227.68,
+      "close": 228.49,
+      "volume": 142344300,
+      "ema5": 225.72,
+      "ema20": 221.77
+    },
+    {
+      "date": "2026-09-29",
+      "open": 230.6,
+      "high": 232.45,
+      "low": 226.67,
+      "close": 226.85,
+      "volume": 101494900,
+      "ema5": 226.09,
+      "ema20": 222.26
+    },
+    {
+      "date": "2026-09-30",
+      "open": 228.9,
+      "high": 232.0,
+      "low": 227.81,
+      "close": 228.02,
+      "volume": 121732200,
+      "ema5": 226.73,
+      "ema20": 222.8
+    },
+    {
+      "date": "2026-10-01",
+      "open": 229.61,
+      "high": 231.92,
+      "low": 227.8,
+      "close": 230.49,
+      "volume": 98591400,
+      "ema5": 227.99,
+      "ema20": 223.54
+    },
+    {
+      "date": "2026-10-02",
+      "open": 235.68,
+      "high": 237.5,
+      "low": 233.23,
+      "close": 233.58,
+      "volume": 135167800,
+      "ema5": 229.85,
+      "ema20": 224.49
+    },
+    {
+      "date": "2026-10-05",
+      "open": 235.71,
+      "high": 239.72,
+      "low": 234.77,
+      "close": 238.52,
+      "volume": 127171500,
+      "ema5": 232.74,
+      "ema20": 225.83
+    },
+    {
+      "date": "2026-10-06",
+      "open": 241.71,
+      "high": 242.98,
+      "low": 238.55,
+      "close": 238.86,
+      "volume": 101701900,
+      "ema5": 234.78,
+      "ema20": 227.07
+    },
+    {
+      "date": "2026-10-07",
+      "open": 237.31,
+      "high": 238.7,
+      "low": 236.0,
+      "close": 237.09,
+      "volume": 81772400,
+      "ema5": 235.55,
+      "ema20": 228.02
+    },
+    {
+      "date": "2026-10-08",
+      "open": 234.55,
+      "high": 236.69,
+      "low": 229.48,
+      "close": 230.11,
+      "volume": 118697400,
+      "ema5": 233.74,
+      "ema20": 228.22
+    },
+    {
+      "date": "2026-10-09",
+      "open": 233.47,
+      "high": 233.55,
+      "low": 228.74,
+      "close": 228.91,
+      "volume": 84645600,
+      "ema5": 232.13,
+      "ema20": 228.29
+    },
+    {
+      "date": "2026-10-12",
+      "open": 228.37,
+      "high": 228.49,
+      "low": 224.54,
+      "close": 225.96,
+      "volume": 70690300,
+      "ema5": 230.07,
+      "ema20": 228.07
+    },
+    {
+      "date": "2026-10-13",
+      "open": 223.98,
+      "high": 228.28,
+      "low": 222.7,
+      "close": 228.16,
+      "volume": 84036900,
+      "ema5": 229.43,
+      "ema20": 228.08
+    },
+    {
+      "date": "2026-10-14",
+      "open": 225.17,
+      "high": 225.64,
+      "low": 219.29,
+      "close": 220.95,
+      "volume": 118730100,
+      "ema5": 226.6,
+      "ema20": 227.4
+    },
+    {
+      "date": "2026-10-15",
+      "open": 214.96,
+      "high": 218.12,
+      "low": 212.51,
+      "close": 216.88,
+      "volume": 127087900,
+      "ema5": 223.36,
+      "ema20": 226.4
+    },
+    {
+      "date": "2026-10-16",
+      "open": 216.21,
+      "high": 218.33,
+      "low": 212.98,
+      "close": 213.79,
+      "volume": 121252500,
+      "ema5": 220.17,
+      "ema20": 225.19
+    },
+    {
+      "date": "2026-10-19",
+      "open": 217.75,
+      "high": 219.27,
+      "low": 214.36,
+      "close": 216.74,
+      "volume": 98684700,
+      "ema5": 219.03,
+      "ema20": 224.39
+    },
+    {
+      "date": "2026-10-20",
+      "open": 215.64,
+      "high": 218.11,
+      "low": 212.43,
+      "close": 216.12,
+      "volume": 79609100,
+      "ema5": 218.06,
+      "ema20": 223.6
+    },
+    {
+      "date": "2026-10-21",
+      "open": 220.61,
+      "high": 221.84,
+      "low": 217.31,
+      "close": 221.62,
+      "volume": 87085700,
+      "ema5": 219.25,
+      "ema20": 223.41
+    },
+    {
+      "date": "2026-10-22",
+      "open": 216.78,
+      "high": 218.53,
+      "low": 210.92,
+      "close": 211.87,
+      "volume": 125407600,
+      "ema5": 216.79,
+      "ema20": 222.31
+    },
+    {
+      "date": "2026-10-23",
+      "open": 210.65,
+      "high": 213.51,
+      "low": 209.84,
+      "close": 210.62,
+      "volume": 80189800,
+      "ema5": 214.73,
+      "ema20": 221.2
+    },
+    {
+      "date": "2026-10-26",
+      "open": 212.77,
+      "high": 217.4,
+      "low": 212.27,
+      "close": 215.66,
+      "volume": 90829300,
+      "ema5": 215.04,
+      "ema20": 220.67
+    },
+    {
+      "date": "2026-10-27",
+      "open": 217.96,
+      "high": 218.84,
+      "low": 215.19,
+      "close": 217.59,
+      "volume": 84799700,
+      "ema5": 215.89,
+      "ema20": 220.38
+    },
+    {
+      "date": "2026-10-28",
+      "open": 219.57,
+      "high": 219.64,
+      "low": 214.13,
+      "close": 215.04,
+      "volume": 93030200,
+      "ema5": 215.61,
+      "ema20": 219.87
+    },
+    {
+      "date": "2026-10-29",
+      "open": 214.02,
+      "high": 214.99,
+      "low": 211.74,
+      "close": 213.32,
+      "volume": 77568100,
+      "ema5": 214.84,
+      "ema20": 219.25
+    },
+    {
+      "date": "2026-10-30",
+      "open": 208.61,
+      "high": 208.73,
+      "low": 200.6,
+      "close": 204.31,
+      "volume": 168386400,
+      "ema5": 211.33,
+      "ema20": 217.82
+    },
+    {
+      "date": "2026-11-02",
+      "open": 207.2,
+      "high": 209.64,
+      "low": 201.34,
+      "close": 201.74,
+      "volume": 119272200,
+      "ema5": 208.13,
+      "ema20": 216.29
+    },
+    {
+      "date": "2026-11-03",
+      "open": 207.63,
+      "high": 208.81,
+      "low": 205.6,
+      "close": 206.36,
+      "volume": 91943400,
+      "ema5": 207.54,
+      "ema20": 215.35
+    },
+    {
+      "date": "2026-11-04",
+      "open": 203.18,
+      "high": 206.46,
+      "low": 199.36,
+      "close": 199.81,
+      "volume": 149033300,
+      "ema5": 204.97,
+      "ema20": 213.87
+    },
+    {
+      "date": "2026-11-05",
+      "open": 195.76,
+      "high": 195.94,
+      "low": 181.17,
+      "close": 181.31,
+      "volume": 306127800,
+      "ema5": 197.08,
+      "ema20": 210.77
+    },
+    {
+      "date": "2026-11-06",
+      "open": 190.8,
+      "high": 194.59,
+      "low": 184.92,
+      "close": 186.34,
+      "volume": 180212300,
+      "ema5": 193.5,
+      "ema20": 208.44
+    },
+    {
+      "date": "2026-11-09",
+      "open": 172.79,
+      "high": 179.63,
+      "low": 169.97,
+      "close": 178.38,
+      "volume": 462719300,
+      "ema5": 188.46,
+      "ema20": 205.58
+    },
+    {
+      "date": "2026-11-10",
+      "open": 173.69,
+      "high": 174.41,
+      "low": 165.63,
+      "close": 168.62,
+      "volume": 429273200,
+      "ema5": 181.85,
+      "ema20": 202.06
+    },
+    {
+      "date": "2026-11-11",
+      "open": 172.52,
+      "high": 177.26,
+      "low": 170.5,
+      "close": 173.45,
+      "volume": 339214800,
+      "ema5": 179.05,
+      "ema20": 199.33
+    },
+    {
+      "date": "2026-11-12",
+      "open": 150.77,
+      "high": 166.87,
+      "low": 148.56,
+      "close": 165.92,
+      "volume": 747707600,
+      "ema5": 174.67,
+      "ema20": 196.15
+    },
+    {
+      "date": "2026-11-13",
+      "open": 169.64,
+      "high": 169.73,
+      "low": 158.14,
+      "close": 162.59,
+      "volume": 365796600,
+      "ema5": 170.65,
+      "ema20": 192.96
+    },
+    {
+      "date": "2026-11-16",
+      "open": 158.77,
+      "high": 162.94,
+      "low": 154.76,
+      "close": 155.89,
+      "volume": 333822100,
+      "ema5": 165.73,
+      "ema20": 189.43
+    },
+    {
+      "date": "2026-11-17",
+      "open": 156.65,
+      "high": 157.94,
+      "low": 150.09,
+      "close": 155.21,
+      "volume": 406985100,
+      "ema5": 162.22,
+      "ema20": 186.17
+    },
+    {
+      "date": "2026-11-18",
+      "open": 158.94,
+      "high": 159.45,
+      "low": 150.16,
+      "close": 150.72,
+      "volume": 349791400,
+      "ema5": 158.39,
+      "ema20": 182.79
+    },
+    {
+      "date": "2026-11-19",
+      "open": 152.68,
+      "high": 157.88,
+      "low": 145.48,
+      "close": 145.75,
+      "volume": 322940100,
+      "ema5": 154.17,
+      "ema20": 179.26
+    },
+    {
+      "date": "2026-11-20",
+      "open": 143.29,
+      "high": 143.5,
+      "low": 124.3,
+      "close": 125.33,
+      "volume": 633418400,
+      "ema5": 144.56,
+      "ema20": 174.13
+    },
+    {
+      "date": "2026-11-23",
+      "open": 166.77,
+      "high": 171.23,
+      "low": 156.68,
+      "close": 164.79,
+      "volume": 782593300,
+      "ema5": 151.3,
+      "ema20": 173.24
+    },
+    {
+      "date": "2026-11-24",
+      "open": 158.85,
+      "high": 159.66,
+      "low": 150.26,
+      "close": 155.13,
+      "volume": 386223600,
+      "ema5": 152.58,
+      "ema20": 171.51
+    },
+    {
+      "date": "2026-11-25",
+      "open": 143.83,
+      "high": 150.13,
+      "low": 140.94,
+      "close": 149.06,
+      "volume": 366571900,
+      "ema5": 151.41,
+      "ema20": 169.37
+    },
+    {
+      "date": "2026-11-27",
+      "open": 151.66,
+      "high": 151.74,
+      "low": 145.16,
+      "close": 150.25,
+      "volume": 185759600,
+      "ema5": 151.02,
+      "ema20": 167.55
+    },
+    {
+      "date": "2026-11-30",
+      "open": 147.08,
+      "high": 153.23,
+      "low": 146.65,
+      "close": 152.31,
+      "volume": 282858200,
+      "ema5": 151.45,
+      "ema20": 166.1
+    },
+    {
+      "date": "2026-12-01",
+      "open": 156.79,
+      "high": 159.72,
+      "low": 155.32,
+      "close": 156.42,
+      "volume": 233019800,
+      "ema5": 153.11,
+      "ema20": 165.18
+    },
+    {
+      "date": "2026-12-02",
+      "open": 153.1,
+      "high": 153.43,
+      "low": 149.22,
+      "close": 151.72,
+      "volume": 206435700,
+      "ema5": 152.64,
+      "ema20": 163.9
+    },
+    {
+      "date": "2026-12-03",
+      "open": 146.17,
+      "high": 152.33,
+      "low": 146.1,
+      "close": 150.57,
+      "volume": 265504100,
+      "ema5": 151.95,
+      "ema20": 162.63
+    },
+    {
+      "date": "2026-12-04",
+      "open": 140.05,
+      "high": 141.18,
+      "low": 136.51,
+      "close": 138.81,
+      "volume": 341870600,
+      "ema5": 147.57,
+      "ema20": 160.36
+    }
+  ],
+  "name": "NVIDIA Corporation",
+  "category": "AI Compute & Systems",
+  "role": "GPU compute, AI accelerator & CUDA software ecosystem",
+  "technicals": {
+    "rvol_20d": 0.9,
+    "crr": 0.49,
+    "bb_width": 0.351,
+    "ema5": 147.57,
+    "ema20": 160.36,
+    "volume": 341870600,
+    "vol_sma20": 381135885,
+    "high": 141.18,
+    "low": 136.51,
+    "open": 140.05
+  }
+}

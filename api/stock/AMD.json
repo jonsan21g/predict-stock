@@ -1,0 +1,841 @@
+{
+  "ticker": "AMD",
+  "date": "2026-12-04",
+  "current_price": 451.14,
+  "change_pct": -8.01,
+  "is_ignition": false,
+  "ignition_type": "NONE",
+  "wave_probability": 39.7,
+  "composite_score": 36,
+  "rvol": 0.8013224840011909,
+  "crr": 0.3971606883974987,
+  "target_1": 466.93,
+  "target_2": 478.21,
+  "stop_loss": 439.86,
+  "smart_money": {
+    "politician_buy": false,
+    "jurisdiction_match": false,
+    "matched_committees": [],
+    "congress_score": 0,
+    "politicians": [],
+    "high_jurisdiction_buyers": [],
+    "congress_buy_count": 0,
+    "congress_sell_count": 0,
+    "congress_total_trades": 0,
+    "congress_trades": [],
+    "quiver_stock_url": "https://www.quiverquant.com/congresstrading/stock/AMD",
+    "capitoltrades_url": "https://www.capitoltrades.com/issuers",
+    "house_disclosure_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+    "senate_disclosure_url": "https://efdsearch.senate.gov/search/",
+    "insider_buy": false,
+    "insider_cluster": false,
+    "insider_score": 0,
+    "total_buy_value_usd": 0,
+    "c_suite_buyers": [],
+    "insider_buy_count": 0,
+    "insider_sell_count": 6,
+    "net_shares": -209557,
+    "unique_buyers": 0,
+    "recent_buys": [],
+    "recent_transactions": [
+      {
+        "date": "2026-11-17",
+        "insider": "HAHN AVA M",
+        "position": "General Counsel",
+        "type": "SELL",
+        "shares": 34,
+        "value_usd": 17374.0,
+        "text": "Sale at price 511.00 per share."
+      },
+      {
+        "date": "2026-11-16",
+        "insider": "NORROD FORREST EUGENE",
+        "position": "Officer",
+        "type": "SELL",
+        "shares": 10000,
+        "value_usd": 5060653.0,
+        "text": "Sale at price 503.40 - 508.20 per share."
+      },
+      {
+        "date": "2026-11-16",
+        "insider": "SU LISA T",
+        "position": "Chief Executive Officer",
+        "type": "SELL",
+        "shares": 70000,
+        "value_usd": 35489904.0,
+        "text": "Sale at price 502.06 - 525.94 per share."
+      },
+      {
+        "date": "2026-11-13",
+        "insider": "HU JEAN X",
+        "position": "Chief Financial Officer",
+        "type": "OTHER",
+        "shares": 649,
+        "value_usd": 0.0,
+        "text": ""
+      },
+      {
+        "date": "2026-11-13",
+        "insider": "PAPERMASTER MARK D",
+        "position": "Chief Technology Officer",
+        "type": "OTHER",
+        "shares": 764,
+        "value_usd": 0.0,
+        "text": ""
+      },
+      {
+        "date": "2026-11-13",
+        "insider": "GRASBY PAUL DARREN",
+        "position": "Officer",
+        "type": "OTHER",
+        "shares": 534,
+        "value_usd": 0.0,
+        "text": ""
+      },
+      {
+        "date": "2026-11-13",
+        "insider": "HUYNH JACK M",
+        "position": "Officer",
+        "type": "OTHER",
+        "shares": 458,
+        "value_usd": 0.0,
+        "text": ""
+      },
+      {
+        "date": "2026-11-13",
+        "insider": "GUIDO PHILIP",
+        "position": "Officer",
+        "type": "OTHER",
+        "shares": 458,
+        "value_usd": 0.0,
+        "text": ""
+      },
+      {
+        "date": "2026-11-13",
+        "insider": "NORROD FORREST EUGENE",
+        "position": "Officer",
+        "type": "OTHER",
+        "shares": 611,
+        "value_usd": 0.0,
+        "text": ""
+      },
+      {
+        "date": "2026-11-13",
+        "insider": "HAHN AVA M",
+        "position": "General Counsel",
+        "type": "OTHER",
+        "shares": 267,
+        "value_usd": 0.0,
+        "text": ""
+      }
+    ],
+    "openinsider_purchases_url": "http://openinsider.com/screener?s=AMD&tc=P&xp=1",
+    "openinsider_all_url": "http://openinsider.com/screener?s=AMD",
+    "sec_edgar_url": "https://www.sec.gov/edgar/browse/?CIK=AMD",
+    "sentiment_label": "BULLISH",
+    "sentiment_score": 0.186,
+    "discussion_velocity": 0.0,
+    "viral_politician_buzz": true,
+    "is_pelosi_effect": false,
+    "retail_hype_score": 55,
+    "buzz_keywords": [
+      "congress"
+    ],
+    "social_volume": 40,
+    "pelosi_effect": {
+      "is_active": false,
+      "intensity": "MODERATE_INTEREST",
+      "hype_score": 55,
+      "primary_catalyst": "CAPITOL_HILL_DISCLOSURE",
+      "prominent_figures": [
+        "Corporate CEO / C-Suite"
+      ],
+      "lifecycle_stage": "EMERGING_AWARENESS",
+      "narrative_summary": "Emerging Smart-Money Chatter (MODERATE_INTEREST - Hype Score: 55/100): Traders are discussing smart-money catalysts (congress). Retail awareness is building but remains below the peak viral copy-trading herd threshold.",
+      "matched_keywords": [
+        "congress"
+      ],
+      "mentions_count": 1,
+      "verbatim_quotes": [
+        {
+          "text": "Stocks to Watch Recap: Nvidia, CoreWeave, Strategy. \u2198\ufe0f Nvidia (NVDA): The chip designer's stock fell 7.8% after WSJ's report of...",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo",
+          "source": "News (The Wall Street Journal)",
+          "author": "The Wall Street Journal"
+        }
+      ]
+    },
+    "recent_headlines": [],
+    "contracts": {
+      "total_value_usd": 8379615.0,
+      "contract_count": 1,
+      "has_major_contract": false,
+      "is_defense_contract": true,
+      "contract_score": 55,
+      "top_agencies": [
+        "Department of Defense"
+      ],
+      "top_award_amount_usd": 8379615.0,
+      "recent_contracts": [
+        {
+          "award_id": "W911NF22C0085",
+          "generated_internal_id": "CONT_AWD_W911NF22C0085_9700_-NONE-_-NONE-",
+          "award_permalink_id": "CONT_AWD_W911NF22C0085_9700_-NONE-_-NONE-",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_W911NF22C0085_9700_-NONE-_-NONE-",
+          "recipient": "ADVANCED MICRO DEVICES, INC.",
+          "amount_usd": 8379615.0,
+          "agency": "Department of Defense",
+          "sub_agency": "Department of the Army",
+          "description": "IARPA AGILE PROGRAM BAA AWARD - PROPOSAL ENTITLED \"PANDO PARALLEL ARCHITECTURE FOR NATIVE DATA-GRAPH ANALYTICS OPERATIONS\"",
+          "action_date": "Active"
+        }
+      ],
+      "usaspending_search_url": "https://www.usaspending.gov/search/?keyword=AMD",
+      "usaspending_recipient_url": "https://www.usaspending.gov/recipient"
+    }
+  },
+  "checks": [
+    {
+      "rule": "Institutional Volume Surge",
+      "passed": false,
+      "detail": "RVOL is 0.80x (required >= 1.50x or >= 1.30x on squeeze)"
+    },
+    {
+      "rule": "Closing Range Strength",
+      "passed": false,
+      "detail": "Finished at 39.7% of daily range (required >= 68%)"
+    },
+    {
+      "rule": "Structural Range Expansion",
+      "passed": false,
+      "detail": "Inside existing range"
+    },
+    {
+      "rule": "Fast EMA Trend Stack",
+      "passed": false,
+      "detail": "Price ($451.14) > 5 EMA ($458.16) >= 20 EMA ($473.18)"
+    },
+    {
+      "rule": "Anti-Exhaustion Safe Zone",
+      "passed": true,
+      "detail": "Price is -4.7% from 20 EMA (max safe limit +8.5%)"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-09-11",
+      "open": 510.71,
+      "high": 521.06,
+      "low": 501.35,
+      "close": 516.13,
+      "volume": 19026200,
+      "ema5": 503.33,
+      "ema20": 487.08
+    },
+    {
+      "date": "2026-09-14",
+      "open": 486.28,
+      "high": 498.39,
+      "low": 480.33,
+      "close": 493.41,
+      "volume": 24810100,
+      "ema5": 500.02,
+      "ema20": 487.68
+    },
+    {
+      "date": "2026-09-15",
+      "open": 501.7,
+      "high": 513.67,
+      "low": 497.51,
+      "close": 504.2,
+      "volume": 17134000,
+      "ema5": 501.42,
+      "ema20": 489.26
+    },
+    {
+      "date": "2026-09-16",
+      "open": 517.39,
+      "high": 527.25,
+      "low": 506.05,
+      "close": 512.5,
+      "volume": 22317700,
+      "ema5": 505.11,
+      "ema20": 491.47
+    },
+    {
+      "date": "2026-09-17",
+      "open": 533.6,
+      "high": 551.42,
+      "low": 527.6,
+      "close": 545.09,
+      "volume": 28464700,
+      "ema5": 518.44,
+      "ema20": 496.58
+    },
+    {
+      "date": "2026-09-18",
+      "open": 547.37,
+      "high": 559.91,
+      "low": 541.53,
+      "close": 559.82,
+      "volume": 31867300,
+      "ema5": 532.23,
+      "ema20": 502.6
+    },
+    {
+      "date": "2026-09-21",
+      "open": 583.88,
+      "high": 616.69,
+      "low": 582.27,
+      "close": 615.52,
+      "volume": 44494300,
+      "ema5": 559.99,
+      "ema20": 513.35
+    },
+    {
+      "date": "2026-09-22",
+      "open": 606.57,
+      "high": 624.52,
+      "low": 606.31,
+      "close": 623.77,
+      "volume": 28282800,
+      "ema5": 581.25,
+      "ema20": 523.87
+    },
+    {
+      "date": "2026-09-23",
+      "open": 621.5,
+      "high": 624.69,
+      "low": 608.08,
+      "close": 614.61,
+      "volume": 16338200,
+      "ema5": 592.37,
+      "ema20": 532.51
+    },
+    {
+      "date": "2026-09-24",
+      "open": 600.27,
+      "high": 630.8,
+      "low": 599.24,
+      "close": 629.26,
+      "volume": 25318900,
+      "ema5": 604.67,
+      "ema20": 541.73
+    },
+    {
+      "date": "2026-09-25",
+      "open": 634.54,
+      "high": 639.0,
+      "low": 625.52,
+      "close": 630.63,
+      "volume": 17632100,
+      "ema5": 613.32,
+      "ema20": 550.19
+    },
+    {
+      "date": "2026-09-28",
+      "open": 624.9,
+      "high": 629.75,
+      "low": 596.07,
+      "close": 607.87,
+      "volume": 22124100,
+      "ema5": 611.5,
+      "ema20": 555.69
+    },
+    {
+      "date": "2026-09-29",
+      "open": 616.74,
+      "high": 624.13,
+      "low": 605.25,
+      "close": 607.57,
+      "volume": 16513900,
+      "ema5": 610.19,
+      "ema20": 560.63
+    },
+    {
+      "date": "2026-09-30",
+      "open": 609.89,
+      "high": 615.17,
+      "low": 600.1,
+      "close": 611.76,
+      "volume": 16749100,
+      "ema5": 610.72,
+      "ema20": 565.5
+    },
+    {
+      "date": "2026-10-01",
+      "open": 612.7,
+      "high": 619.3,
+      "low": 601.5,
+      "close": 615.73,
+      "volume": 17134500,
+      "ema5": 612.39,
+      "ema20": 570.28
+    },
+    {
+      "date": "2026-10-02",
+      "open": 635.95,
+      "high": 645.46,
+      "low": 628.55,
+      "close": 633.91,
+      "volume": 19865300,
+      "ema5": 619.56,
+      "ema20": 576.34
+    },
+    {
+      "date": "2026-10-05",
+      "open": 630.61,
+      "high": 633.5,
+      "low": 619.99,
+      "close": 631.75,
+      "volume": 13717500,
+      "ema5": 623.62,
+      "ema20": 581.62
+    },
+    {
+      "date": "2026-10-06",
+      "open": 648.04,
+      "high": 658.52,
+      "low": 628.0,
+      "close": 649.42,
+      "volume": 24245900,
+      "ema5": 632.22,
+      "ema20": 588.08
+    },
+    {
+      "date": "2026-10-07",
+      "open": 634.77,
+      "high": 648.48,
+      "low": 633.16,
+      "close": 645.86,
+      "volume": 18561100,
+      "ema5": 636.77,
+      "ema20": 593.58
+    },
+    {
+      "date": "2026-10-08",
+      "open": 639.36,
+      "high": 643.85,
+      "low": 613.34,
+      "close": 620.68,
+      "volume": 23488200,
+      "ema5": 631.41,
+      "ema20": 596.16
+    },
+    {
+      "date": "2026-10-09",
+      "open": 626.89,
+      "high": 627.37,
+      "low": 606.0,
+      "close": 608.1,
+      "volume": 13733300,
+      "ema5": 623.64,
+      "ema20": 597.3
+    },
+    {
+      "date": "2026-10-12",
+      "open": 599.93,
+      "high": 601.77,
+      "low": 586.54,
+      "close": 594.24,
+      "volume": 15379900,
+      "ema5": 613.84,
+      "ema20": 597.01
+    },
+    {
+      "date": "2026-10-13",
+      "open": 577.5,
+      "high": 606.2,
+      "low": 570.6,
+      "close": 605.53,
+      "volume": 17932700,
+      "ema5": 611.07,
+      "ema20": 597.82
+    },
+    {
+      "date": "2026-10-14",
+      "open": 589.57,
+      "high": 591.88,
+      "low": 567.0,
+      "close": 570.82,
+      "volume": 22319500,
+      "ema5": 597.65,
+      "ema20": 595.25
+    },
+    {
+      "date": "2026-10-15",
+      "open": 540.0,
+      "high": 568.62,
+      "low": 530.09,
+      "close": 562.23,
+      "volume": 28834600,
+      "ema5": 585.84,
+      "ema20": 592.1
+    },
+    {
+      "date": "2026-10-16",
+      "open": 547.55,
+      "high": 550.96,
+      "low": 526.83,
+      "close": 528.75,
+      "volume": 22575500,
+      "ema5": 566.81,
+      "ema20": 586.07
+    },
+    {
+      "date": "2026-10-19",
+      "open": 551.78,
+      "high": 554.41,
+      "low": 535.67,
+      "close": 538.05,
+      "volume": 20199700,
+      "ema5": 557.23,
+      "ema20": 581.5
+    },
+    {
+      "date": "2026-10-20",
+      "open": 530.02,
+      "high": 548.11,
+      "low": 524.6,
+      "close": 534.74,
+      "volume": 15187000,
+      "ema5": 549.73,
+      "ema20": 577.04
+    },
+    {
+      "date": "2026-10-21",
+      "open": 545.93,
+      "high": 556.79,
+      "low": 537.3,
+      "close": 552.72,
+      "volume": 17998600,
+      "ema5": 550.73,
+      "ema20": 574.73
+    },
+    {
+      "date": "2026-10-22",
+      "open": 524.1,
+      "high": 529.98,
+      "low": 502.6,
+      "close": 507.93,
+      "volume": 28007400,
+      "ema5": 536.46,
+      "ema20": 568.36
+    },
+    {
+      "date": "2026-10-23",
+      "open": 510.21,
+      "high": 523.92,
+      "low": 508.36,
+      "close": 516.79,
+      "volume": 15177900,
+      "ema5": 529.9,
+      "ema20": 563.45
+    },
+    {
+      "date": "2026-10-26",
+      "open": 522.79,
+      "high": 533.5,
+      "low": 514.01,
+      "close": 531.28,
+      "volume": 16796800,
+      "ema5": 530.36,
+      "ema20": 560.39
+    },
+    {
+      "date": "2026-10-27",
+      "open": 539.49,
+      "high": 563.92,
+      "low": 538.5,
+      "close": 560.26,
+      "volume": 20599900,
+      "ema5": 540.33,
+      "ema20": 560.38
+    },
+    {
+      "date": "2026-10-28",
+      "open": 573.08,
+      "high": 579.18,
+      "low": 560.52,
+      "close": 578.44,
+      "volume": 18848600,
+      "ema5": 553.03,
+      "ema20": 562.1
+    },
+    {
+      "date": "2026-10-29",
+      "open": 562.27,
+      "high": 575.1,
+      "low": 560.57,
+      "close": 566.42,
+      "volume": 16873300,
+      "ema5": 557.49,
+      "ema20": 562.51
+    },
+    {
+      "date": "2026-10-30",
+      "open": 508.53,
+      "high": 520.4,
+      "low": 492.21,
+      "close": 504.8,
+      "volume": 39697500,
+      "ema5": 539.93,
+      "ema20": 557.01
+    },
+    {
+      "date": "2026-11-02",
+      "open": 510.71,
+      "high": 512.82,
+      "low": 466.07,
+      "close": 466.84,
+      "volume": 32141000,
+      "ema5": 515.57,
+      "ema20": 548.42
+    },
+    {
+      "date": "2026-11-03",
+      "open": 479.99,
+      "high": 497.4,
+      "low": 473.54,
+      "close": 483.9,
+      "volume": 35255100,
+      "ema5": 505.01,
+      "ema20": 542.28
+    },
+    {
+      "date": "2026-11-04",
+      "open": 485.25,
+      "high": 514.61,
+      "low": 476.5,
+      "close": 488.78,
+      "volume": 50984800,
+      "ema5": 499.6,
+      "ema20": 537.18
+    },
+    {
+      "date": "2026-11-05",
+      "open": 452.5,
+      "high": 456.2,
+      "low": 402.1,
+      "close": 404.4,
+      "volume": 71237400,
+      "ema5": 467.87,
+      "ema20": 524.54
+    },
+    {
+      "date": "2026-11-06",
+      "open": 444.43,
+      "high": 459.8,
+      "low": 433.3,
+      "close": 449.04,
+      "volume": 45759800,
+      "ema5": 461.59,
+      "ema20": 517.35
+    },
+    {
+      "date": "2026-11-09",
+      "open": 473.39,
+      "high": 515.18,
+      "low": 468.21,
+      "close": 508.58,
+      "volume": 51261000,
+      "ema5": 477.25,
+      "ema20": 516.51
+    },
+    {
+      "date": "2026-11-10",
+      "open": 502.8,
+      "high": 539.25,
+      "low": 495.0,
+      "close": 515.21,
+      "volume": 47159100,
+      "ema5": 489.91,
+      "ema20": 516.39
+    },
+    {
+      "date": "2026-11-11",
+      "open": 543.08,
+      "high": 567.65,
+      "low": 522.65,
+      "close": 552.9,
+      "volume": 45872800,
+      "ema5": 510.9,
+      "ema20": 519.87
+    },
+    {
+      "date": "2026-11-12",
+      "open": 569.28,
+      "high": 594.0,
+      "low": 554.9,
+      "close": 585.3,
+      "volume": 55411500,
+      "ema5": 535.7,
+      "ema20": 526.1
+    },
+    {
+      "date": "2026-11-13",
+      "open": 566.79,
+      "high": 571.14,
+      "low": 520.01,
+      "close": 534.06,
+      "volume": 49387600,
+      "ema5": 535.16,
+      "ema20": 526.86
+    },
+    {
+      "date": "2026-11-16",
+      "open": 503.45,
+      "high": 526.2,
+      "low": 501.3,
+      "close": 504.28,
+      "volume": 37115600,
+      "ema5": 524.86,
+      "ema20": 524.71
+    },
+    {
+      "date": "2026-11-17",
+      "open": 512.12,
+      "high": 512.12,
+      "low": 480.5,
+      "close": 503.41,
+      "volume": 36294700,
+      "ema5": 517.71,
+      "ema20": 522.68
+    },
+    {
+      "date": "2026-11-18",
+      "open": 509.89,
+      "high": 532.17,
+      "low": 495.2,
+      "close": 530.14,
+      "volume": 34028600,
+      "ema5": 521.85,
+      "ema20": 523.39
+    },
+    {
+      "date": "2026-11-19",
+      "open": 542.17,
+      "high": 555.01,
+      "low": 470.56,
+      "close": 489.19,
+      "volume": 71660700,
+      "ema5": 510.97,
+      "ema20": 520.13
+    },
+    {
+      "date": "2026-11-20",
+      "open": 471.73,
+      "high": 474.79,
+      "low": 418.76,
+      "close": 424.39,
+      "volume": 70280900,
+      "ema5": 482.11,
+      "ema20": 511.01
+    },
+    {
+      "date": "2026-11-23",
+      "open": 476.92,
+      "high": 477.75,
+      "low": 432.01,
+      "close": 453.46,
+      "volume": 54000600,
+      "ema5": 472.56,
+      "ema20": 505.53
+    },
+    {
+      "date": "2026-11-24",
+      "open": 425.13,
+      "high": 428.87,
+      "low": 396.01,
+      "close": 413.27,
+      "volume": 46230400,
+      "ema5": 452.8,
+      "ema20": 496.75
+    },
+    {
+      "date": "2026-11-25",
+      "open": 382.89,
+      "high": 407.77,
+      "low": 370.4,
+      "close": 406.03,
+      "volume": 51632000,
+      "ema5": 437.21,
+      "ema20": 488.11
+    },
+    {
+      "date": "2026-11-27",
+      "open": 420.27,
+      "high": 426.88,
+      "low": 398.59,
+      "close": 424.54,
+      "volume": 22329200,
+      "ema5": 432.98,
+      "ema20": 482.05
+    },
+    {
+      "date": "2026-11-30",
+      "open": 434.29,
+      "high": 437.32,
+      "low": 426.47,
+      "close": 427.78,
+      "volume": 28664100,
+      "ema5": 431.25,
+      "ema20": 476.88
+    },
+    {
+      "date": "2026-12-01",
+      "open": 438.97,
+      "high": 467.66,
+      "low": 434.68,
+      "close": 463.7,
+      "volume": 29855700,
+      "ema5": 442.07,
+      "ema20": 475.63
+    },
+    {
+      "date": "2026-12-02",
+      "open": 453.95,
+      "high": 469.64,
+      "low": 452.08,
+      "close": 457.75,
+      "volume": 23123900,
+      "ema5": 447.29,
+      "ema20": 473.92
+    },
+    {
+      "date": "2026-12-03",
+      "open": 465.13,
+      "high": 492.77,
+      "low": 464.72,
+      "close": 490.43,
+      "volume": 28221400,
+      "ema5": 461.67,
+      "ema20": 475.5
+    },
+    {
+      "date": "2026-12-04",
+      "open": 465.19,
+      "high": 466.0,
+      "low": 441.35,
+      "close": 451.14,
+      "volume": 34571500,
+      "ema5": 458.16,
+      "ema20": 473.18
+    }
+  ],
+  "name": "Advanced Micro Devices Inc.",
+  "category": "AI Compute & Systems",
+  "role": "High-beta x86 CPU and MI300 AI accelerator provider",
+  "technicals": {
+    "rvol_20d": 0.8,
+    "crr": 0.4,
+    "bb_width": 0.416,
+    "ema5": 458.16,
+    "ema20": 473.18,
+    "volume": 34571500,
+    "vol_sma20": 43143055,
+    "high": 466.0,
+    "low": 441.35,
+    "open": 465.19
+  }
+}

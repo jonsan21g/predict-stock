@@ -1,0 +1,278 @@
+{
+  "ticker": "NVDA",
+  "1y": {
+    "ticker": "NVDA",
+    "initial_capital": 10000.0,
+    "final_balance": 9852.21,
+    "net_profit": -147.79,
+    "strategy_return_pct": -1.48,
+    "buy_and_hold_return_pct": -25.87,
+    "total_trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate_pct": 0.0,
+    "profit_factor": 0.0,
+    "expectancy_dollar": -147.79,
+    "max_drawdown_pct": 1.48,
+    "avg_bars_held": 1.0,
+    "avg_win": 0.0,
+    "avg_loss": 147.79,
+    "equity_curve": [
+      {
+        "date": "2026-02-18",
+        "balance": 10000.0
+      },
+      {
+        "date": "2026-08-28",
+        "balance": 9852.21
+      }
+    ],
+    "trades": [
+      {
+        "id": 1,
+        "ticker": "NVDA",
+        "entry_date": "2026-08-27",
+        "exit_date": "2026-08-28",
+        "entry_price": 227.36,
+        "exit_price": 221.68,
+        "shares": 26,
+        "pnl": -147.79,
+        "return_pct": -2.5,
+        "bars_held": 1,
+        "result": "LOSS",
+        "exit_reason": "Initial Stop-Loss (-2.5%)"
+      }
+    ]
+  },
+  "2y": {
+    "ticker": "NVDA",
+    "initial_capital": 10000.0,
+    "final_balance": 9953.74,
+    "net_profit": -46.26,
+    "strategy_return_pct": -0.46,
+    "buy_and_hold_return_pct": -0.51,
+    "total_trades": 2,
+    "wins": 1,
+    "losses": 1,
+    "win_rate_pct": 50.0,
+    "profit_factor": 0.69,
+    "expectancy_dollar": -23.13,
+    "max_drawdown_pct": 1.46,
+    "avg_bars_held": 3.0,
+    "avg_win": 101.52,
+    "avg_loss": 147.79,
+    "equity_curve": [
+      {
+        "date": "2025-02-20",
+        "balance": 10000.0
+      },
+      {
+        "date": "2025-10-29",
+        "balance": 10084.1
+      },
+      {
+        "date": "2025-10-30",
+        "balance": 10084.1
+      },
+      {
+        "date": "2025-10-31",
+        "balance": 10084.1
+      },
+      {
+        "date": "2025-11-03",
+        "balance": 10084.1
+      },
+      {
+        "date": "2025-11-04",
+        "balance": 10101.52
+      },
+      {
+        "date": "2026-08-28",
+        "balance": 9953.74
+      }
+    ],
+    "trades": [
+      {
+        "id": 2,
+        "ticker": "NVDA",
+        "entry_date": "2026-08-27",
+        "exit_date": "2026-08-28",
+        "entry_price": 227.36,
+        "exit_price": 221.68,
+        "shares": 26,
+        "pnl": -147.79,
+        "return_pct": -2.5,
+        "bars_held": 1,
+        "result": "LOSS",
+        "exit_reason": "Initial Stop-Loss (-2.5%)"
+      },
+      {
+        "id": 1,
+        "ticker": "NVDA",
+        "entry_date": "2025-10-28",
+        "exit_date": "2025-11-04",
+        "entry_price": 200.23,
+        "exit_price": 201.39,
+        "shares": 29,
+        "pnl": 101.52,
+        "return_pct": 1.75,
+        "bars_held": 5,
+        "result": "WIN",
+        "exit_reason": "Trailing EMA Stop"
+      }
+    ]
+  },
+  "3y": {
+    "ticker": "NVDA",
+    "initial_capital": 10000.0,
+    "final_balance": 9953.74,
+    "net_profit": -46.26,
+    "strategy_return_pct": -0.46,
+    "buy_and_hold_return_pct": 92.02,
+    "total_trades": 2,
+    "wins": 1,
+    "losses": 1,
+    "win_rate_pct": 50.0,
+    "profit_factor": 0.69,
+    "expectancy_dollar": -23.13,
+    "max_drawdown_pct": 1.46,
+    "avg_bars_held": 3.0,
+    "avg_win": 101.52,
+    "avg_loss": 147.79,
+    "equity_curve": [
+      {
+        "date": "2024-02-16",
+        "balance": 10000.0
+      },
+      {
+        "date": "2025-10-29",
+        "balance": 10084.1
+      },
+      {
+        "date": "2025-10-30",
+        "balance": 10084.1
+      },
+      {
+        "date": "2025-10-31",
+        "balance": 10084.1
+      },
+      {
+        "date": "2025-11-03",
+        "balance": 10084.1
+      },
+      {
+        "date": "2025-11-04",
+        "balance": 10101.52
+      },
+      {
+        "date": "2026-08-28",
+        "balance": 9953.74
+      }
+    ],
+    "trades": [
+      {
+        "id": 2,
+        "ticker": "NVDA",
+        "entry_date": "2026-08-27",
+        "exit_date": "2026-08-28",
+        "entry_price": 227.36,
+        "exit_price": 221.68,
+        "shares": 26,
+        "pnl": -147.79,
+        "return_pct": -2.5,
+        "bars_held": 1,
+        "result": "LOSS",
+        "exit_reason": "Initial Stop-Loss (-2.5%)"
+      },
+      {
+        "id": 1,
+        "ticker": "NVDA",
+        "entry_date": "2025-10-28",
+        "exit_date": "2025-11-04",
+        "entry_price": 200.23,
+        "exit_price": 201.39,
+        "shares": 29,
+        "pnl": 101.52,
+        "return_pct": 1.75,
+        "bars_held": 5,
+        "result": "WIN",
+        "exit_reason": "Trailing EMA Stop"
+      }
+    ]
+  },
+  "initial_capital": 10000.0,
+  "final_balance": 9953.74,
+  "net_profit": -46.26,
+  "strategy_return_pct": -0.46,
+  "buy_and_hold_return_pct": -0.51,
+  "total_trades": 2,
+  "wins": 1,
+  "losses": 1,
+  "win_rate_pct": 50.0,
+  "profit_factor": 0.69,
+  "expectancy_dollar": -23.13,
+  "max_drawdown_pct": 1.46,
+  "avg_bars_held": 3.0,
+  "avg_win": 101.52,
+  "avg_loss": 147.79,
+  "equity_curve": [
+    {
+      "date": "2025-02-20",
+      "balance": 10000.0
+    },
+    {
+      "date": "2025-10-29",
+      "balance": 10084.1
+    },
+    {
+      "date": "2025-10-30",
+      "balance": 10084.1
+    },
+    {
+      "date": "2025-10-31",
+      "balance": 10084.1
+    },
+    {
+      "date": "2025-11-03",
+      "balance": 10084.1
+    },
+    {
+      "date": "2025-11-04",
+      "balance": 10101.52
+    },
+    {
+      "date": "2026-08-28",
+      "balance": 9953.74
+    }
+  ],
+  "trades": [
+    {
+      "id": 2,
+      "ticker": "NVDA",
+      "entry_date": "2026-08-27",
+      "exit_date": "2026-08-28",
+      "entry_price": 227.36,
+      "exit_price": 221.68,
+      "shares": 26,
+      "pnl": -147.79,
+      "return_pct": -2.5,
+      "bars_held": 1,
+      "result": "LOSS",
+      "exit_reason": "Initial Stop-Loss (-2.5%)"
+    },
+    {
+      "id": 1,
+      "ticker": "NVDA",
+      "entry_date": "2025-10-28",
+      "exit_date": "2025-11-04",
+      "entry_price": 200.23,
+      "exit_price": 201.39,
+      "shares": 29,
+      "pnl": 101.52,
+      "return_pct": 1.75,
+      "bars_held": 5,
+      "result": "WIN",
+      "exit_reason": "Trailing EMA Stop"
+    }
+  ]
+}
