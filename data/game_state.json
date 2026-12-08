@@ -24,19 +24,19 @@
     "history": []
   },
   "bot": {
-    "cash": 23162.61999999999,
+    "cash": 23049.30999999999,
     "positions": [
       {
-        "ticker": "SNDK",
-        "shares": 63,
-        "avg_price": 91.69,
-        "cost_basis": 5776.47,
-        "opened_at": "2026-12-08 14:35 UTC",
-        "peak_price": 91.69,
+        "ticker": "CRWD",
+        "shares": 22,
+        "avg_price": 259.79,
+        "cost_basis": 5715.27,
+        "opened_at": "2026-12-08 15:01 UTC",
+        "peak_price": 259.79,
         "partial_harvested": false,
-        "trailing_stop": 87.84,
-        "structural_stop": 87.84,
-        "sector": "SEMICONDUCTORS",
+        "trailing_stop": 242.28,
+        "structural_stop": 242.28,
+        "sector": "CLOUD_SOFTWARE",
         "strategy": "CAPITULATION_CARVE_OUT"
       }
     ],
@@ -270,6 +270,28 @@
         "shares": 63,
         "price": 91.69,
         "total_usd": 5776.47,
+        "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_22",
+        "time": "2026-12-08 15:01 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "SNDK",
+        "shares": 63,
+        "price": 88.92,
+        "total_usd": 5601.96,
+        "realized_pnl": -174.51
+      },
+      {
+        "id": "tx_b_23",
+        "time": "2026-12-08 15:01 UTC",
+        "participant": "BOT",
+        "action": "BUY (CAPITULATION CARVE-OUT)",
+        "ticker": "CRWD",
+        "shares": 22,
+        "price": 259.79,
+        "total_usd": 5715.27,
         "realized_pnl": 0.0
       }
     ],
@@ -2603,6 +2625,27 @@
         "rationale": "Capitulation Reversal Carve-Out: Benchmark QQQ < 20 EMA, but SNDK suffered extreme -11.35% washout on Day T-1 and confirmed green reversal today. Tactical 20% entry ($5,776.47) with structural LOD stop at $87.84.",
         "composite_score": 90,
         "wave_probability": 66.9
+      },
+      {
+        "time": "2026-12-08 15:01 UTC",
+        "action": "SELL",
+        "ticker": "SNDK",
+        "shares": 63,
+        "price": 88.92,
+        "rationale": "Stop Loss Triggered (-3.0% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -174.51,
+        "pnl_pct": -3.02
+      },
+      {
+        "time": "2026-12-08 15:01 UTC",
+        "action": "CAPITULATION_BUY",
+        "ticker": "CRWD",
+        "shares": 22,
+        "price": 259.79,
+        "total_usd": 5715.27,
+        "rationale": "Capitulation Reversal Carve-Out: Benchmark QQQ < 20 EMA, but CRWD suffered extreme -8.17% washout on Day T-1 and confirmed green reversal today. Tactical 20% entry ($5,715.27) with structural LOD stop at $242.28.",
+        "composite_score": 90,
+        "wave_probability": 66.9
       }
     ],
     "quarantine": {
@@ -2611,8 +2654,9 @@
       "CRWD": "2026-11-27T14:35:46.887331+00:00",
       "TSLA": "2026-12-06T09:08:07.197523+00:00",
       "ANET": "2026-12-06T09:08:07.431453+00:00",
-      "NOW": "2026-12-06T21:05:49.195141+00:00"
+      "NOW": "2026-12-06T21:05:49.195141+00:00",
+      "SNDK": "2026-12-10T15:01:30.469556+00:00"
     },
-    "last_evaluated_at": "2026-12-08 14:35 UTC"
+    "last_evaluated_at": "2026-12-08 15:01 UTC"
   }
 }
