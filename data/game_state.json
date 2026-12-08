@@ -32,7 +32,7 @@
         "avg_price": 259.79,
         "cost_basis": 5715.27,
         "opened_at": "2026-12-08 15:01 UTC",
-        "peak_price": 259.79,
+        "peak_price": 262.14,
         "partial_harvested": false,
         "trailing_stop": 242.28,
         "structural_stop": 242.28,
@@ -2646,6 +2646,16 @@
         "rationale": "Capitulation Reversal Carve-Out: Benchmark QQQ < 20 EMA, but CRWD suffered extreme -8.17% washout on Day T-1 and confirmed green reversal today. Tactical 20% entry ($5,715.27) with structural LOD stop at $242.28.",
         "composite_score": 90,
         "wave_probability": 66.9
+      },
+      {
+        "time": "2026-12-08 16:01 UTC",
+        "action": "MACRO_HOLD",
+        "ticker": "QQQ",
+        "shares": 0,
+        "price": 0.0,
+        "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
+        "composite_score": 0,
+        "wave_probability": 0.0
       }
     ],
     "quarantine": {
@@ -2657,6 +2667,6 @@
       "NOW": "2026-12-06T21:05:49.195141+00:00",
       "SNDK": "2026-12-10T15:01:30.469556+00:00"
     },
-    "last_evaluated_at": "2026-12-08 15:01 UTC"
+    "last_evaluated_at": "2026-12-08 16:01 UTC"
   }
 }
