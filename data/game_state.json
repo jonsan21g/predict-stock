@@ -24,8 +24,22 @@
     "history": []
   },
   "bot": {
-    "cash": 28939.089999999993,
-    "positions": [],
+    "cash": 23162.61999999999,
+    "positions": [
+      {
+        "ticker": "SNDK",
+        "shares": 63,
+        "avg_price": 91.69,
+        "cost_basis": 5776.47,
+        "opened_at": "2026-12-08 14:35 UTC",
+        "peak_price": 91.69,
+        "partial_harvested": false,
+        "trailing_stop": 87.84,
+        "structural_stop": 87.84,
+        "sector": "SEMICONDUCTORS",
+        "strategy": "CAPITULATION_CARVE_OUT"
+      }
+    ],
     "history": [
       {
         "id": "tx_b_1",
@@ -246,6 +260,17 @@
         "price": 84.46,
         "total_usd": 5320.98,
         "realized_pnl": -181.44
+      },
+      {
+        "id": "tx_b_21",
+        "time": "2026-12-08 14:35 UTC",
+        "participant": "BOT",
+        "action": "BUY (CAPITULATION CARVE-OUT)",
+        "ticker": "SNDK",
+        "shares": 63,
+        "price": 91.69,
+        "total_usd": 5776.47,
+        "realized_pnl": 0.0
       }
     ],
     "decision_logs": [
@@ -2567,6 +2592,17 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-08 14:35 UTC",
+        "action": "CAPITULATION_BUY",
+        "ticker": "SNDK",
+        "shares": 63,
+        "price": 91.69,
+        "total_usd": 5776.47,
+        "rationale": "Capitulation Reversal Carve-Out: Benchmark QQQ < 20 EMA, but SNDK suffered extreme -11.35% washout on Day T-1 and confirmed green reversal today. Tactical 20% entry ($5,776.47) with structural LOD stop at $87.84.",
+        "composite_score": 90,
+        "wave_probability": 66.9
       }
     ],
     "quarantine": {
@@ -2577,6 +2613,6 @@
       "ANET": "2026-12-06T09:08:07.431453+00:00",
       "NOW": "2026-12-06T21:05:49.195141+00:00"
     },
-    "last_evaluated_at": "2026-12-08 07:09 UTC"
+    "last_evaluated_at": "2026-12-08 14:35 UTC"
   }
 }
