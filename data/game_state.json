@@ -24,22 +24,8 @@
     "history": []
   },
   "bot": {
-    "cash": 23049.30999999999,
-    "positions": [
-      {
-        "ticker": "CRWD",
-        "shares": 22,
-        "avg_price": 259.79,
-        "cost_basis": 5715.27,
-        "opened_at": "2026-12-08 15:01 UTC",
-        "peak_price": 263.26,
-        "partial_harvested": false,
-        "trailing_stop": 242.28,
-        "structural_stop": 242.28,
-        "sector": "CLOUD_SOFTWARE",
-        "strategy": "CAPITULATION_CARVE_OUT"
-      }
-    ],
+    "cash": 28581.86999999999,
+    "positions": [],
     "history": [
       {
         "id": "tx_b_1",
@@ -293,6 +279,17 @@
         "price": 259.79,
         "total_usd": 5715.27,
         "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_24",
+        "time": "2026-12-09 14:35 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "CRWD",
+        "shares": 22,
+        "price": 251.48,
+        "total_usd": 5532.56,
+        "realized_pnl": -182.82
       }
     ],
     "decision_logs": [
@@ -2746,17 +2743,37 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-09 14:35 UTC",
+        "action": "SELL",
+        "ticker": "CRWD",
+        "shares": 22,
+        "price": 251.48,
+        "rationale": "Stop Loss Triggered (-3.2% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -182.82,
+        "pnl_pct": -3.2
+      },
+      {
+        "time": "2026-12-09 14:35 UTC",
+        "action": "MACRO_HOLD",
+        "ticker": "QQQ",
+        "shares": 0,
+        "price": 0.0,
+        "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
+        "composite_score": 0,
+        "wave_probability": 0.0
       }
     ],
     "quarantine": {
       "ARM": "2026-11-19T17:01:34.067324+00:00",
       "ONTO": "2026-11-26T14:35:55.077787+00:00",
-      "CRWD": "2026-11-27T14:35:46.887331+00:00",
+      "CRWD": "2026-12-11T14:35:47.910768+00:00",
       "TSLA": "2026-12-06T09:08:07.197523+00:00",
       "ANET": "2026-12-06T09:08:07.431453+00:00",
       "NOW": "2026-12-06T21:05:49.195141+00:00",
       "SNDK": "2026-12-10T15:01:30.469556+00:00"
     },
-    "last_evaluated_at": "2026-12-09 05:55 UTC"
+    "last_evaluated_at": "2026-12-09 14:35 UTC"
   }
 }
