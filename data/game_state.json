@@ -24,8 +24,22 @@
     "history": []
   },
   "bot": {
-    "cash": 28581.86999999999,
-    "positions": [],
+    "cash": 23088.44999999999,
+    "positions": [
+      {
+        "ticker": "AMAT",
+        "shares": 18,
+        "avg_price": 305.19,
+        "cost_basis": 5493.42,
+        "opened_at": "2026-12-11 16:01 UTC",
+        "peak_price": 305.19,
+        "partial_harvested": false,
+        "trailing_stop": 294.81,
+        "structural_stop": 294.81,
+        "sector": "SEMICONDUCTORS",
+        "strategy": "CAPITULATION_CARVE_OUT"
+      }
+    ],
     "history": [
       {
         "id": "tx_b_1",
@@ -290,6 +304,17 @@
         "price": 251.48,
         "total_usd": 5532.56,
         "realized_pnl": -182.82
+      },
+      {
+        "id": "tx_b_25",
+        "time": "2026-12-11 16:01 UTC",
+        "participant": "BOT",
+        "action": "BUY (CAPITULATION CARVE-OUT)",
+        "ticker": "AMAT",
+        "shares": 18,
+        "price": 305.19,
+        "total_usd": 5493.42,
+        "realized_pnl": 0.0
       }
     ],
     "decision_logs": [
@@ -3013,6 +3038,17 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-11 16:01 UTC",
+        "action": "CAPITULATION_BUY",
+        "ticker": "AMAT",
+        "shares": 18,
+        "price": 305.19,
+        "total_usd": 5493.42,
+        "rationale": "Capitulation Reversal Carve-Out: Benchmark QQQ < 20 EMA, but AMAT suffered extreme -8.92% washout on Day T-1 and confirmed green reversal today. Tactical 20% entry ($5,493.42) with structural LOD stop at $294.81.",
+        "composite_score": 90,
+        "wave_probability": 66.9
       }
     ],
     "quarantine": {
@@ -3024,6 +3060,6 @@
       "NOW": "2026-12-06T21:05:49.195141+00:00",
       "SNDK": "2026-12-10T15:01:30.469556+00:00"
     },
-    "last_evaluated_at": "2026-12-11 15:01 UTC"
+    "last_evaluated_at": "2026-12-11 16:01 UTC"
   }
 }
