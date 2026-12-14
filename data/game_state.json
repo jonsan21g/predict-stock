@@ -24,22 +24,8 @@
     "history": []
   },
   "bot": {
-    "cash": 23088.44999999999,
-    "positions": [
-      {
-        "ticker": "AMAT",
-        "shares": 18,
-        "avg_price": 305.19,
-        "cost_basis": 5493.42,
-        "opened_at": "2026-12-11 16:01 UTC",
-        "peak_price": 311.17,
-        "partial_harvested": false,
-        "trailing_stop": 294.81,
-        "structural_stop": 294.81,
-        "sector": "SEMICONDUCTORS",
-        "strategy": "CAPITULATION_CARVE_OUT"
-      }
-    ],
+    "cash": 28437.14999999999,
+    "positions": [],
     "history": [
       {
         "id": "tx_b_1",
@@ -315,6 +301,17 @@
         "price": 305.19,
         "total_usd": 5493.42,
         "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_26",
+        "time": "2026-12-14 21:05 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "AMAT",
+        "shares": 18,
+        "price": 297.15,
+        "total_usd": 5348.7,
+        "realized_pnl": -144.72
       }
     ],
     "decision_logs": [
@@ -3209,6 +3206,26 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-14 21:05 UTC",
+        "action": "SELL",
+        "ticker": "AMAT",
+        "shares": 18,
+        "price": 297.15,
+        "rationale": "Stop Loss Triggered (-2.6% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -144.72,
+        "pnl_pct": -2.63
+      },
+      {
+        "time": "2026-12-14 21:05 UTC",
+        "action": "MACRO_HOLD",
+        "ticker": "QQQ",
+        "shares": 0,
+        "price": 0.0,
+        "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
+        "composite_score": 0,
+        "wave_probability": 0.0
       }
     ],
     "quarantine": {
@@ -3218,8 +3235,9 @@
       "TSLA": "2026-12-06T09:08:07.197523+00:00",
       "ANET": "2026-12-06T09:08:07.431453+00:00",
       "NOW": "2026-12-06T21:05:49.195141+00:00",
-      "SNDK": "2026-12-10T15:01:30.469556+00:00"
+      "SNDK": "2026-12-10T15:01:30.469556+00:00",
+      "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-14 20:01 UTC"
+    "last_evaluated_at": "2026-12-14 21:05 UTC"
   }
 }
