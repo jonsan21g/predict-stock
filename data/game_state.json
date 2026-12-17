@@ -24,17 +24,17 @@
     "history": []
   },
   "bot": {
-    "cash": 10060.56999999999,
+    "cash": 13629.06999999999,
     "positions": [
       {
         "ticker": "NVDA",
-        "shares": 53,
+        "shares": 27,
         "avg_price": 132.59,
-        "cost_basis": 7027.27,
+        "cost_basis": 3579.93,
         "opened_at": "2026-12-17 14:35 UTC",
-        "peak_price": 136.55,
-        "partial_harvested": false,
-        "trailing_stop": 132.59,
+        "peak_price": 137.25,
+        "partial_harvested": true,
+        "trailing_stop": 134.58,
         "sector": "AI_COMPUTE_SYSTEMS"
       },
       {
@@ -401,6 +401,17 @@
         "price": 441.02,
         "total_usd": 3087.14,
         "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_31",
+        "time": "2026-12-17 19:01 UTC",
+        "participant": "BOT",
+        "action": "SELL (PARTIAL)",
+        "ticker": "NVDA",
+        "shares": 26,
+        "price": 137.25,
+        "total_usd": 3568.5,
+        "realized_pnl": 121.16
       }
     ],
     "decision_logs": [
@@ -3649,6 +3660,26 @@
         "rationale": "Max Active Holdings Cap Reached (4/4 positions). Preserving cash reserve to maintain sniper focus.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-17 19:01 UTC",
+        "action": "SELL_PARTIAL",
+        "ticker": "NVDA",
+        "shares": 26,
+        "price": 137.25,
+        "rationale": "Target 1 Harvest (+3.5% gain). Sold 50% (26 sh) to lock profit into bankroll. Trailing stop on remaining 27 runner shares elevated to Breakeven ($132.59).",
+        "realized_pnl": 121.16,
+        "pnl_pct": 3.51
+      },
+      {
+        "time": "2026-12-17 19:01 UTC",
+        "action": "CAPACITY_HOLD",
+        "ticker": "PORTFOLIO",
+        "shares": 0,
+        "price": 0.0,
+        "rationale": "Max Active Holdings Cap Reached (4/4 positions). Preserving cash reserve to maintain sniper focus.",
+        "composite_score": 0,
+        "wave_probability": 0.0
       }
     ],
     "quarantine": {
@@ -3661,6 +3692,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-17 18:01 UTC"
+    "last_evaluated_at": "2026-12-17 19:01 UTC"
   }
 }
