@@ -24,8 +24,20 @@
     "history": []
   },
   "bot": {
-    "cash": 28437.14999999999,
-    "positions": [],
+    "cash": 21409.87999999999,
+    "positions": [
+      {
+        "ticker": "NVDA",
+        "shares": 53,
+        "avg_price": 132.59,
+        "cost_basis": 7027.27,
+        "opened_at": "2026-12-17 14:35 UTC",
+        "peak_price": 132.59,
+        "partial_harvested": false,
+        "trailing_stop": 129.28,
+        "sector": "AI_COMPUTE_SYSTEMS"
+      }
+    ],
     "history": [
       {
         "id": "tx_b_1",
@@ -312,6 +324,17 @@
         "price": 297.15,
         "total_usd": 5348.7,
         "realized_pnl": -144.72
+      },
+      {
+        "id": "tx_b_27",
+        "time": "2026-12-17 14:35 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "NVDA",
+        "shares": 53,
+        "price": 132.59,
+        "total_usd": 7027.27,
+        "realized_pnl": 0.0
       }
     ],
     "decision_logs": [
@@ -3506,6 +3529,17 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-17 14:35 UTC",
+        "action": "BUY",
+        "ticker": "NVDA",
+        "shares": 53,
+        "price": 132.59,
+        "total_usd": 7027.27,
+        "rationale": "Day-1 Wave Ignition: REVERSAL_SNAPBACK with RVOL 1.00x and P(Wave) of 95.0%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $7,027.27 (25% of cash) on high conviction.",
+        "composite_score": 100,
+        "wave_probability": 95.0
       }
     ],
     "quarantine": {
@@ -3518,6 +3552,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-17 01:49 UTC"
+    "last_evaluated_at": "2026-12-17 14:35 UTC"
   }
 }
