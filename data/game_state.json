@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 21409.87999999999,
+    "cash": 16467.10999999999,
     "positions": [
       {
         "ticker": "NVDA",
@@ -32,10 +32,21 @@
         "avg_price": 132.59,
         "cost_basis": 7027.27,
         "opened_at": "2026-12-17 14:35 UTC",
-        "peak_price": 132.59,
+        "peak_price": 133.37,
         "partial_harvested": false,
         "trailing_stop": 129.28,
         "sector": "AI_COMPUTE_SYSTEMS"
+      },
+      {
+        "ticker": "META",
+        "shares": 7,
+        "avg_price": 706.11,
+        "cost_basis": 4942.77,
+        "opened_at": "2026-12-17 15:01 UTC",
+        "peak_price": 706.11,
+        "partial_harvested": false,
+        "trailing_stop": 688.46,
+        "sector": "MEGACAP_INFRASTRUCTURE"
       }
     ],
     "history": [
@@ -334,6 +345,17 @@
         "shares": 53,
         "price": 132.59,
         "total_usd": 7027.27,
+        "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_28",
+        "time": "2026-12-17 15:01 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "META",
+        "shares": 7,
+        "price": 706.11,
+        "total_usd": 4942.77,
         "realized_pnl": 0.0
       }
     ],
@@ -3540,6 +3562,17 @@
         "rationale": "Day-1 Wave Ignition: REVERSAL_SNAPBACK with RVOL 1.00x and P(Wave) of 95.0%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $7,027.27 (25% of cash) on high conviction.",
         "composite_score": 100,
         "wave_probability": 95.0
+      },
+      {
+        "time": "2026-12-17 15:01 UTC",
+        "action": "BUY",
+        "ticker": "META",
+        "shares": 7,
+        "price": 706.11,
+        "total_usd": 4942.77,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 85.2%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $4,942.77 (25% of cash) on high conviction.",
+        "composite_score": 92,
+        "wave_probability": 85.2
       }
     ],
     "quarantine": {
@@ -3552,6 +3585,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-17 14:35 UTC"
+    "last_evaluated_at": "2026-12-17 15:01 UTC"
   }
 }
