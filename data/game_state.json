@@ -43,7 +43,7 @@
         "avg_price": 706.11,
         "cost_basis": 4942.77,
         "opened_at": "2026-12-17 15:01 UTC",
-        "peak_price": 706.41,
+        "peak_price": 708.26,
         "partial_harvested": false,
         "trailing_stop": 688.46,
         "sector": "MEGACAP_INFRASTRUCTURE"
@@ -3639,6 +3639,16 @@
         "rationale": "Day-1 Wave Ignition: REVERSAL_SNAPBACK with RVOL 1.00x and P(Wave) of 93.6%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $3,087.14 (25% of cash) on high conviction.",
         "composite_score": 100,
         "wave_probability": 93.6
+      },
+      {
+        "time": "2026-12-17 18:01 UTC",
+        "action": "CAPACITY_HOLD",
+        "ticker": "PORTFOLIO",
+        "shares": 0,
+        "price": 0.0,
+        "rationale": "Max Active Holdings Cap Reached (4/4 positions). Preserving cash reserve to maintain sniper focus.",
+        "composite_score": 0,
+        "wave_probability": 0.0
       }
     ],
     "quarantine": {
@@ -3651,6 +3661,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-17 17:01 UTC"
+    "last_evaluated_at": "2026-12-17 18:01 UTC"
   }
 }
