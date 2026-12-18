@@ -32,9 +32,9 @@
         "avg_price": 132.59,
         "cost_basis": 3579.93,
         "opened_at": "2026-12-17 14:35 UTC",
-        "peak_price": 139.25,
+        "peak_price": 139.96,
         "partial_harvested": true,
-        "trailing_stop": 135.9,
+        "trailing_stop": 137.89,
         "sector": "AI_COMPUTE_SYSTEMS"
       },
       {
@@ -54,9 +54,9 @@
         "avg_price": 441.02,
         "cost_basis": 3087.14,
         "opened_at": "2026-12-17 17:01 UTC",
-        "peak_price": 450.7,
+        "peak_price": 453.68,
         "partial_harvested": false,
-        "trailing_stop": 429.99,
+        "trailing_stop": 441.02,
         "sector": "MEGACAP_INFRASTRUCTURE"
       },
       {
@@ -3905,6 +3905,16 @@
         "rationale": "Max Active Holdings Cap Reached (4/4 positions). Preserving cash reserve to maintain sniper focus.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-18 20:01 UTC",
+        "action": "CAPACITY_HOLD",
+        "ticker": "PORTFOLIO",
+        "shares": 0,
+        "price": 0.0,
+        "rationale": "Max Active Holdings Cap Reached (4/4 positions). Preserving cash reserve to maintain sniper focus.",
+        "composite_score": 0,
+        "wave_probability": 0.0
       }
     ],
     "quarantine": {
@@ -3917,6 +3927,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-18 19:24 UTC"
+    "last_evaluated_at": "2026-12-18 20:01 UTC"
   }
 }
