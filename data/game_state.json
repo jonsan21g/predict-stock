@@ -54,7 +54,7 @@
         "avg_price": 441.02,
         "cost_basis": 3087.14,
         "opened_at": "2026-12-17 17:01 UTC",
-        "peak_price": 449.77,
+        "peak_price": 450.7,
         "partial_harvested": false,
         "trailing_stop": 429.99,
         "sector": "MEGACAP_INFRASTRUCTURE"
@@ -3885,6 +3885,16 @@
         "rationale": "Max Active Holdings Cap Reached (4/4 positions). Preserving cash reserve to maintain sniper focus.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-18 19:12 UTC",
+        "action": "CAPACITY_HOLD",
+        "ticker": "PORTFOLIO",
+        "shares": 0,
+        "price": 0.0,
+        "rationale": "Max Active Holdings Cap Reached (4/4 positions). Preserving cash reserve to maintain sniper focus.",
+        "composite_score": 0,
+        "wave_probability": 0.0
       }
     ],
     "quarantine": {
@@ -3897,6 +3907,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-18 19:01 UTC"
+    "last_evaluated_at": "2026-12-18 19:12 UTC"
   }
 }
