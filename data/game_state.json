@@ -24,19 +24,8 @@
     "history": []
   },
   "bot": {
-    "cash": 14838.54999999999,
+    "cash": 18651.75999999999,
     "positions": [
-      {
-        "ticker": "NVDA",
-        "shares": 27,
-        "avg_price": 132.59,
-        "cost_basis": 3579.93,
-        "opened_at": "2026-12-17 14:35 UTC",
-        "peak_price": 139.96,
-        "partial_harvested": true,
-        "trailing_stop": 137.89,
-        "sector": "AI_COMPUTE_SYSTEMS"
-      },
       {
         "ticker": "META",
         "shares": 7,
@@ -456,6 +445,17 @@
         "price": 204.54,
         "total_usd": 2045.4,
         "realized_pnl": 71.6
+      },
+      {
+        "id": "tx_b_36",
+        "time": "2026-12-18 21:06 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "NVDA",
+        "shares": 27,
+        "price": 141.23,
+        "total_usd": 3813.21,
+        "realized_pnl": 233.28
       }
     ],
     "decision_logs": [
@@ -3915,6 +3915,16 @@
         "rationale": "Max Active Holdings Cap Reached (4/4 positions). Preserving cash reserve to maintain sniper focus.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-18 21:06 UTC",
+        "action": "SELL",
+        "ticker": "NVDA",
+        "shares": 27,
+        "price": 141.23,
+        "rationale": "Full Target 2 Hit (+6.5% gain). Locked in profit on remaining runner to recycle capital.",
+        "realized_pnl": 233.28,
+        "pnl_pct": 6.52
       }
     ],
     "quarantine": {
@@ -3927,6 +3937,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-18 20:01 UTC"
+    "last_evaluated_at": "2026-12-18 21:06 UTC"
   }
 }
