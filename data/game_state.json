@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 15354.009999999991,
+    "cash": 12793.14999999999,
     "positions": [
       {
         "ticker": "NVDA",
@@ -43,21 +43,10 @@
         "avg_price": 706.11,
         "cost_basis": 4942.77,
         "opened_at": "2026-12-17 15:01 UTC",
-        "peak_price": 708.26,
+        "peak_price": 709.78,
         "partial_harvested": false,
         "trailing_stop": 688.46,
         "sector": "MEGACAP_INFRASTRUCTURE"
-      },
-      {
-        "ticker": "MU",
-        "shares": 2,
-        "avg_price": 829.85,
-        "cost_basis": 1659.7,
-        "opened_at": "2026-12-17 16:01 UTC",
-        "peak_price": 862.47,
-        "partial_harvested": true,
-        "trailing_stop": 842.3,
-        "sector": "SEMICONDUCTORS"
       },
       {
         "ticker": "MSFT",
@@ -65,10 +54,21 @@
         "avg_price": 441.02,
         "cost_basis": 3087.14,
         "opened_at": "2026-12-17 17:01 UTC",
-        "peak_price": 441.24,
+        "peak_price": 443.0,
         "partial_harvested": false,
         "trailing_stop": 429.99,
         "sector": "MEGACAP_INFRASTRUCTURE"
+      },
+      {
+        "ticker": "PLTR",
+        "shares": 21,
+        "avg_price": 197.38,
+        "cost_basis": 4144.98,
+        "opened_at": "2026-12-18 14:36 UTC",
+        "peak_price": 197.38,
+        "partial_harvested": false,
+        "trailing_stop": 192.45,
+        "sector": "AI_COMPUTE_SYSTEMS"
       }
     ],
     "history": [
@@ -423,6 +423,28 @@
         "price": 862.47,
         "total_usd": 1724.94,
         "realized_pnl": 65.24
+      },
+      {
+        "id": "tx_b_33",
+        "time": "2026-12-18 14:36 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "MU",
+        "shares": 2,
+        "price": 792.06,
+        "total_usd": 1584.12,
+        "realized_pnl": -75.58
+      },
+      {
+        "id": "tx_b_34",
+        "time": "2026-12-18 14:36 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "PLTR",
+        "shares": 21,
+        "price": 197.38,
+        "total_usd": 4144.98,
+        "realized_pnl": 0.0
       }
     ],
     "decision_logs": [
@@ -3771,6 +3793,27 @@
         "rationale": "Max Active Holdings Cap Reached (4/4 positions). Preserving cash reserve to maintain sniper focus.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-18 14:36 UTC",
+        "action": "SELL",
+        "ticker": "MU",
+        "shares": 2,
+        "price": 792.06,
+        "rationale": "Dynamic Profit Ratchet Exit triggered @ $792.06 (Floor was $842.30, peak was $862.47). Locked in +-4.6% gain before pullback.",
+        "realized_pnl": -75.58,
+        "pnl_pct": -4.55
+      },
+      {
+        "time": "2026-12-18 14:36 UTC",
+        "action": "BUY",
+        "ticker": "PLTR",
+        "shares": 21,
+        "price": 197.38,
+        "total_usd": 4144.98,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 95.0%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $4,144.98 (25% of cash) on high conviction.",
+        "composite_score": 100,
+        "wave_probability": 95.0
       }
     ],
     "quarantine": {
@@ -3783,6 +3826,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-18 00:46 UTC"
+    "last_evaluated_at": "2026-12-18 14:36 UTC"
   }
 }
