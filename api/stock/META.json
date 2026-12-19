@@ -1,0 +1,916 @@
+{
+  "ticker": "META",
+  "date": "2026-12-18",
+  "current_price": 712.46,
+  "change_pct": 1.23,
+  "is_ignition": false,
+  "ignition_type": "VOL_BREAKOUT",
+  "wave_probability": 41.4,
+  "composite_score": 46,
+  "rvol": 1.235659708312639,
+  "crr": 0.5949814911744118,
+  "target_1": 737.4,
+  "target_2": 755.21,
+  "stop_loss": 694.65,
+  "smart_money": {
+    "politician_buy": false,
+    "jurisdiction_match": false,
+    "matched_committees": [],
+    "congress_score": 0,
+    "politicians": [],
+    "high_jurisdiction_buyers": [],
+    "congress_buy_count": 0,
+    "congress_sell_count": 0,
+    "congress_total_trades": 0,
+    "congress_trades": [],
+    "quiver_stock_url": "https://www.quiverquant.com/congresstrading/stock/META",
+    "capitoltrades_url": "https://www.capitoltrades.com/issuers",
+    "house_disclosure_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+    "senate_disclosure_url": "https://efdsearch.senate.gov/search/",
+    "insider_buy": false,
+    "insider_cluster": false,
+    "insider_score": 0,
+    "total_buy_value_usd": 0,
+    "c_suite_buyers": [],
+    "insider_buy_count": 0,
+    "insider_sell_count": 21,
+    "net_shares": -129576,
+    "unique_buyers": 0,
+    "recent_buys": [],
+    "recent_transactions": [
+      {
+        "date": "2026-12-14",
+        "insider": "OLIVAN JAVIER",
+        "position": "Chief Operating Officer",
+        "type": "SELL",
+        "shares": 1466,
+        "value_usd": 1006878.0,
+        "text": "Sale at price 686.82 per share."
+      },
+      {
+        "date": "2026-12-07",
+        "insider": "OLIVAN JAVIER",
+        "position": "Chief Operating Officer",
+        "type": "SELL",
+        "shares": 1466,
+        "value_usd": 936012.0,
+        "text": "Sale at price 638.48 per share."
+      },
+      {
+        "date": "2026-11-30",
+        "insider": "OLIVAN JAVIER",
+        "position": "Chief Operating Officer",
+        "type": "SELL",
+        "shares": 1466,
+        "value_usd": 925031.0,
+        "text": "Sale at price 630.99 per share."
+      },
+      {
+        "date": "2026-11-23",
+        "insider": "OLIVAN JAVIER",
+        "position": "Chief Operating Officer",
+        "type": "SELL",
+        "shares": 1466,
+        "value_usd": 879600.0,
+        "text": "Sale at price 600.00 per share."
+      },
+      {
+        "date": "2026-11-17",
+        "insider": "LI SUSAN J.",
+        "position": "Chief Financial Officer",
+        "type": "SELL",
+        "shares": 9196,
+        "value_usd": 5720398.0,
+        "text": "Sale at price 620.25 - 625.96 per share."
+      },
+      {
+        "date": "2026-11-17",
+        "insider": "MAHONEY CURTIS J",
+        "position": "Officer",
+        "type": "SELL",
+        "shares": 1559,
+        "value_usd": 974375.0,
+        "text": "Sale at price 625.00 per share."
+      },
+      {
+        "date": "2026-11-17",
+        "insider": "BOSWORTH ANDREW",
+        "position": "Chief Technology Officer",
+        "type": "SELL",
+        "shares": 7847,
+        "value_usd": 4904375.0,
+        "text": "Sale at price 625.00 per share."
+      },
+      {
+        "date": "2026-11-16",
+        "insider": "OLIVAN JAVIER",
+        "position": "Chief Operating Officer",
+        "type": "SELL",
+        "shares": 1568,
+        "value_usd": 1004132.0,
+        "text": "Sale at price 640.39 per share."
+      },
+      {
+        "date": "2026-11-13",
+        "insider": "LI SUSAN J.",
+        "position": "Chief Financial Officer",
+        "type": "SELL",
+        "shares": 2127,
+        "value_usd": 1364875.0,
+        "text": "Sale at price 641.69 per share."
+      },
+      {
+        "date": "2026-11-13",
+        "insider": "COLLISON PATRICK",
+        "position": "Director",
+        "type": "OTHER",
+        "shares": 102,
+        "value_usd": 0.0,
+        "text": ""
+      }
+    ],
+    "openinsider_purchases_url": "http://openinsider.com/screener?s=META&tc=P&xp=1",
+    "openinsider_all_url": "http://openinsider.com/screener?s=META",
+    "sec_edgar_url": "https://www.sec.gov/edgar/browse/?CIK=META",
+    "sentiment_label": "BULLISH",
+    "sentiment_score": 0.276,
+    "discussion_velocity": 0.0,
+    "viral_politician_buzz": false,
+    "is_pelosi_effect": false,
+    "retail_hype_score": 0,
+    "buzz_keywords": [],
+    "social_volume": 40,
+    "pelosi_effect": {
+      "is_active": false,
+      "intensity": "QUIET / DORMANT",
+      "hype_score": 0,
+      "primary_catalyst": "DORMANT",
+      "prominent_figures": [
+        "Corporate CEO / C-Suite"
+      ],
+      "lifecycle_stage": "DORMANT",
+      "narrative_summary": "No active politician copy-trading or viral smart-money chatter detected on social streams.",
+      "matched_keywords": [],
+      "mentions_count": 0,
+      "verbatim_quotes": []
+    },
+    "recent_headlines": [],
+    "contracts": {
+      "total_value_usd": 6337693930.49,
+      "contract_count": 15,
+      "has_major_contract": true,
+      "is_defense_contract": true,
+      "contract_score": 100,
+      "top_agencies": [
+        "National Aeronautics and Space Administration",
+        "Department of Defense",
+        "Department of Homeland Security"
+      ],
+      "top_award_amount_usd": 2022176160.58,
+      "recent_contracts": [
+        {
+          "award_id": "70B01C26C00000006",
+          "generated_internal_id": "CONT_AWD_70B01C26C00000006_7014_-NONE-_-NONE-",
+          "award_permalink_id": "CONT_AWD_70B01C26C00000006_7014_-NONE-_-NONE-",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_70B01C26C00000006_7014_-NONE-_-NONE-",
+          "recipient": "AMI METALS, INC",
+          "amount_usd": 2022176160.58,
+          "agency": "Department of Homeland Security",
+          "sub_agency": "U.S. Customs and Border Protection",
+          "description": "BULK STEEL FOR SOUTHWEST BORDER BARRIER CONSTRUCTION PROJECTS",
+          "action_date": "Active"
+        },
+        {
+          "award_id": "W15QKN08C0451",
+          "generated_internal_id": "CONT_AWD_W15QKN08C0451_9700_-NONE-_-NONE-",
+          "award_permalink_id": "CONT_AWD_W15QKN08C0451_9700_-NONE-_-NONE-",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN08C0451_9700_-NONE-_-NONE-",
+          "recipient": "BAE SYSTEMS GLOBAL COMBAT SYSTEMS LTD",
+          "amount_usd": 985743454.86,
+          "agency": "Department of Defense",
+          "sub_agency": "Department of the Army",
+          "description": "LW155 ARMY QTY",
+          "action_date": "Active"
+        },
+        {
+          "award_id": "80NM0018F0645",
+          "generated_internal_id": "CONT_AWD_80NM0018F0645_8000_80NM0018D0004_8000",
+          "award_permalink_id": "CONT_AWD_80NM0018F0645_8000_80NM0018D0004_8000",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_80NM0018F0645_8000_80NM0018D0004_8000",
+          "recipient": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+          "amount_usd": 826465671.59,
+          "agency": "National Aeronautics and Space Administration",
+          "sub_agency": "National Aeronautics and Space Administration",
+          "description": "PSYCHE: JOURNEY TO A METAL WORLD  THE CONTRACT IS THE SPONSORING AGREEMENT BETWEEN THE NATIONAL AERONAUTICS AND SPACE ADMINISTRATION (NASA) AND THE CALIFORNIA INSTITUTE OF TECHNOLOGY (CONTRACTOR), A PRIVATE NONPROFIT EDUCATIONAL INSTITUTION, WHICH ESTABLISHES THE RELATIONSHIP FOR THE OPERATION OF THE FEDERALLY FUNDED RESEARCH AND DEVELOPMENT CENTER (FFRDC) KNOWN AS THE JET PROPULSION LABORATORY. THE CONTRACTOR, JPL, IS REQUIRED TO PERFORM WORK THAT IS DESIGNATED IN TASK ORDERS ISSUED BY THE NASA MANAGEMENT OFFICE (NMO) CONTRACTING OFFICERS.   NASA - SPONSORED WORK: JPL'S PRIMARY MISSION IS TO SUPPORT THE NASA SCIENCE MISSION DIRECTORATE (SMD) IN CARRYING OUT THE SPECIFIC OBJECTIVES IDENTIFIED IN THE SMD SCIENCE PLAN.  THE FOUR BROAD SCIENTIFIC AREAS ARE: EARTH SCIENCE, PLANETARY SCIENCE, HELIOPHYSICS, AND ASTROPHYSICS.  IN PERFORMANCE OF THIS CONTRACT, JPL SHALL:   1) SUPPLY A BROAD BASE OF SCIENTIFIC AND TECHNICAL CAPABILITIES RELEVANT TO NASA PROGRAM AND PROJECT RESPONSIBILITIES AND ASSIGNMENTS. 2) FOSTER ITS UNIQUE RELATIONSHIP WITH A TOP-TIER UNIVERSITY TO FACILITATE THE INVOLVEMENT OF SCIENTISTS, ENGINEERS, AND STUDENTS FROM THE UNIVERSITY AND RESEARCH COMMUNITIES IN NASA MISSION AND IN SUPPORTING OTHER GOVERNMENT AGENCIES. 3) SUPPORT NASA IN ENABLING PROGRAM AND INSTITUTIONAL CAPABILITIES. 4) DEVELOP SPACECRAFT AND INSTRUMENTS THAT ARE SENT TO VARIOUS DESTINATIONS WITH OUR SOLAR SYSTEM, INCLUDING EARTH ORBIT, PLANETS, PLANETARY SATELLITES, ASTEROIDS, AND COMETS.  THESE MISSIONS MAY BE ORBITERS, LANDERS, OR ROVERS, AND TYPICALLY INCLUDE CUTTING-EDGE TECHNOLOGIES REQUIRED TO MEET SCIENTIFIC REQUIREMENTS. 5) PERFORM PROJECT TASKS INVOLVING: (I) AUTONOMOUS DEEP-SPACE, INNER-SPACE AND EARTH-ORBITING SPACECRAFT OR MAJOR SUBSYSTEMS, (II) EXPERIMENTS, INSTRUMENTS, OR OTHER DEVICES WHICH MAY BE CARRIED AS PAYLOAD ON SPACECRAFTS IN MISSIONS MANAGED BY OTHERS, AND/OR (III) GROUND-BASED SYSTEMS. 6) BEYOND ITS PRIMARY MISSION, JPL MAY PERFORM WORK FOR OTHER NASA MISSION DIRECTORATES OR OFFICES. 7) JPL IS ALSO RESPONSIBLE FOR THE OPERATION, RESEARCH, TECHNOLOGY INSERTION, AND MANAGEMENT OF NASA S DEEP SPACE NETWORK TO PROVIDE TELECOMMUNICATION AND OPERATION SERVICES, INCLUDING DATA ACQUISITION AND DATA DELIVERY REQUIRED TO MEET ESTABLISHED AGENCY OBJECTIVES. 8) JPL IS ALSO REQUIRED TO MAINTAIN AND CONDUCT AN EDUCATION PROGRAM IN CLOSE COORDINATION WITH THE NASA HEADQUARTERS EDUCATION OFFICE, THE ACADEMIC COMMUNITY AT LARGE, AND IN SUPPORT TO NASA STRATEGIC OBJECTIVES TO IMPROVE STUDENT RETENTION IN THE SCIENCE, TECHNOLOGY, ENGINEERING, AND MATHEMATICS (STEM) DISCIPLINES.   WORK FOR NON-NASA SPONSORS:  JPL MAY PERFORM WORK FOR NON-NASA SPONSORS.  THIS WORK WILL BE DESIGNATED IN TASK ORDERS ISSUED BY NMO CONTRACTING OFFICERS BASED ON TASK PLANS INITIATED BY THE CONTRACTOR.",
+          "action_date": "Active"
+        },
+        {
+          "award_id": "W15QKN26F0176",
+          "generated_internal_id": "CONT_AWD_W15QKN26F0176_9700_W15QKN24D0052_9700",
+          "award_permalink_id": "CONT_AWD_W15QKN26F0176_9700_W15QKN24D0052_9700",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN26F0176_9700_W15QKN24D0052_9700",
+          "recipient": "GENERAL DYNAMICS OTS (WILKES BARRE), LLC",
+          "amount_usd": 367836131.11,
+          "agency": "Department of Defense",
+          "sub_agency": "Department of the Army",
+          "description": "MANUFACTURE AND DELIVER 155MM M795 METAL PART ASSEMBLIES",
+          "action_date": "Active"
+        },
+        {
+          "award_id": "N0002424C5324",
+          "generated_internal_id": "CONT_AWD_N0002424C5324_9700_-NONE-_-NONE-",
+          "award_permalink_id": "CONT_AWD_N0002424C5324_9700_-NONE-_-NONE-",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_N0002424C5324_9700_-NONE-_-NONE-",
+          "recipient": "BAE SYSTEMS LAND & ARMAMENTS L.P.",
+          "amount_usd": 316233751.0,
+          "agency": "Department of Defense",
+          "sub_agency": "Department of the Navy",
+          "description": "FY24-27 CANISTER PRODUCTION REQUIREMENTS",
+          "action_date": "Active"
+        },
+        {
+          "award_id": "W15QKN26FA318",
+          "generated_internal_id": "CONT_AWD_W15QKN26FA318_9700_W15QKN25D0031_9700",
+          "award_permalink_id": "CONT_AWD_W15QKN26FA318_9700_W15QKN25D0031_9700",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN26FA318_9700_W15QKN25D0031_9700",
+          "recipient": "TOMER - A GOVERNMENT-OWNED COMPANY LTD",
+          "amount_usd": 250944564.18,
+          "agency": "Department of Defense",
+          "sub_agency": "Department of the Army",
+          "description": "DELIVERY ORDER OF M1208 PROJECTILES AND METAL PARTS LOT BALLISTIC TESTING",
+          "action_date": "Active"
+        },
+        {
+          "award_id": "SP800026F0036",
+          "generated_internal_id": "CONT_AWD_SP800026F0036_9700_SP800026D0012_9700",
+          "award_permalink_id": "CONT_AWD_SP800026F0036_9700_SP800026D0012_9700",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_SP800026F0036_9700_SP800026D0012_9700",
+          "recipient": "GLENCORE LTD.",
+          "amount_usd": 240325289.5,
+          "agency": "Department of Defense",
+          "sub_agency": "Defense Logistics Agency",
+          "description": "COBALT DELIVERY ORDER 2",
+          "action_date": "Active"
+        },
+        {
+          "award_id": "W15QKN21F0097",
+          "generated_internal_id": "CONT_AWD_W15QKN21F0097_9700_W15QKN19D0084_9700",
+          "award_permalink_id": "CONT_AWD_W15QKN21F0097_9700_W15QKN19D0084_9700",
+          "award_url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN21F0097_9700_W15QKN19D0084_9700",
+          "recipient": "GENERAL DYNAMICS OTS (WILKES BARRE), LLC",
+          "amount_usd": 230428501.52,
+          "agency": "Department of Defense",
+          "sub_agency": "Department of the Army",
+          "description": "M795 METAL PARTS",
+          "action_date": "Active"
+        }
+      ],
+      "usaspending_search_url": "https://www.usaspending.gov/search/?keyword=META",
+      "usaspending_recipient_url": "https://www.usaspending.gov/recipient"
+    }
+  },
+  "checks": [
+    {
+      "rule": "Institutional Volume Surge",
+      "passed": false,
+      "detail": "RVOL is 1.24x (required >= 1.50x or >= 1.30x on squeeze)"
+    },
+    {
+      "rule": "Closing Range Strength",
+      "passed": false,
+      "detail": "Finished at 59.5% of daily range (required >= 68%)"
+    },
+    {
+      "rule": "Structural Range Expansion",
+      "passed": true,
+      "detail": "Cleared 20-day resistance or Upper Bollinger Band"
+    },
+    {
+      "rule": "Fast EMA Trend Stack",
+      "passed": true,
+      "detail": "Price ($712.46) > 5 EMA ($689.64) >= 20 EMA ($657.49)"
+    },
+    {
+      "rule": "Anti-Exhaustion Safe Zone",
+      "passed": true,
+      "detail": "Price is +8.4% from 20 EMA (max safe limit +8.5%)"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-09-25",
+      "open": 768.26,
+      "high": 768.98,
+      "low": 745.97,
+      "close": 751.09,
+      "volume": 25826700,
+      "ema5": 742.34,
+      "ema20": 676.81
+    },
+    {
+      "date": "2026-09-28",
+      "open": 749.47,
+      "high": 750.01,
+      "low": 712.65,
+      "close": 715.07,
+      "volume": 27943100,
+      "ema5": 733.25,
+      "ema20": 680.46
+    },
+    {
+      "date": "2026-09-29",
+      "open": 724.45,
+      "high": 739.88,
+      "low": 714.55,
+      "close": 738.23,
+      "volume": 23591100,
+      "ema5": 734.91,
+      "ema20": 685.96
+    },
+    {
+      "date": "2026-09-30",
+      "open": 729.71,
+      "high": 737.69,
+      "low": 720.75,
+      "close": 724.63,
+      "volume": 19293000,
+      "ema5": 731.48,
+      "ema20": 689.64
+    },
+    {
+      "date": "2026-10-01",
+      "open": 727.97,
+      "high": 735.32,
+      "low": 720.96,
+      "close": 725.38,
+      "volume": 12408400,
+      "ema5": 729.45,
+      "ema20": 693.04
+    },
+    {
+      "date": "2026-10-02",
+      "open": 732.69,
+      "high": 741.01,
+      "low": 725.65,
+      "close": 727.52,
+      "volume": 12964100,
+      "ema5": 728.8,
+      "ema20": 696.33
+    },
+    {
+      "date": "2026-10-05",
+      "open": 727.15,
+      "high": 746.13,
+      "low": 726.56,
+      "close": 741.33,
+      "volume": 15215300,
+      "ema5": 732.98,
+      "ema20": 700.61
+    },
+    {
+      "date": "2026-10-06",
+      "open": 746.16,
+      "high": 747.03,
+      "low": 736.13,
+      "close": 738.32,
+      "volume": 12563100,
+      "ema5": 734.76,
+      "ema20": 704.2
+    },
+    {
+      "date": "2026-10-07",
+      "open": 737.73,
+      "high": 737.73,
+      "low": 719.6,
+      "close": 720.76,
+      "volume": 13231600,
+      "ema5": 730.09,
+      "ema20": 705.78
+    },
+    {
+      "date": "2026-10-08",
+      "open": 723.99,
+      "high": 724.4,
+      "low": 711.14,
+      "close": 720.34,
+      "volume": 16041100,
+      "ema5": 726.84,
+      "ema20": 707.17
+    },
+    {
+      "date": "2026-10-09",
+      "open": 725.96,
+      "high": 727.51,
+      "low": 715.65,
+      "close": 718.12,
+      "volume": 12619900,
+      "ema5": 723.93,
+      "ema20": 708.21
+    },
+    {
+      "date": "2026-10-12",
+      "open": 727.94,
+      "high": 751.67,
+      "low": 727.08,
+      "close": 742.39,
+      "volume": 24882400,
+      "ema5": 730.09,
+      "ema20": 711.47
+    },
+    {
+      "date": "2026-10-13",
+      "open": 735.43,
+      "high": 770.68,
+      "low": 734.28,
+      "close": 761.92,
+      "volume": 22706200,
+      "ema5": 740.7,
+      "ema20": 716.27
+    },
+    {
+      "date": "2026-10-14",
+      "open": 760.17,
+      "high": 760.92,
+      "low": 733.73,
+      "close": 736.98,
+      "volume": 16236300,
+      "ema5": 739.46,
+      "ema20": 718.24
+    },
+    {
+      "date": "2026-10-15",
+      "open": 726.01,
+      "high": 743.4,
+      "low": 715.03,
+      "close": 736.16,
+      "volume": 16891500,
+      "ema5": 738.36,
+      "ema20": 719.95
+    },
+    {
+      "date": "2026-10-16",
+      "open": 736.14,
+      "high": 737.93,
+      "low": 702.17,
+      "close": 708.79,
+      "volume": 20643800,
+      "ema5": 728.5,
+      "ema20": 718.89
+    },
+    {
+      "date": "2026-10-19",
+      "open": 706.62,
+      "high": 708.29,
+      "low": 693.33,
+      "close": 704.9,
+      "volume": 16260900,
+      "ema5": 720.63,
+      "ema20": 717.55
+    },
+    {
+      "date": "2026-10-20",
+      "open": 694.45,
+      "high": 695.98,
+      "low": 680.53,
+      "close": 693.72,
+      "volume": 17049100,
+      "ema5": 711.66,
+      "ema20": 715.28
+    },
+    {
+      "date": "2026-10-21",
+      "open": 697.07,
+      "high": 712.68,
+      "low": 689.15,
+      "close": 696.99,
+      "volume": 29203900,
+      "ema5": 706.77,
+      "ema20": 713.54
+    },
+    {
+      "date": "2026-10-22",
+      "open": 675.83,
+      "high": 680.55,
+      "low": 639.2,
+      "close": 648.35,
+      "volume": 40571000,
+      "ema5": 687.3,
+      "ema20": 707.33
+    },
+    {
+      "date": "2026-10-23",
+      "open": 637.69,
+      "high": 647.54,
+      "low": 632.79,
+      "close": 642.13,
+      "volume": 14791600,
+      "ema5": 672.24,
+      "ema20": 701.12
+    },
+    {
+      "date": "2026-10-26",
+      "open": 637.87,
+      "high": 647.2,
+      "low": 627.32,
+      "close": 630.08,
+      "volume": 30913600,
+      "ema5": 658.19,
+      "ema20": 694.36
+    },
+    {
+      "date": "2026-10-27",
+      "open": 626.59,
+      "high": 627.98,
+      "low": 618.74,
+      "close": 619.72,
+      "volume": 51334100,
+      "ema5": 645.36,
+      "ema20": 687.25
+    },
+    {
+      "date": "2026-10-28",
+      "open": 621.37,
+      "high": 623.94,
+      "low": 608.53,
+      "close": 612.02,
+      "volume": 35110900,
+      "ema5": 634.25,
+      "ema20": 680.08
+    },
+    {
+      "date": "2026-10-29",
+      "open": 620.82,
+      "high": 634.2,
+      "low": 616.33,
+      "close": 624.04,
+      "volume": 31276200,
+      "ema5": 630.85,
+      "ema20": 674.75
+    },
+    {
+      "date": "2026-10-30",
+      "open": 614.04,
+      "high": 625.89,
+      "low": 609.66,
+      "close": 614.52,
+      "volume": 25364700,
+      "ema5": 625.41,
+      "ema20": 669.01
+    },
+    {
+      "date": "2026-11-02",
+      "open": 613.97,
+      "high": 621.22,
+      "low": 605.95,
+      "close": 606.27,
+      "volume": 19496500,
+      "ema5": 619.03,
+      "ema20": 663.04
+    },
+    {
+      "date": "2026-11-03",
+      "open": 610.29,
+      "high": 624.36,
+      "low": 609.63,
+      "close": 620.56,
+      "volume": 13731300,
+      "ema5": 619.54,
+      "ema20": 658.99
+    },
+    {
+      "date": "2026-11-04",
+      "open": 640.66,
+      "high": 642.6,
+      "low": 624.02,
+      "close": 629.52,
+      "volume": 32441800,
+      "ema5": 622.86,
+      "ema20": 656.18
+    },
+    {
+      "date": "2026-11-05",
+      "open": 631.82,
+      "high": 634.5,
+      "low": 583.35,
+      "close": 604.62,
+      "volume": 28676200,
+      "ema5": 616.78,
+      "ema20": 651.27
+    },
+    {
+      "date": "2026-11-06",
+      "open": 606.87,
+      "high": 625.12,
+      "low": 606.2,
+      "close": 609.68,
+      "volume": 15705500,
+      "ema5": 614.42,
+      "ema20": 647.31
+    },
+    {
+      "date": "2026-11-09",
+      "open": 630.57,
+      "high": 646.76,
+      "low": 629.52,
+      "close": 640.88,
+      "volume": 19143300,
+      "ema5": 623.24,
+      "ema20": 646.7
+    },
+    {
+      "date": "2026-11-10",
+      "open": 637.49,
+      "high": 646.79,
+      "low": 635.01,
+      "close": 640.9,
+      "volume": 13030600,
+      "ema5": 629.12,
+      "ema20": 646.15
+    },
+    {
+      "date": "2026-11-11",
+      "open": 646.25,
+      "high": 647.95,
+      "low": 627.49,
+      "close": 628.29,
+      "volume": 15628600,
+      "ema5": 628.85,
+      "ema20": 644.45
+    },
+    {
+      "date": "2026-11-12",
+      "open": 624.87,
+      "high": 629.84,
+      "low": 618.45,
+      "close": 623.13,
+      "volume": 10341800,
+      "ema5": 626.94,
+      "ema20": 642.42
+    },
+    {
+      "date": "2026-11-13",
+      "open": 626.73,
+      "high": 643.42,
+      "low": 624.31,
+      "close": 641.2,
+      "volume": 15151000,
+      "ema5": 631.69,
+      "ema20": 642.3
+    },
+    {
+      "date": "2026-11-16",
+      "open": 639.51,
+      "high": 640.21,
+      "low": 619.67,
+      "close": 625.93,
+      "volume": 11577900,
+      "ema5": 629.77,
+      "ema20": 640.74
+    },
+    {
+      "date": "2026-11-17",
+      "open": 623.73,
+      "high": 627.0,
+      "low": 613.04,
+      "close": 618.4,
+      "volume": 12971800,
+      "ema5": 625.98,
+      "ema20": 638.61
+    },
+    {
+      "date": "2026-11-18",
+      "open": 619.64,
+      "high": 620.34,
+      "low": 609.83,
+      "close": 615.91,
+      "volume": 10428700,
+      "ema5": 622.62,
+      "ema20": 636.45
+    },
+    {
+      "date": "2026-11-19",
+      "open": 624.18,
+      "high": 629.58,
+      "low": 595.32,
+      "close": 595.76,
+      "volume": 15358500,
+      "ema5": 613.67,
+      "ema20": 632.58
+    },
+    {
+      "date": "2026-11-20",
+      "open": 583.46,
+      "high": 588.24,
+      "low": 558.25,
+      "close": 560.41,
+      "volume": 25687200,
+      "ema5": 595.92,
+      "ema20": 625.7
+    },
+    {
+      "date": "2026-11-23",
+      "open": 591.27,
+      "high": 602.0,
+      "low": 579.34,
+      "close": 597.14,
+      "volume": 19106900,
+      "ema5": 596.33,
+      "ema20": 622.98
+    },
+    {
+      "date": "2026-11-24",
+      "open": 589.05,
+      "high": 599.86,
+      "low": 583.81,
+      "close": 589.37,
+      "volume": 12181600,
+      "ema5": 594.01,
+      "ema20": 619.78
+    },
+    {
+      "date": "2026-11-25",
+      "open": 574.9,
+      "high": 610.59,
+      "low": 567.32,
+      "close": 609.42,
+      "volume": 18668200,
+      "ema5": 599.15,
+      "ema20": 618.8
+    },
+    {
+      "date": "2026-11-27",
+      "open": 627.91,
+      "high": 636.13,
+      "low": 620.33,
+      "close": 628.48,
+      "volume": 11143500,
+      "ema5": 608.92,
+      "ema20": 619.72
+    },
+    {
+      "date": "2026-11-30",
+      "open": 630.35,
+      "high": 641.36,
+      "low": 621.33,
+      "close": 632.99,
+      "volume": 19381400,
+      "ema5": 616.94,
+      "ema20": 620.98
+    },
+    {
+      "date": "2026-12-01",
+      "open": 633.37,
+      "high": 652.05,
+      "low": 631.31,
+      "close": 647.48,
+      "volume": 14918200,
+      "ema5": 627.12,
+      "ema20": 623.5
+    },
+    {
+      "date": "2026-12-02",
+      "open": 650.74,
+      "high": 655.25,
+      "low": 637.22,
+      "close": 645.81,
+      "volume": 12072300,
+      "ema5": 633.35,
+      "ema20": 625.63
+    },
+    {
+      "date": "2026-12-03",
+      "open": 635.88,
+      "high": 636.48,
+      "low": 624.52,
+      "close": 627.03,
+      "volume": 10509200,
+      "ema5": 631.24,
+      "ema20": 625.76
+    },
+    {
+      "date": "2026-12-04",
+      "open": 630.69,
+      "high": 650.79,
+      "low": 621.97,
+      "close": 625.22,
+      "volume": 13634100,
+      "ema5": 629.24,
+      "ema20": 625.71
+    },
+    {
+      "date": "2026-12-07",
+      "open": 637.57,
+      "high": 658.68,
+      "low": 636.83,
+      "close": 650.1,
+      "volume": 15804100,
+      "ema5": 636.19,
+      "ema20": 628.03
+    },
+    {
+      "date": "2026-12-08",
+      "open": 659.47,
+      "high": 668.79,
+      "low": 654.7,
+      "close": 660.12,
+      "volume": 16845500,
+      "ema5": 644.17,
+      "ema20": 631.09
+    },
+    {
+      "date": "2026-12-09",
+      "open": 661.44,
+      "high": 662.24,
+      "low": 639.26,
+      "close": 650.67,
+      "volume": 12454800,
+      "ema5": 646.34,
+      "ema20": 632.95
+    },
+    {
+      "date": "2026-12-10",
+      "open": 656.11,
+      "high": 672.91,
+      "low": 642.31,
+      "close": 648.84,
+      "volume": 14893100,
+      "ema5": 647.17,
+      "ema20": 634.47
+    },
+    {
+      "date": "2026-12-11",
+      "open": 667.54,
+      "high": 687.47,
+      "low": 660.03,
+      "close": 686.82,
+      "volume": 22289800,
+      "ema5": 660.39,
+      "ema20": 639.45
+    },
+    {
+      "date": "2026-12-14",
+      "open": 687.56,
+      "high": 692.65,
+      "low": 657.19,
+      "close": 659.14,
+      "volume": 16389400,
+      "ema5": 659.97,
+      "ema20": 641.33
+    },
+    {
+      "date": "2026-12-15",
+      "open": 674.65,
+      "high": 678.41,
+      "low": 657.71,
+      "close": 657.72,
+      "volume": 11932600,
+      "ema5": 659.22,
+      "ema20": 642.89
+    },
+    {
+      "date": "2026-12-16",
+      "open": 668.9,
+      "high": 681.31,
+      "low": 661.55,
+      "close": 677.91,
+      "volume": 13283000,
+      "ema5": 665.45,
+      "ema20": 646.22
+    },
+    {
+      "date": "2026-12-17",
+      "open": 692.03,
+      "high": 712.45,
+      "low": 687.5,
+      "close": 703.8,
+      "volume": 17002300,
+      "ema5": 678.23,
+      "ema20": 651.71
+    },
+    {
+      "date": "2026-12-18",
+      "open": 710.09,
+      "high": 716.38,
+      "low": 706.7,
+      "close": 712.46,
+      "volume": 19636729,
+      "ema5": 689.64,
+      "ema20": 657.49
+    }
+  ],
+  "name": "Meta Platforms Inc.",
+  "category": "Mega-Cap & Enterprise Cloud",
+  "role": "Open-source AI leader and massive compute spender",
+  "technicals": {
+    "rvol_20d": 1.24,
+    "crr": 0.59,
+    "bb_width": 0.232,
+    "ema5": 689.64,
+    "ema20": 657.49,
+    "volume": 19636729,
+    "vol_sma20": 15891696,
+    "high": 716.38,
+    "low": 706.7,
+    "open": 710.09
+  }
+}
