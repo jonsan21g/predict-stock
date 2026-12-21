@@ -24,26 +24,15 @@
     "history": []
   },
   "bot": {
-    "cash": 24525.30999999999,
+    "cash": 27442.22999999999,
     "positions": [
-      {
-        "ticker": "META",
-        "shares": 4,
-        "avg_price": 706.11,
-        "cost_basis": 2824.44,
-        "opened_at": "2026-12-17 15:01 UTC",
-        "peak_price": 734.4,
-        "partial_harvested": true,
-        "trailing_stop": 716.7,
-        "sector": "MEGACAP_INFRASTRUCTURE"
-      },
       {
         "ticker": "MSFT",
         "shares": 4,
         "avg_price": 441.02,
         "cost_basis": 1764.08,
         "opened_at": "2026-12-17 17:01 UTC",
-        "peak_price": 462.09,
+        "peak_price": 465.14,
         "partial_harvested": true,
         "trailing_stop": 452.05,
         "sector": "MEGACAP_INFRASTRUCTURE"
@@ -478,6 +467,17 @@
         "price": 207.69,
         "total_usd": 2284.59,
         "realized_pnl": 113.41
+      },
+      {
+        "id": "tx_b_40",
+        "time": "2026-12-21 16:01 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "META",
+        "shares": 4,
+        "price": 729.23,
+        "total_usd": 2916.92,
+        "realized_pnl": 92.48
       }
     ],
     "decision_logs": [
@@ -3977,6 +3977,16 @@
         "rationale": "48-Hour Momentum Stagnation Harvest (+5.2% gain after 72h). Recycled capital for fresh Day-1 wave ignition.",
         "realized_pnl": 113.41,
         "pnl_pct": 5.22
+      },
+      {
+        "time": "2026-12-21 16:01 UTC",
+        "action": "SELL",
+        "ticker": "META",
+        "shares": 4,
+        "price": 729.23,
+        "rationale": "48-Hour Momentum Stagnation Harvest (+3.3% gain after 97h). Recycled capital for fresh Day-1 wave ignition.",
+        "realized_pnl": 92.48,
+        "pnl_pct": 3.27
       }
     ],
     "quarantine": {
@@ -3989,6 +3999,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-21 15:01 UTC"
+    "last_evaluated_at": "2026-12-21 16:01 UTC"
   }
 }
