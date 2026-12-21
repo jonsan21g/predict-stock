@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 18651.75999999999,
+    "cash": 20037.51999999999,
     "positions": [
       {
         "ticker": "META",
@@ -32,20 +32,20 @@
         "avg_price": 706.11,
         "cost_basis": 4942.77,
         "opened_at": "2026-12-17 15:01 UTC",
-        "peak_price": 714.74,
+        "peak_price": 723.93,
         "partial_harvested": false,
-        "trailing_stop": 688.46,
+        "trailing_stop": 706.11,
         "sector": "MEGACAP_INFRASTRUCTURE"
       },
       {
         "ticker": "MSFT",
-        "shares": 7,
+        "shares": 4,
         "avg_price": 441.02,
-        "cost_basis": 3087.14,
+        "cost_basis": 1764.08,
         "opened_at": "2026-12-17 17:01 UTC",
-        "peak_price": 453.68,
-        "partial_harvested": false,
-        "trailing_stop": 441.02,
+        "peak_price": 461.92,
+        "partial_harvested": true,
+        "trailing_stop": 452.05,
         "sector": "MEGACAP_INFRASTRUCTURE"
       },
       {
@@ -54,9 +54,9 @@
         "avg_price": 197.38,
         "cost_basis": 2171.18,
         "opened_at": "2026-12-18 14:36 UTC",
-        "peak_price": 204.76,
+        "peak_price": 209.08,
         "partial_harvested": true,
-        "trailing_stop": 200.34,
+        "trailing_stop": 205.28,
         "sector": "AI_COMPUTE_SYSTEMS"
       }
     ],
@@ -456,6 +456,17 @@
         "price": 141.23,
         "total_usd": 3813.21,
         "realized_pnl": 233.28
+      },
+      {
+        "id": "tx_b_37",
+        "time": "2026-12-21 14:35 UTC",
+        "participant": "BOT",
+        "action": "SELL (PARTIAL)",
+        "ticker": "MSFT",
+        "shares": 3,
+        "price": 461.92,
+        "total_usd": 1385.76,
+        "realized_pnl": 62.7
       }
     ],
     "decision_logs": [
@@ -3925,6 +3936,16 @@
         "rationale": "Full Target 2 Hit (+6.5% gain). Locked in profit on remaining runner to recycle capital.",
         "realized_pnl": 233.28,
         "pnl_pct": 6.52
+      },
+      {
+        "time": "2026-12-21 14:35 UTC",
+        "action": "SELL_PARTIAL",
+        "ticker": "MSFT",
+        "shares": 3,
+        "price": 461.92,
+        "rationale": "Target 1 Harvest (+4.7% gain). Sold 50% (3 sh) to lock profit into bankroll. Trailing stop on remaining 4 runner shares elevated to Breakeven ($441.02).",
+        "realized_pnl": 62.7,
+        "pnl_pct": 4.74
       }
     ],
     "quarantine": {
@@ -3937,6 +3958,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-19 00:40 UTC"
+    "last_evaluated_at": "2026-12-21 14:35 UTC"
   }
 }
