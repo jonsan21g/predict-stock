@@ -32,7 +32,7 @@
         "avg_price": 760.28,
         "cost_basis": 6842.52,
         "opened_at": "2026-12-22 14:36 UTC",
-        "peak_price": 763.0,
+        "peak_price": 773.91,
         "partial_harvested": false,
         "trailing_stop": 741.27,
         "sector": "SEMICONDUCTORS"
@@ -4042,6 +4042,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-22 15:01 UTC"
+    "last_evaluated_at": "2026-12-22 16:01 UTC"
   }
 }
