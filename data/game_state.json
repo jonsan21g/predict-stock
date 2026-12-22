@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 22446.38999999999,
+    "cash": 17304.259999999987,
     "positions": [
       {
         "ticker": "MU",
@@ -36,6 +36,17 @@
         "partial_harvested": false,
         "trailing_stop": 741.27,
         "sector": "SEMICONDUCTORS"
+      },
+      {
+        "ticker": "META",
+        "shares": 7,
+        "avg_price": 734.59,
+        "cost_basis": 5142.13,
+        "opened_at": "2026-12-22 19:01 UTC",
+        "peak_price": 734.59,
+        "partial_harvested": false,
+        "trailing_stop": 716.23,
+        "sector": "MEGACAP_INFRASTRUCTURE"
       }
     ],
     "history": [
@@ -499,6 +510,17 @@
         "shares": 9,
         "price": 760.28,
         "total_usd": 6842.52,
+        "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_43",
+        "time": "2026-12-22 19:01 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "META",
+        "shares": 7,
+        "price": 734.59,
+        "total_usd": 5142.13,
         "realized_pnl": 0.0
       }
     ],
@@ -4030,6 +4052,17 @@
         "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 93.8%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $6,842.52 (25% of cash) on high conviction.",
         "composite_score": 100,
         "wave_probability": 93.8
+      },
+      {
+        "time": "2026-12-22 19:01 UTC",
+        "action": "BUY",
+        "ticker": "META",
+        "shares": 7,
+        "price": 734.59,
+        "total_usd": 5142.13,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 93.3%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $5,142.13 (25% of cash) on high conviction.",
+        "composite_score": 100,
+        "wave_probability": 93.3
       }
     ],
     "quarantine": {
@@ -4042,6 +4075,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-22 18:01 UTC"
+    "last_evaluated_at": "2026-12-22 19:01 UTC"
   }
 }
