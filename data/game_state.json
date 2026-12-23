@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 17304.259999999987,
+    "cash": 13094.599999999988,
     "positions": [
       {
         "ticker": "MU",
@@ -47,6 +47,17 @@
         "partial_harvested": false,
         "trailing_stop": 716.23,
         "sector": "MEGACAP_INFRASTRUCTURE"
+      },
+      {
+        "ticker": "QCOM",
+        "shares": 26,
+        "avg_price": 161.91,
+        "cost_basis": 4209.66,
+        "opened_at": "2026-12-23 14:36 UTC",
+        "peak_price": 161.91,
+        "partial_harvested": false,
+        "trailing_stop": 157.86,
+        "sector": "SEMICONDUCTORS"
       }
     ],
     "history": [
@@ -521,6 +532,17 @@
         "shares": 7,
         "price": 734.59,
         "total_usd": 5142.13,
+        "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_44",
+        "time": "2026-12-23 14:36 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "QCOM",
+        "shares": 26,
+        "price": 161.91,
+        "total_usd": 4209.66,
         "realized_pnl": 0.0
       }
     ],
@@ -4083,6 +4105,17 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-23 14:36 UTC",
+        "action": "BUY",
+        "ticker": "QCOM",
+        "shares": 26,
+        "price": 161.91,
+        "total_usd": 4209.66,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 83.4%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $4,209.66 (25% of cash) on high conviction.",
+        "composite_score": 90,
+        "wave_probability": 83.4
       }
     ],
     "quarantine": {
@@ -4095,6 +4128,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-23 01:28 UTC"
+    "last_evaluated_at": "2026-12-23 14:36 UTC"
   }
 }
