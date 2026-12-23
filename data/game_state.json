@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 13094.599999999988,
+    "cash": 9931.599999999988,
     "positions": [
       {
         "ticker": "MU",
@@ -32,7 +32,7 @@
         "avg_price": 760.28,
         "cost_basis": 6842.52,
         "opened_at": "2026-12-22 14:36 UTC",
-        "peak_price": 773.92,
+        "peak_price": 776.12,
         "partial_harvested": false,
         "trailing_stop": 741.27,
         "sector": "SEMICONDUCTORS"
@@ -54,10 +54,21 @@
         "avg_price": 161.91,
         "cost_basis": 4209.66,
         "opened_at": "2026-12-23 14:36 UTC",
-        "peak_price": 161.91,
+        "peak_price": 163.78,
         "partial_harvested": false,
         "trailing_stop": 157.86,
         "sector": "SEMICONDUCTORS"
+      },
+      {
+        "ticker": "SPCX",
+        "shares": 20,
+        "avg_price": 158.15,
+        "cost_basis": 3163.0,
+        "opened_at": "2026-12-23 15:01 UTC",
+        "peak_price": 158.15,
+        "partial_harvested": false,
+        "trailing_stop": 154.2,
+        "sector": "MEGACAP_INFRASTRUCTURE"
       }
     ],
     "history": [
@@ -543,6 +554,17 @@
         "shares": 26,
         "price": 161.91,
         "total_usd": 4209.66,
+        "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_45",
+        "time": "2026-12-23 15:01 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "SPCX",
+        "shares": 20,
+        "price": 158.15,
+        "total_usd": 3163.0,
         "realized_pnl": 0.0
       }
     ],
@@ -4116,6 +4138,17 @@
         "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 83.4%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $4,209.66 (25% of cash) on high conviction.",
         "composite_score": 90,
         "wave_probability": 83.4
+      },
+      {
+        "time": "2026-12-23 15:01 UTC",
+        "action": "BUY",
+        "ticker": "SPCX",
+        "shares": 20,
+        "price": 158.15,
+        "total_usd": 3163.0,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 83.7%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $3,163.00 (25% of cash) on high conviction.",
+        "composite_score": 90,
+        "wave_probability": 83.7
       }
     ],
     "quarantine": {
@@ -4128,6 +4161,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-23 14:36 UTC"
+    "last_evaluated_at": "2026-12-23 15:01 UTC"
   }
 }
