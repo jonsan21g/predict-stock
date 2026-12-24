@@ -24,26 +24,15 @@
     "history": []
   },
   "bot": {
-    "cash": 9931.599999999988,
+    "cash": 16897.599999999988,
     "positions": [
-      {
-        "ticker": "MU",
-        "shares": 9,
-        "avg_price": 760.28,
-        "cost_basis": 6842.52,
-        "opened_at": "2026-12-22 14:36 UTC",
-        "peak_price": 776.12,
-        "partial_harvested": false,
-        "trailing_stop": 741.27,
-        "sector": "SEMICONDUCTORS"
-      },
       {
         "ticker": "META",
         "shares": 7,
         "avg_price": 734.59,
         "cost_basis": 5142.13,
         "opened_at": "2026-12-22 19:01 UTC",
-        "peak_price": 734.59,
+        "peak_price": 737.55,
         "partial_harvested": false,
         "trailing_stop": 716.23,
         "sector": "MEGACAP_INFRASTRUCTURE"
@@ -566,6 +555,17 @@
         "price": 158.15,
         "total_usd": 3163.0,
         "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_46",
+        "time": "2026-12-24 14:36 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "MU",
+        "shares": 9,
+        "price": 774.0,
+        "total_usd": 6966.0,
+        "realized_pnl": 123.48
       }
     ],
     "decision_logs": [
@@ -4249,6 +4249,16 @@
         "rationale": "Max Active Holdings Cap Reached (4/4 positions). Preserving cash reserve to maintain sniper focus.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-24 14:36 UTC",
+        "action": "SELL",
+        "ticker": "MU",
+        "shares": 9,
+        "price": 774.0,
+        "rationale": "48-Hour Momentum Stagnation Harvest (+1.8% gain after 48h). Recycled capital for fresh Day-1 wave ignition.",
+        "realized_pnl": 123.48,
+        "pnl_pct": 1.8
       }
     ],
     "quarantine": {
@@ -4261,6 +4271,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-24 01:33 UTC"
+    "last_evaluated_at": "2026-12-24 14:36 UTC"
   }
 }
