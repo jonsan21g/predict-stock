@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 16897.599999999988,
+    "cash": 21186.559999999987,
     "positions": [
       {
         "ticker": "META",
@@ -36,17 +36,6 @@
         "partial_harvested": false,
         "trailing_stop": 716.23,
         "sector": "MEGACAP_INFRASTRUCTURE"
-      },
-      {
-        "ticker": "QCOM",
-        "shares": 26,
-        "avg_price": 161.91,
-        "cost_basis": 4209.66,
-        "opened_at": "2026-12-23 14:36 UTC",
-        "peak_price": 165.69,
-        "partial_harvested": false,
-        "trailing_stop": 157.86,
-        "sector": "SEMICONDUCTORS"
       },
       {
         "ticker": "SPCX",
@@ -566,6 +555,17 @@
         "price": 774.0,
         "total_usd": 6966.0,
         "realized_pnl": 123.48
+      },
+      {
+        "id": "tx_b_47",
+        "time": "2026-12-25 14:36 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "QCOM",
+        "shares": 26,
+        "price": 164.96,
+        "total_usd": 4288.96,
+        "realized_pnl": 79.3
       }
     ],
     "decision_logs": [
@@ -4279,6 +4279,16 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-25 14:36 UTC",
+        "action": "SELL",
+        "ticker": "QCOM",
+        "shares": 26,
+        "price": 164.96,
+        "rationale": "48-Hour Momentum Stagnation Harvest (+1.9% gain after 48h). Recycled capital for fresh Day-1 wave ignition.",
+        "realized_pnl": 79.3,
+        "pnl_pct": 1.88
       }
     ],
     "quarantine": {
@@ -4291,6 +4301,6 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00"
     },
-    "last_evaluated_at": "2026-12-25 01:26 UTC"
+    "last_evaluated_at": "2026-12-25 14:36 UTC"
   }
 }
