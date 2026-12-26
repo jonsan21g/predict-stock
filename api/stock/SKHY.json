@@ -1,0 +1,739 @@
+{
+  "ticker": "SKHY",
+  "date": "2026-12-24",
+  "current_price": 124.43,
+  "change_pct": -2.4,
+  "is_ignition": false,
+  "ignition_type": "NONE",
+  "wave_probability": 42.4,
+  "composite_score": 42,
+  "rvol": 0.41103962444043435,
+  "crr": 0.2452379827866202,
+  "target_1": 128.79,
+  "target_2": 131.9,
+  "stop_loss": 121.32,
+  "smart_money": {
+    "politician_buy": false,
+    "jurisdiction_match": false,
+    "matched_committees": [],
+    "congress_score": 0,
+    "politicians": [],
+    "high_jurisdiction_buyers": [],
+    "congress_buy_count": 0,
+    "congress_sell_count": 0,
+    "congress_total_trades": 0,
+    "congress_trades": [],
+    "quiver_stock_url": "https://www.quiverquant.com/congresstrading/stock/SKHY",
+    "capitoltrades_url": "https://www.capitoltrades.com/issuers",
+    "house_disclosure_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+    "senate_disclosure_url": "https://efdsearch.senate.gov/search/",
+    "insider_buy": false,
+    "insider_cluster": false,
+    "insider_score": 0,
+    "total_buy_value_usd": 0,
+    "c_suite_buyers": [],
+    "insider_buy_count": 0,
+    "insider_sell_count": 0,
+    "net_shares": 0,
+    "unique_buyers": 0,
+    "recent_buys": [],
+    "recent_transactions": [],
+    "openinsider_purchases_url": "http://openinsider.com/screener?s=SKHY&tc=P&xp=1",
+    "openinsider_all_url": "http://openinsider.com/screener?s=SKHY",
+    "sec_edgar_url": "https://www.sec.gov/edgar/browse/?CIK=SKHY",
+    "sentiment_label": "BULLISH",
+    "sentiment_score": 0.236,
+    "discussion_velocity": 0.0,
+    "viral_politician_buzz": true,
+    "is_pelosi_effect": true,
+    "retail_hype_score": 70,
+    "buzz_keywords": [
+      "congress"
+    ],
+    "social_volume": 40,
+    "pelosi_effect": {
+      "is_active": true,
+      "intensity": "HIGH_VELOCITY",
+      "hype_score": 70,
+      "primary_catalyst": "CAPITOL_HILL_DISCLOSURE",
+      "prominent_figures": [],
+      "lifecycle_stage": "IGNITION_ACCELERATION",
+      "narrative_summary": "Active Pelosi Effect (HIGH_VELOCITY - Hype Score: 70/100): Retail social streams are actively circulating Capitol Hill Disclosure. Discussion demonstrates rapid copy-trading accumulation with strong bullish bias.",
+      "matched_keywords": [
+        "congress"
+      ],
+      "mentions_count": 2,
+      "verbatim_quotes": [
+        {
+          "text": "SK Hynix (KOSE:A000660) Is Exposed To New US Chip Export Curbs. SK hynix (KOSE:A000660) faces new US restrictions after Congres...",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-kose-a000660-exposed-170854077.html",
+          "source": "News (Simply Wall St.)",
+          "author": "Simply Wall St."
+        },
+        {
+          "text": "$SKHY Overpriced POS. No FCF. Empty promises. Republican Congress banned China from US chips. \ud83c\udf7f\ud83c\udf7f\ud83c\udf7f\u2b07\ufe0f\u2b07\ufe0f\u2b07\ufe0f",
+          "url": "https://stocktwits.com/message/672403131",
+          "source": "StockTwits",
+          "author": "Undone_ai"
+        }
+      ]
+    },
+    "recent_headlines": [],
+    "contracts": {
+      "total_value_usd": 0,
+      "contract_count": 0,
+      "has_major_contract": false,
+      "is_defense_contract": false,
+      "contract_score": 0,
+      "top_agencies": [],
+      "top_award_amount_usd": 0.0,
+      "recent_contracts": [],
+      "usaspending_search_url": "https://www.usaspending.gov/search/?keyword=SKHY",
+      "usaspending_recipient_url": "https://www.usaspending.gov/recipient"
+    }
+  },
+  "checks": [
+    {
+      "rule": "Institutional Volume Surge",
+      "passed": false,
+      "detail": "RVOL is 0.41x (required >= 1.50x or >= 1.30x on squeeze)"
+    },
+    {
+      "rule": "Closing Range Strength",
+      "passed": false,
+      "detail": "Finished at 24.5% of daily range (required >= 68%)"
+    },
+    {
+      "rule": "Structural Range Expansion",
+      "passed": false,
+      "detail": "Inside existing range"
+    },
+    {
+      "rule": "Fast EMA Trend Stack",
+      "passed": false,
+      "detail": "Price ($124.43) > 5 EMA ($127.07) >= 20 EMA ($128.24)"
+    },
+    {
+      "rule": "Anti-Exhaustion Safe Zone",
+      "passed": true,
+      "detail": "Price is -3.0% from 20 EMA (max safe limit +8.5%)"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-10-01",
+      "open": 185.5,
+      "high": 193.83,
+      "low": 182.68,
+      "close": 193.5,
+      "volume": 17483700,
+      "ema5": 188.39,
+      "ema20": 182.71
+    },
+    {
+      "date": "2026-10-02",
+      "open": 194.2,
+      "high": 195.53,
+      "low": 191.39,
+      "close": 195.13,
+      "volume": 15606600,
+      "ema5": 190.64,
+      "ema20": 183.89
+    },
+    {
+      "date": "2026-10-05",
+      "open": 193.64,
+      "high": 195.97,
+      "low": 190.42,
+      "close": 195.02,
+      "volume": 12266200,
+      "ema5": 192.1,
+      "ema20": 184.95
+    },
+    {
+      "date": "2026-10-06",
+      "open": 191.8,
+      "high": 191.84,
+      "low": 180.91,
+      "close": 182.56,
+      "volume": 21911600,
+      "ema5": 188.92,
+      "ema20": 184.73
+    },
+    {
+      "date": "2026-10-07",
+      "open": 178.27,
+      "high": 181.14,
+      "low": 176.7,
+      "close": 178.25,
+      "volume": 20918200,
+      "ema5": 185.36,
+      "ema20": 184.11
+    },
+    {
+      "date": "2026-10-08",
+      "open": 176.4,
+      "high": 177.18,
+      "low": 167.21,
+      "close": 170.5,
+      "volume": 22531100,
+      "ema5": 180.41,
+      "ema20": 182.81
+    },
+    {
+      "date": "2026-10-09",
+      "open": 172.79,
+      "high": 173.3,
+      "low": 168.77,
+      "close": 169.03,
+      "volume": 12087400,
+      "ema5": 176.62,
+      "ema20": 181.5
+    },
+    {
+      "date": "2026-10-12",
+      "open": 164.32,
+      "high": 164.49,
+      "low": 161.31,
+      "close": 162.23,
+      "volume": 14724500,
+      "ema5": 171.82,
+      "ema20": 179.67
+    },
+    {
+      "date": "2026-10-13",
+      "open": 152.02,
+      "high": 157.3,
+      "low": 151.92,
+      "close": 157.06,
+      "volume": 22199300,
+      "ema5": 166.9,
+      "ema20": 177.51
+    },
+    {
+      "date": "2026-10-14",
+      "open": 150.55,
+      "high": 152.37,
+      "low": 147.13,
+      "close": 147.55,
+      "volume": 23746500,
+      "ema5": 160.45,
+      "ema20": 174.66
+    },
+    {
+      "date": "2026-10-15",
+      "open": 137.88,
+      "high": 146.39,
+      "low": 137.8,
+      "close": 146.11,
+      "volume": 34072700,
+      "ema5": 155.67,
+      "ema20": 171.94
+    },
+    {
+      "date": "2026-10-16",
+      "open": 141.33,
+      "high": 141.51,
+      "low": 136.23,
+      "close": 136.49,
+      "volume": 29664000,
+      "ema5": 149.28,
+      "ema20": 168.56
+    },
+    {
+      "date": "2026-10-19",
+      "open": 143.25,
+      "high": 148.0,
+      "low": 141.27,
+      "close": 142.87,
+      "volume": 19608000,
+      "ema5": 147.14,
+      "ema20": 166.12
+    },
+    {
+      "date": "2026-10-20",
+      "open": 137.61,
+      "high": 142.45,
+      "low": 137.14,
+      "close": 139.79,
+      "volume": 15769600,
+      "ema5": 144.69,
+      "ema20": 163.61
+    },
+    {
+      "date": "2026-10-21",
+      "open": 145.36,
+      "high": 145.97,
+      "low": 139.93,
+      "close": 143.25,
+      "volume": 14058800,
+      "ema5": 144.21,
+      "ema20": 161.67
+    },
+    {
+      "date": "2026-10-22",
+      "open": 137.01,
+      "high": 139.3,
+      "low": 130.79,
+      "close": 131.69,
+      "volume": 24312600,
+      "ema5": 140.04,
+      "ema20": 158.82
+    },
+    {
+      "date": "2026-10-23",
+      "open": 136.61,
+      "high": 138.52,
+      "low": 135.21,
+      "close": 137.02,
+      "volume": 16311700,
+      "ema5": 139.03,
+      "ema20": 156.74
+    },
+    {
+      "date": "2026-10-26",
+      "open": 140.59,
+      "high": 143.47,
+      "low": 139.15,
+      "close": 142.62,
+      "volume": 17139300,
+      "ema5": 140.23,
+      "ema20": 155.39
+    },
+    {
+      "date": "2026-10-27",
+      "open": 146.44,
+      "high": 146.89,
+      "low": 143.91,
+      "close": 145.36,
+      "volume": 26667700,
+      "ema5": 141.94,
+      "ema20": 154.44
+    },
+    {
+      "date": "2026-10-28",
+      "open": 157.76,
+      "high": 166.06,
+      "low": 156.5,
+      "close": 164.7,
+      "volume": 49982100,
+      "ema5": 149.53,
+      "ema20": 155.42
+    },
+    {
+      "date": "2026-10-29",
+      "open": 163.45,
+      "high": 164.75,
+      "low": 159.04,
+      "close": 162.09,
+      "volume": 22835000,
+      "ema5": 153.71,
+      "ema20": 156.05
+    },
+    {
+      "date": "2026-10-30",
+      "open": 150.52,
+      "high": 153.49,
+      "low": 145.34,
+      "close": 149.21,
+      "volume": 33268000,
+      "ema5": 152.21,
+      "ema20": 155.4
+    },
+    {
+      "date": "2026-11-02",
+      "open": 154.3,
+      "high": 156.06,
+      "low": 146.29,
+      "close": 147.71,
+      "volume": 21461600,
+      "ema5": 150.71,
+      "ema20": 154.67
+    },
+    {
+      "date": "2026-11-03",
+      "open": 151.9,
+      "high": 154.05,
+      "low": 149.79,
+      "close": 150.79,
+      "volume": 14927600,
+      "ema5": 150.74,
+      "ema20": 154.3
+    },
+    {
+      "date": "2026-11-04",
+      "open": 146.4,
+      "high": 151.84,
+      "low": 141.18,
+      "close": 143.07,
+      "volume": 21232400,
+      "ema5": 148.18,
+      "ema20": 153.23
+    },
+    {
+      "date": "2026-11-05",
+      "open": 133.29,
+      "high": 134.07,
+      "low": 122.2,
+      "close": 123.9,
+      "volume": 52949700,
+      "ema5": 140.09,
+      "ema20": 150.44
+    },
+    {
+      "date": "2026-11-06",
+      "open": 129.13,
+      "high": 133.45,
+      "low": 124.83,
+      "close": 127.34,
+      "volume": 27987600,
+      "ema5": 135.84,
+      "ema20": 148.24
+    },
+    {
+      "date": "2026-11-09",
+      "open": 126.87,
+      "high": 135.6,
+      "low": 125.83,
+      "close": 134.38,
+      "volume": 23137700,
+      "ema5": 135.35,
+      "ema20": 146.92
+    },
+    {
+      "date": "2026-11-10",
+      "open": 131.0,
+      "high": 135.15,
+      "low": 127.38,
+      "close": 129.66,
+      "volume": 15796500,
+      "ema5": 133.45,
+      "ema20": 145.27
+    },
+    {
+      "date": "2026-11-11",
+      "open": 139.63,
+      "high": 145.79,
+      "low": 137.49,
+      "close": 142.25,
+      "volume": 20898200,
+      "ema5": 136.39,
+      "ema20": 144.99
+    },
+    {
+      "date": "2026-11-12",
+      "open": 134.25,
+      "high": 139.56,
+      "low": 134.04,
+      "close": 137.71,
+      "volume": 15154700,
+      "ema5": 136.83,
+      "ema20": 144.29
+    },
+    {
+      "date": "2026-11-13",
+      "open": 133.97,
+      "high": 135.76,
+      "low": 129.18,
+      "close": 131.79,
+      "volume": 16415200,
+      "ema5": 135.15,
+      "ema20": 143.1
+    },
+    {
+      "date": "2026-11-16",
+      "open": 124.65,
+      "high": 125.95,
+      "low": 120.54,
+      "close": 122.18,
+      "volume": 21371800,
+      "ema5": 130.83,
+      "ema20": 141.11
+    },
+    {
+      "date": "2026-11-17",
+      "open": 123.49,
+      "high": 123.62,
+      "low": 117.4,
+      "close": 122.61,
+      "volume": 16653400,
+      "ema5": 128.09,
+      "ema20": 139.35
+    },
+    {
+      "date": "2026-11-18",
+      "open": 125.31,
+      "high": 125.5,
+      "low": 119.89,
+      "close": 122.47,
+      "volume": 12449500,
+      "ema5": 126.21,
+      "ema20": 137.74
+    },
+    {
+      "date": "2026-11-19",
+      "open": 128.16,
+      "high": 131.56,
+      "low": 118.52,
+      "close": 119.2,
+      "volume": 24752600,
+      "ema5": 123.88,
+      "ema20": 135.97
+    },
+    {
+      "date": "2026-11-20",
+      "open": 117.64,
+      "high": 117.89,
+      "low": 102.45,
+      "close": 103.57,
+      "volume": 39865300,
+      "ema5": 117.11,
+      "ema20": 132.89
+    },
+    {
+      "date": "2026-11-23",
+      "open": 127.11,
+      "high": 128.1,
+      "low": 120.82,
+      "close": 124.28,
+      "volume": 35954300,
+      "ema5": 119.5,
+      "ema20": 132.07
+    },
+    {
+      "date": "2026-11-24",
+      "open": 118.97,
+      "high": 119.4,
+      "low": 110.9,
+      "close": 111.98,
+      "volume": 21747600,
+      "ema5": 116.99,
+      "ema20": 130.16
+    },
+    {
+      "date": "2026-11-25",
+      "open": 104.21,
+      "high": 111.16,
+      "low": 101.91,
+      "close": 111.14,
+      "volume": 24188800,
+      "ema5": 115.04,
+      "ema20": 128.34
+    },
+    {
+      "date": "2026-11-27",
+      "open": 116.73,
+      "high": 119.96,
+      "low": 112.68,
+      "close": 119.5,
+      "volume": 17538700,
+      "ema5": 116.53,
+      "ema20": 127.5
+    },
+    {
+      "date": "2026-11-30",
+      "open": 126.68,
+      "high": 130.53,
+      "low": 125.58,
+      "close": 127.46,
+      "volume": 28531900,
+      "ema5": 120.17,
+      "ema20": 127.5
+    },
+    {
+      "date": "2026-12-01",
+      "open": 132.7,
+      "high": 134.73,
+      "low": 130.0,
+      "close": 133.98,
+      "volume": 22122700,
+      "ema5": 124.77,
+      "ema20": 128.12
+    },
+    {
+      "date": "2026-12-02",
+      "open": 132.74,
+      "high": 136.09,
+      "low": 130.6,
+      "close": 131.38,
+      "volume": 18720200,
+      "ema5": 126.98,
+      "ema20": 128.43
+    },
+    {
+      "date": "2026-12-03",
+      "open": 135.52,
+      "high": 142.18,
+      "low": 134.57,
+      "close": 140.42,
+      "volume": 17929800,
+      "ema5": 131.46,
+      "ema20": 129.57
+    },
+    {
+      "date": "2026-12-04",
+      "open": 131.95,
+      "high": 135.14,
+      "low": 128.46,
+      "close": 132.32,
+      "volume": 18705900,
+      "ema5": 131.75,
+      "ema20": 129.83
+    },
+    {
+      "date": "2026-12-07",
+      "open": 125.76,
+      "high": 126.83,
+      "low": 123.59,
+      "close": 124.67,
+      "volume": 13538000,
+      "ema5": 129.39,
+      "ema20": 129.34
+    },
+    {
+      "date": "2026-12-08",
+      "open": 127.57,
+      "high": 129.6,
+      "low": 125.58,
+      "close": 127.75,
+      "volume": 13225500,
+      "ema5": 128.84,
+      "ema20": 129.19
+    },
+    {
+      "date": "2026-12-09",
+      "open": 127.81,
+      "high": 133.99,
+      "low": 127.81,
+      "close": 133.79,
+      "volume": 19138500,
+      "ema5": 130.49,
+      "ema20": 129.63
+    },
+    {
+      "date": "2026-12-10",
+      "open": 130.5,
+      "high": 133.65,
+      "low": 124.46,
+      "close": 124.62,
+      "volume": 16630000,
+      "ema5": 128.53,
+      "ema20": 129.15
+    },
+    {
+      "date": "2026-12-11",
+      "open": 124.45,
+      "high": 129.1,
+      "low": 123.37,
+      "close": 128.85,
+      "volume": 17130000,
+      "ema5": 128.64,
+      "ema20": 129.12
+    },
+    {
+      "date": "2026-12-14",
+      "open": 127.85,
+      "high": 132.72,
+      "low": 124.02,
+      "close": 124.14,
+      "volume": 15052400,
+      "ema5": 127.14,
+      "ema20": 128.65
+    },
+    {
+      "date": "2026-12-15",
+      "open": 122.17,
+      "high": 124.51,
+      "low": 116.02,
+      "close": 117.46,
+      "volume": 19516200,
+      "ema5": 123.91,
+      "ema20": 127.58
+    },
+    {
+      "date": "2026-12-16",
+      "open": 124.28,
+      "high": 129.63,
+      "low": 123.3,
+      "close": 128.35,
+      "volume": 17426400,
+      "ema5": 125.39,
+      "ema20": 127.65
+    },
+    {
+      "date": "2026-12-17",
+      "open": 131.5,
+      "high": 137.23,
+      "low": 130.98,
+      "close": 136.82,
+      "volume": 19627800,
+      "ema5": 129.2,
+      "ema20": 128.53
+    },
+    {
+      "date": "2026-12-18",
+      "open": 129.28,
+      "high": 132.51,
+      "low": 127.21,
+      "close": 132.26,
+      "volume": 19878800,
+      "ema5": 130.22,
+      "ema20": 128.88
+    },
+    {
+      "date": "2026-12-21",
+      "open": 131.71,
+      "high": 132.1,
+      "low": 127.53,
+      "close": 131.37,
+      "volume": 13107100,
+      "ema5": 130.6,
+      "ema20": 129.12
+    },
+    {
+      "date": "2026-12-22",
+      "open": 123.28,
+      "high": 125.66,
+      "low": 122.84,
+      "close": 125.34,
+      "volume": 13679000,
+      "ema5": 128.85,
+      "ema20": 128.76
+    },
+    {
+      "date": "2026-12-23",
+      "open": 123.4,
+      "high": 128.05,
+      "low": 122.7,
+      "close": 127.49,
+      "volume": 8774400,
+      "ema5": 128.4,
+      "ema20": 128.64
+    },
+    {
+      "date": "2026-12-24",
+      "open": 125.59,
+      "high": 127.6,
+      "low": 123.4,
+      "close": 124.43,
+      "volume": 6930200,
+      "ema5": 127.07,
+      "ema20": 128.24
+    }
+  ],
+  "name": "SK hynix Inc.",
+  "category": "Pure Memory & Storage",
+  "role": "Global memory & HBM titan",
+  "technicals": {
+    "rvol_20d": 0.41,
+    "crr": 0.25,
+    "bb_width": 0.174,
+    "ema5": 127.07,
+    "ema20": 128.24,
+    "volume": 6930200,
+    "vol_sma20": 16860175,
+    "high": 127.6,
+    "low": 123.4,
+    "open": 125.59
+  }
+}
