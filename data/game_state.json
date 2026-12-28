@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 24254.359999999986,
+    "cash": 18230.319999999985,
     "positions": [
       {
         "ticker": "META",
@@ -35,6 +35,17 @@
         "peak_price": 739.37,
         "partial_harvested": false,
         "trailing_stop": 716.23,
+        "sector": "MEGACAP_INFRASTRUCTURE"
+      },
+      {
+        "ticker": "AMZN",
+        "shares": 22,
+        "avg_price": 273.82,
+        "cost_basis": 6024.04,
+        "opened_at": "2026-12-28 20:01 UTC",
+        "peak_price": 273.82,
+        "partial_harvested": false,
+        "trailing_stop": 266.97,
         "sector": "MEGACAP_INFRASTRUCTURE"
       }
     ],
@@ -566,6 +577,17 @@
         "price": 153.39,
         "total_usd": 3067.8,
         "realized_pnl": -95.2
+      },
+      {
+        "id": "tx_b_49",
+        "time": "2026-12-28 20:01 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "AMZN",
+        "shares": 22,
+        "price": 273.82,
+        "total_usd": 6024.04,
+        "realized_pnl": 0.0
       }
     ],
     "decision_logs": [
@@ -4299,6 +4321,17 @@
         "rationale": "Stop Loss Triggered (-3.0% loss). Cut loss early and quarantined ticker for 48 hours.",
         "realized_pnl": -95.2,
         "pnl_pct": -3.01
+      },
+      {
+        "time": "2026-12-28 20:01 UTC",
+        "action": "BUY",
+        "ticker": "AMZN",
+        "shares": 22,
+        "price": 273.82,
+        "total_usd": 6024.04,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 82.5%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $6,024.04 (25% of cash) on high conviction.",
+        "composite_score": 89,
+        "wave_probability": 82.5
       }
     ],
     "quarantine": {
@@ -4312,6 +4345,6 @@
       "AMAT": "2026-12-16T21:05:56.016348+00:00",
       "SPCX": "2026-12-30T15:01:38.733239+00:00"
     },
-    "last_evaluated_at": "2026-12-28 19:01 UTC"
+    "last_evaluated_at": "2026-12-28 20:01 UTC"
   }
 }
