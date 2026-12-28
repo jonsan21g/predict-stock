@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 21186.559999999987,
+    "cash": 24254.359999999986,
     "positions": [
       {
         "ticker": "META",
@@ -35,17 +35,6 @@
         "peak_price": 739.37,
         "partial_harvested": false,
         "trailing_stop": 716.23,
-        "sector": "MEGACAP_INFRASTRUCTURE"
-      },
-      {
-        "ticker": "SPCX",
-        "shares": 20,
-        "avg_price": 158.15,
-        "cost_basis": 3163.0,
-        "opened_at": "2026-12-23 15:01 UTC",
-        "peak_price": 158.26,
-        "partial_harvested": false,
-        "trailing_stop": 154.2,
         "sector": "MEGACAP_INFRASTRUCTURE"
       }
     ],
@@ -566,6 +555,17 @@
         "price": 164.96,
         "total_usd": 4288.96,
         "realized_pnl": 79.3
+      },
+      {
+        "id": "tx_b_48",
+        "time": "2026-12-28 15:01 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "SPCX",
+        "shares": 20,
+        "price": 153.39,
+        "total_usd": 3067.8,
+        "realized_pnl": -95.2
       }
     ],
     "decision_logs": [
@@ -4289,6 +4289,16 @@
         "rationale": "48-Hour Momentum Stagnation Harvest (+1.9% gain after 48h). Recycled capital for fresh Day-1 wave ignition.",
         "realized_pnl": 79.3,
         "pnl_pct": 1.88
+      },
+      {
+        "time": "2026-12-28 15:01 UTC",
+        "action": "SELL",
+        "ticker": "SPCX",
+        "shares": 20,
+        "price": 153.39,
+        "rationale": "Stop Loss Triggered (-3.0% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -95.2,
+        "pnl_pct": -3.01
       }
     ],
     "quarantine": {
@@ -4299,8 +4309,9 @@
       "ANET": "2026-12-06T09:08:07.431453+00:00",
       "NOW": "2026-12-06T21:05:49.195141+00:00",
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
-      "AMAT": "2026-12-16T21:05:56.016348+00:00"
+      "AMAT": "2026-12-16T21:05:56.016348+00:00",
+      "SPCX": "2026-12-30T15:01:38.733239+00:00"
     },
-    "last_evaluated_at": "2026-12-28 14:35 UTC"
+    "last_evaluated_at": "2026-12-28 15:01 UTC"
   }
 }
