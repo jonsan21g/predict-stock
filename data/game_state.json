@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 18230.319999999985,
+    "cash": 13717.569999999985,
     "positions": [
       {
         "ticker": "META",
@@ -47,6 +47,17 @@
         "partial_harvested": false,
         "trailing_stop": 266.97,
         "sector": "MEGACAP_INFRASTRUCTURE"
+      },
+      {
+        "ticker": "CRWV",
+        "shares": 75,
+        "avg_price": 60.17,
+        "cost_basis": 4512.75,
+        "opened_at": "2026-12-29 14:35 UTC",
+        "peak_price": 60.17,
+        "partial_harvested": false,
+        "trailing_stop": 58.67,
+        "sector": "AI_COMPUTE_SYSTEMS"
       }
     ],
     "history": [
@@ -587,6 +598,17 @@
         "shares": 22,
         "price": 273.82,
         "total_usd": 6024.04,
+        "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_50",
+        "time": "2026-12-29 14:35 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "CRWV",
+        "shares": 75,
+        "price": 60.17,
+        "total_usd": 4512.75,
         "realized_pnl": 0.0
       }
     ],
@@ -4332,6 +4354,17 @@
         "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 82.5%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $6,024.04 (25% of cash) on high conviction.",
         "composite_score": 89,
         "wave_probability": 82.5
+      },
+      {
+        "time": "2026-12-29 14:35 UTC",
+        "action": "BUY",
+        "ticker": "CRWV",
+        "shares": 75,
+        "price": 60.17,
+        "total_usd": 4512.75,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 88.7%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $4,512.75 (25% of cash) on high conviction.",
+        "composite_score": 96,
+        "wave_probability": 88.7
       }
     ],
     "quarantine": {
@@ -4345,6 +4378,6 @@
       "AMAT": "2026-12-16T21:05:56.016348+00:00",
       "SPCX": "2026-12-30T15:01:38.733239+00:00"
     },
-    "last_evaluated_at": "2026-12-29 03:47 UTC"
+    "last_evaluated_at": "2026-12-29 14:35 UTC"
   }
 }
