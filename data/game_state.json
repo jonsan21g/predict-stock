@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 13717.569999999985,
+    "cash": 18015.069999999985,
     "positions": [
       {
         "ticker": "META",
@@ -47,17 +47,6 @@
         "partial_harvested": false,
         "trailing_stop": 266.97,
         "sector": "MEGACAP_INFRASTRUCTURE"
-      },
-      {
-        "ticker": "CRWV",
-        "shares": 75,
-        "avg_price": 60.17,
-        "cost_basis": 4512.75,
-        "opened_at": "2026-12-29 14:35 UTC",
-        "peak_price": 60.17,
-        "partial_harvested": false,
-        "trailing_stop": 58.67,
-        "sector": "AI_COMPUTE_SYSTEMS"
       }
     ],
     "history": [
@@ -610,6 +599,17 @@
         "price": 60.17,
         "total_usd": 4512.75,
         "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_51",
+        "time": "2026-12-29 16:01 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "CRWV",
+        "shares": 75,
+        "price": 57.3,
+        "total_usd": 4297.5,
+        "realized_pnl": -215.25
       }
     ],
     "decision_logs": [
@@ -4365,6 +4365,16 @@
         "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 88.7%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $4,512.75 (25% of cash) on high conviction.",
         "composite_score": 96,
         "wave_probability": 88.7
+      },
+      {
+        "time": "2026-12-29 16:01 UTC",
+        "action": "SELL",
+        "ticker": "CRWV",
+        "shares": 75,
+        "price": 57.3,
+        "rationale": "Stop Loss Triggered (-4.8% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -215.25,
+        "pnl_pct": -4.77
       }
     ],
     "quarantine": {
@@ -4376,8 +4386,9 @@
       "NOW": "2026-12-06T21:05:49.195141+00:00",
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00",
-      "SPCX": "2026-12-30T15:01:38.733239+00:00"
+      "SPCX": "2026-12-30T15:01:38.733239+00:00",
+      "CRWV": "2026-12-31T16:01:51.518483+00:00"
     },
-    "last_evaluated_at": "2026-12-29 15:01 UTC"
+    "last_evaluated_at": "2026-12-29 16:01 UTC"
   }
 }
