@@ -43,7 +43,7 @@
         "avg_price": 273.82,
         "cost_basis": 6024.04,
         "opened_at": "2026-12-28 20:01 UTC",
-        "peak_price": 273.98,
+        "peak_price": 273.99,
         "partial_harvested": false,
         "trailing_stop": 266.97,
         "sector": "MEGACAP_INFRASTRUCTURE"
@@ -4378,6 +4378,6 @@
       "AMAT": "2026-12-16T21:05:56.016348+00:00",
       "SPCX": "2026-12-30T15:01:38.733239+00:00"
     },
-    "last_evaluated_at": "2026-12-29 14:35 UTC"
+    "last_evaluated_at": "2026-12-29 15:01 UTC"
   }
 }
