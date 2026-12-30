@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 23005.229999999985,
+    "cash": 17406.649999999987,
     "positions": [
       {
         "ticker": "AMZN",
@@ -36,6 +36,17 @@
         "partial_harvested": false,
         "trailing_stop": 266.97,
         "sector": "MEGACAP_INFRASTRUCTURE"
+      },
+      {
+        "ticker": "PLTR",
+        "shares": 26,
+        "avg_price": 215.33,
+        "cost_basis": 5598.58,
+        "opened_at": "2026-12-30 15:01 UTC",
+        "peak_price": 215.33,
+        "partial_harvested": false,
+        "trailing_stop": 209.95,
+        "sector": "AI_COMPUTE_SYSTEMS"
       }
     ],
     "history": [
@@ -610,6 +621,17 @@
         "price": 712.88,
         "total_usd": 4990.16,
         "realized_pnl": -151.97
+      },
+      {
+        "id": "tx_b_53",
+        "time": "2026-12-30 15:01 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "PLTR",
+        "shares": 26,
+        "price": 215.33,
+        "total_usd": 5598.58,
+        "realized_pnl": 0.0
       }
     ],
     "decision_logs": [
@@ -4405,6 +4427,17 @@
         "rationale": "Stop Loss Triggered (-3.0% loss). Cut loss early and quarantined ticker for 48 hours.",
         "realized_pnl": -151.97,
         "pnl_pct": -2.96
+      },
+      {
+        "time": "2026-12-30 15:01 UTC",
+        "action": "BUY",
+        "ticker": "PLTR",
+        "shares": 26,
+        "price": 215.33,
+        "total_usd": 5598.58,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 86.1%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $5,598.58 (25% of cash) on high conviction.",
+        "composite_score": 93,
+        "wave_probability": 86.1
       }
     ],
     "quarantine": {
@@ -4420,6 +4453,6 @@
       "CRWV": "2026-12-31T16:01:51.518483+00:00",
       "META": "2027-01-01T14:35:57.500464+00:00"
     },
-    "last_evaluated_at": "2026-12-30 14:35 UTC"
+    "last_evaluated_at": "2026-12-30 15:01 UTC"
   }
 }
