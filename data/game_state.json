@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 13203.649999999987,
+    "cash": 18660.269999999986,
     "positions": [
       {
         "ticker": "AMZN",
@@ -36,17 +36,6 @@
         "partial_harvested": false,
         "trailing_stop": 266.97,
         "sector": "MEGACAP_INFRASTRUCTURE"
-      },
-      {
-        "ticker": "PLTR",
-        "shares": 26,
-        "avg_price": 215.33,
-        "cost_basis": 5598.58,
-        "opened_at": "2026-12-30 15:01 UTC",
-        "peak_price": 215.33,
-        "partial_harvested": false,
-        "trailing_stop": 209.95,
-        "sector": "AI_COMPUTE_SYSTEMS"
       },
       {
         "ticker": "CRWD",
@@ -654,6 +643,17 @@
         "price": 280.2,
         "total_usd": 4203.0,
         "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_55",
+        "time": "2026-12-30 19:01 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "PLTR",
+        "shares": 26,
+        "price": 209.87,
+        "total_usd": 5456.62,
+        "realized_pnl": -141.96
       }
     ],
     "decision_logs": [
@@ -4471,6 +4471,16 @@
         "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 83.5%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $4,203.00 (25% of cash) on high conviction.",
         "composite_score": 90,
         "wave_probability": 83.5
+      },
+      {
+        "time": "2026-12-30 19:01 UTC",
+        "action": "SELL",
+        "ticker": "PLTR",
+        "shares": 26,
+        "price": 209.87,
+        "rationale": "Stop Loss Triggered (-2.5% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -141.96,
+        "pnl_pct": -2.54
       }
     ],
     "quarantine": {
@@ -4484,8 +4494,9 @@
       "AMAT": "2026-12-16T21:05:56.016348+00:00",
       "SPCX": "2026-12-30T15:01:38.733239+00:00",
       "CRWV": "2026-12-31T16:01:51.518483+00:00",
-      "META": "2027-01-01T14:35:57.500464+00:00"
+      "META": "2027-01-01T14:35:57.500464+00:00",
+      "PLTR": "2027-01-01T19:01:37.240885+00:00"
     },
-    "last_evaluated_at": "2026-12-30 18:01 UTC"
+    "last_evaluated_at": "2026-12-30 19:01 UTC"
   }
 }
