@@ -4385,6 +4385,16 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-30 01:56 UTC",
+        "action": "MACRO_HOLD",
+        "ticker": "QQQ",
+        "shares": 0,
+        "price": 0.0,
+        "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
+        "composite_score": 0,
+        "wave_probability": 0.0
       }
     ],
     "quarantine": {
@@ -4399,6 +4409,6 @@
       "SPCX": "2026-12-30T15:01:38.733239+00:00",
       "CRWV": "2026-12-31T16:01:51.518483+00:00"
     },
-    "last_evaluated_at": "2026-12-30 01:50 UTC"
+    "last_evaluated_at": "2026-12-30 01:56 UTC"
   }
 }
