@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 17406.649999999987,
+    "cash": 13203.649999999987,
     "positions": [
       {
         "ticker": "AMZN",
@@ -47,6 +47,17 @@
         "partial_harvested": false,
         "trailing_stop": 209.95,
         "sector": "AI_COMPUTE_SYSTEMS"
+      },
+      {
+        "ticker": "CRWD",
+        "shares": 15,
+        "avg_price": 280.2,
+        "cost_basis": 4203.0,
+        "opened_at": "2026-12-30 16:01 UTC",
+        "peak_price": 280.2,
+        "partial_harvested": false,
+        "trailing_stop": 273.19,
+        "sector": "CLOUD_SOFTWARE"
       }
     ],
     "history": [
@@ -631,6 +642,17 @@
         "shares": 26,
         "price": 215.33,
         "total_usd": 5598.58,
+        "realized_pnl": 0.0
+      },
+      {
+        "id": "tx_b_54",
+        "time": "2026-12-30 16:01 UTC",
+        "participant": "BOT",
+        "action": "BUY",
+        "ticker": "CRWD",
+        "shares": 15,
+        "price": 280.2,
+        "total_usd": 4203.0,
         "realized_pnl": 0.0
       }
     ],
@@ -4438,6 +4460,17 @@
         "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 86.1%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $5,598.58 (25% of cash) on high conviction.",
         "composite_score": 93,
         "wave_probability": 86.1
+      },
+      {
+        "time": "2026-12-30 16:01 UTC",
+        "action": "BUY",
+        "ticker": "CRWD",
+        "shares": 15,
+        "price": 280.2,
+        "total_usd": 4203.0,
+        "rationale": "Day-1 Wave Ignition: MOMENTUM_ORB with RVOL 1.00x and P(Wave) of 83.5%. External catalysts factored: No recent Capitol trades, No recent insider buying, Sentiment is NEUTRAL. Allocating $4,203.00 (25% of cash) on high conviction.",
+        "composite_score": 90,
+        "wave_probability": 83.5
       }
     ],
     "quarantine": {
@@ -4453,6 +4486,6 @@
       "CRWV": "2026-12-31T16:01:51.518483+00:00",
       "META": "2027-01-01T14:35:57.500464+00:00"
     },
-    "last_evaluated_at": "2026-12-30 15:01 UTC"
+    "last_evaluated_at": "2026-12-30 16:01 UTC"
   }
 }
