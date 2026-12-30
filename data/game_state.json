@@ -24,7 +24,7 @@
     "history": []
   },
   "bot": {
-    "cash": 18660.269999999986,
+    "cash": 22728.269999999986,
     "positions": [
       {
         "ticker": "AMZN",
@@ -36,17 +36,6 @@
         "partial_harvested": false,
         "trailing_stop": 266.97,
         "sector": "MEGACAP_INFRASTRUCTURE"
-      },
-      {
-        "ticker": "CRWD",
-        "shares": 15,
-        "avg_price": 280.2,
-        "cost_basis": 4203.0,
-        "opened_at": "2026-12-30 16:01 UTC",
-        "peak_price": 280.2,
-        "partial_harvested": false,
-        "trailing_stop": 273.19,
-        "sector": "CLOUD_SOFTWARE"
       }
     ],
     "history": [
@@ -654,6 +643,17 @@
         "price": 209.87,
         "total_usd": 5456.62,
         "realized_pnl": -141.96
+      },
+      {
+        "id": "tx_b_56",
+        "time": "2026-12-30 20:01 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "CRWD",
+        "shares": 15,
+        "price": 271.2,
+        "total_usd": 4068.0,
+        "realized_pnl": -135.0
       }
     ],
     "decision_logs": [
@@ -4481,12 +4481,22 @@
         "rationale": "Stop Loss Triggered (-2.5% loss). Cut loss early and quarantined ticker for 48 hours.",
         "realized_pnl": -141.96,
         "pnl_pct": -2.54
+      },
+      {
+        "time": "2026-12-30 20:01 UTC",
+        "action": "SELL",
+        "ticker": "CRWD",
+        "shares": 15,
+        "price": 271.2,
+        "rationale": "Stop Loss Triggered (-3.2% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -135.0,
+        "pnl_pct": -3.21
       }
     ],
     "quarantine": {
       "ARM": "2026-11-19T17:01:34.067324+00:00",
       "ONTO": "2026-11-26T14:35:55.077787+00:00",
-      "CRWD": "2026-12-11T14:35:47.910768+00:00",
+      "CRWD": "2027-01-01T20:01:29.136702+00:00",
       "TSLA": "2026-12-06T09:08:07.197523+00:00",
       "ANET": "2026-12-06T09:08:07.431453+00:00",
       "NOW": "2026-12-06T21:05:49.195141+00:00",
@@ -4497,6 +4507,6 @@
       "META": "2027-01-01T14:35:57.500464+00:00",
       "PLTR": "2027-01-01T19:01:37.240885+00:00"
     },
-    "last_evaluated_at": "2026-12-30 19:01 UTC"
+    "last_evaluated_at": "2026-12-30 20:01 UTC"
   }
 }
