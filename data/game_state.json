@@ -24,19 +24,8 @@
     "history": []
   },
   "bot": {
-    "cash": 18015.069999999985,
+    "cash": 23005.229999999985,
     "positions": [
-      {
-        "ticker": "META",
-        "shares": 7,
-        "avg_price": 734.59,
-        "cost_basis": 5142.13,
-        "opened_at": "2026-12-22 19:01 UTC",
-        "peak_price": 739.37,
-        "partial_harvested": false,
-        "trailing_stop": 716.23,
-        "sector": "MEGACAP_INFRASTRUCTURE"
-      },
       {
         "ticker": "AMZN",
         "shares": 22,
@@ -610,6 +599,17 @@
         "price": 57.3,
         "total_usd": 4297.5,
         "realized_pnl": -215.25
+      },
+      {
+        "id": "tx_b_52",
+        "time": "2026-12-30 14:35 UTC",
+        "participant": "BOT",
+        "action": "SELL",
+        "ticker": "META",
+        "shares": 7,
+        "price": 712.88,
+        "total_usd": 4990.16,
+        "realized_pnl": -151.97
       }
     ],
     "decision_logs": [
@@ -4395,6 +4395,16 @@
         "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
         "composite_score": 0,
         "wave_probability": 0.0
+      },
+      {
+        "time": "2026-12-30 14:35 UTC",
+        "action": "SELL",
+        "ticker": "META",
+        "shares": 7,
+        "price": 712.88,
+        "rationale": "Stop Loss Triggered (-3.0% loss). Cut loss early and quarantined ticker for 48 hours.",
+        "realized_pnl": -151.97,
+        "pnl_pct": -2.96
       }
     ],
     "quarantine": {
@@ -4407,8 +4417,9 @@
       "SNDK": "2026-12-10T15:01:30.469556+00:00",
       "AMAT": "2026-12-16T21:05:56.016348+00:00",
       "SPCX": "2026-12-30T15:01:38.733239+00:00",
-      "CRWV": "2026-12-31T16:01:51.518483+00:00"
+      "CRWV": "2026-12-31T16:01:51.518483+00:00",
+      "META": "2027-01-01T14:35:57.500464+00:00"
     },
-    "last_evaluated_at": "2026-12-30 01:56 UTC"
+    "last_evaluated_at": "2026-12-30 14:35 UTC"
   }
 }
