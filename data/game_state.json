@@ -4491,6 +4491,16 @@
         "rationale": "Stop Loss Triggered (-3.2% loss). Cut loss early and quarantined ticker for 48 hours.",
         "realized_pnl": -135.0,
         "pnl_pct": -3.21
+      },
+      {
+        "time": "2026-12-31 01:38 UTC",
+        "action": "MACRO_HOLD",
+        "ticker": "QQQ",
+        "shares": 0,
+        "price": 0.0,
+        "rationale": "Macro Regime Gatekeeper: Benchmark QQQ is trading below its 20-day EMA. No confirmed capitulation washouts detected. Preserving cash.",
+        "composite_score": 0,
+        "wave_probability": 0.0
       }
     ],
     "quarantine": {
@@ -4507,6 +4517,6 @@
       "META": "2027-01-01T14:35:57.500464+00:00",
       "PLTR": "2027-01-01T19:01:37.240885+00:00"
     },
-    "last_evaluated_at": "2026-12-30 21:06 UTC"
+    "last_evaluated_at": "2026-12-31 01:38 UTC"
   }
 }
