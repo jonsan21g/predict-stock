@@ -1,0 +1,752 @@
+{
+  "ticker": "MU",
+  "date": "2026-12-31",
+  "current_price": 680.03,
+  "change_pct": -2.61,
+  "is_ignition": false,
+  "ignition_type": "NONE",
+  "wave_probability": 40.6,
+  "composite_score": 28,
+  "rvol": 0.7382308688677157,
+  "crr": 0.2961241644432969,
+  "target_1": 703.83,
+  "target_2": 720.83,
+  "stop_loss": 663.03,
+  "smart_money": {
+    "politician_buy": false,
+    "jurisdiction_match": false,
+    "matched_committees": [],
+    "congress_score": 0,
+    "politicians": [],
+    "high_jurisdiction_buyers": [],
+    "congress_buy_count": 0,
+    "congress_sell_count": 0,
+    "congress_total_trades": 0,
+    "congress_trades": [],
+    "quiver_stock_url": "https://www.quiverquant.com/congresstrading/stock/MU",
+    "capitoltrades_url": "https://www.capitoltrades.com/issuers",
+    "house_disclosure_url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+    "senate_disclosure_url": "https://efdsearch.senate.gov/search/",
+    "insider_buy": false,
+    "insider_cluster": false,
+    "insider_score": 0,
+    "total_buy_value_usd": 0,
+    "c_suite_buyers": [],
+    "insider_buy_count": 0,
+    "insider_sell_count": 3,
+    "net_shares": -38544,
+    "unique_buyers": 0,
+    "recent_buys": [],
+    "recent_transactions": [
+      {
+        "date": "2026-12-29",
+        "insider": "WRIGHT MARY ANN",
+        "position": "Director",
+        "type": "SELL",
+        "shares": 5000,
+        "value_usd": 3561750.0,
+        "text": "Sale at price 712.35 per share."
+      },
+      {
+        "date": "2026-12-23",
+        "insider": "WRIGHT MARY ANN",
+        "position": "Director",
+        "type": "SELL",
+        "shares": 5000,
+        "value_usd": 3916185.0,
+        "text": "Sale at price 769.00 - 798.96 per share."
+      },
+      {
+        "date": "2026-10-16",
+        "insider": "DEBOER SCOTT J.",
+        "position": "President",
+        "type": "SELL",
+        "shares": 28544,
+        "value_usd": 25690216.0,
+        "text": "Sale at price 900.00 - 902.01 per share."
+      }
+    ],
+    "openinsider_purchases_url": "http://openinsider.com/screener?s=MU&tc=P&xp=1",
+    "openinsider_all_url": "http://openinsider.com/screener?s=MU",
+    "sec_edgar_url": "https://www.sec.gov/edgar/browse/?CIK=MU",
+    "sentiment_label": "NEUTRAL",
+    "sentiment_score": 0.095,
+    "discussion_velocity": 0.0,
+    "viral_politician_buzz": false,
+    "is_pelosi_effect": false,
+    "retail_hype_score": 0,
+    "buzz_keywords": [],
+    "social_volume": 40,
+    "pelosi_effect": {
+      "is_active": false,
+      "intensity": "QUIET / DORMANT",
+      "hype_score": 0,
+      "primary_catalyst": "DORMANT",
+      "prominent_figures": [
+        "Corporate CEO / C-Suite"
+      ],
+      "lifecycle_stage": "DORMANT",
+      "narrative_summary": "No active politician copy-trading or viral smart-money chatter detected on social streams.",
+      "matched_keywords": [],
+      "mentions_count": 0,
+      "verbatim_quotes": []
+    },
+    "recent_headlines": [],
+    "contracts": {
+      "total_value_usd": 0,
+      "contract_count": 0,
+      "has_major_contract": false,
+      "is_defense_contract": false,
+      "contract_score": 0,
+      "top_agencies": [],
+      "top_award_amount_usd": 0.0,
+      "recent_contracts": [],
+      "usaspending_search_url": "https://www.usaspending.gov/search/?keyword=MU",
+      "usaspending_recipient_url": "https://www.usaspending.gov/recipient"
+    }
+  },
+  "checks": [
+    {
+      "rule": "Institutional Volume Surge",
+      "passed": false,
+      "detail": "RVOL is 0.74x (required >= 1.50x or >= 1.30x on squeeze)"
+    },
+    {
+      "rule": "Closing Range Strength",
+      "passed": false,
+      "detail": "Finished at 29.6% of daily range (required >= 68%)"
+    },
+    {
+      "rule": "Structural Range Expansion",
+      "passed": false,
+      "detail": "Inside existing range"
+    },
+    {
+      "rule": "Fast EMA Trend Stack",
+      "passed": false,
+      "detail": "Price ($680.03) > 5 EMA ($714.26) >= 20 EMA ($741.61)"
+    },
+    {
+      "rule": "Anti-Exhaustion Safe Zone",
+      "passed": true,
+      "detail": "Price is -8.3% from 20 EMA (max safe limit +8.5%)"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-10-07",
+      "open": 1017.01,
+      "high": 1088.83,
+      "low": 1011.06,
+      "close": 1087.61,
+      "volume": 30859500,
+      "ema5": 1070.72,
+      "ema20": 1040.69
+    },
+    {
+      "date": "2026-10-08",
+      "open": 1077.12,
+      "high": 1088.11,
+      "low": 1031.73,
+      "close": 1035.47,
+      "volume": 29910700,
+      "ema5": 1058.97,
+      "ema20": 1040.19
+    },
+    {
+      "date": "2026-10-09",
+      "open": 1053.8,
+      "high": 1053.8,
+      "low": 1016.64,
+      "close": 1028.64,
+      "volume": 19918900,
+      "ema5": 1048.86,
+      "ema20": 1039.09
+    },
+    {
+      "date": "2026-10-12",
+      "open": 1002.09,
+      "high": 1002.31,
+      "low": 978.15,
+      "close": 988.69,
+      "volume": 23983800,
+      "ema5": 1028.8,
+      "ema20": 1034.29
+    },
+    {
+      "date": "2026-10-13",
+      "open": 933.74,
+      "high": 953.26,
+      "low": 928.7,
+      "close": 952.85,
+      "volume": 29227200,
+      "ema5": 1003.49,
+      "ema20": 1026.53
+    },
+    {
+      "date": "2026-10-14",
+      "open": 934.38,
+      "high": 949.23,
+      "low": 913.38,
+      "close": 913.95,
+      "volume": 27843700,
+      "ema5": 973.64,
+      "ema20": 1015.81
+    },
+    {
+      "date": "2026-10-15",
+      "open": 871.41,
+      "high": 931.47,
+      "low": 857.83,
+      "close": 931.06,
+      "volume": 39095100,
+      "ema5": 959.45,
+      "ema20": 1007.74
+    },
+    {
+      "date": "2026-10-16",
+      "open": 905.31,
+      "high": 907.32,
+      "low": 874.83,
+      "close": 878.67,
+      "volume": 30514600,
+      "ema5": 932.52,
+      "ema20": 995.45
+    },
+    {
+      "date": "2026-10-19",
+      "open": 913.37,
+      "high": 926.63,
+      "low": 900.39,
+      "close": 904.72,
+      "volume": 25740500,
+      "ema5": 923.25,
+      "ema20": 986.81
+    },
+    {
+      "date": "2026-10-20",
+      "open": 883.96,
+      "high": 918.71,
+      "low": 881.35,
+      "close": 895.89,
+      "volume": 20304200,
+      "ema5": 914.13,
+      "ema20": 978.15
+    },
+    {
+      "date": "2026-10-21",
+      "open": 923.56,
+      "high": 928.27,
+      "low": 889.27,
+      "close": 913.49,
+      "volume": 21035000,
+      "ema5": 913.92,
+      "ema20": 971.99
+    },
+    {
+      "date": "2026-10-22",
+      "open": 879.49,
+      "high": 908.12,
+      "low": 849.08,
+      "close": 856.32,
+      "volume": 32176000,
+      "ema5": 894.72,
+      "ema20": 960.97
+    },
+    {
+      "date": "2026-10-23",
+      "open": 862.12,
+      "high": 891.71,
+      "low": 858.17,
+      "close": 877.38,
+      "volume": 21249900,
+      "ema5": 888.94,
+      "ema20": 953.01
+    },
+    {
+      "date": "2026-10-26",
+      "open": 889.7,
+      "high": 915.57,
+      "low": 882.6,
+      "close": 903.52,
+      "volume": 22848900,
+      "ema5": 893.8,
+      "ema20": 948.3
+    },
+    {
+      "date": "2026-10-27",
+      "open": 920.81,
+      "high": 935.69,
+      "low": 910.49,
+      "close": 928.58,
+      "volume": 23194900,
+      "ema5": 905.39,
+      "ema20": 946.42
+    },
+    {
+      "date": "2026-10-28",
+      "open": 961.52,
+      "high": 989.8,
+      "low": 959.15,
+      "close": 983.04,
+      "volume": 30711300,
+      "ema5": 931.27,
+      "ema20": 949.91
+    },
+    {
+      "date": "2026-10-29",
+      "open": 967.75,
+      "high": 970.82,
+      "low": 927.06,
+      "close": 934.09,
+      "volume": 22390300,
+      "ema5": 932.21,
+      "ema20": 948.4
+    },
+    {
+      "date": "2026-10-30",
+      "open": 883.83,
+      "high": 906.36,
+      "low": 861.42,
+      "close": 884.57,
+      "volume": 30872700,
+      "ema5": 916.33,
+      "ema20": 942.32
+    },
+    {
+      "date": "2026-11-02",
+      "open": 890.36,
+      "high": 891.9,
+      "low": 829.08,
+      "close": 833.43,
+      "volume": 29902100,
+      "ema5": 888.69,
+      "ema20": 931.95
+    },
+    {
+      "date": "2026-11-03",
+      "open": 859.76,
+      "high": 871.32,
+      "low": 845.08,
+      "close": 854.93,
+      "volume": 21286500,
+      "ema5": 877.44,
+      "ema20": 924.62
+    },
+    {
+      "date": "2026-11-04",
+      "open": 822.84,
+      "high": 853.17,
+      "low": 781.85,
+      "close": 795.07,
+      "volume": 35906100,
+      "ema5": 849.98,
+      "ema20": 912.28
+    },
+    {
+      "date": "2026-11-05",
+      "open": 752.54,
+      "high": 761.66,
+      "low": 649.87,
+      "close": 656.26,
+      "volume": 77872700,
+      "ema5": 785.41,
+      "ema20": 887.9
+    },
+    {
+      "date": "2026-11-06",
+      "open": 708.21,
+      "high": 724.66,
+      "low": 675.87,
+      "close": 689.86,
+      "volume": 44887900,
+      "ema5": 753.56,
+      "ema20": 869.04
+    },
+    {
+      "date": "2026-11-09",
+      "open": 703.04,
+      "high": 744.59,
+      "low": 689.51,
+      "close": 733.01,
+      "volume": 32172100,
+      "ema5": 746.71,
+      "ema20": 856.08
+    },
+    {
+      "date": "2026-11-10",
+      "open": 717.31,
+      "high": 745.49,
+      "low": 699.49,
+      "close": 724.97,
+      "volume": 28421400,
+      "ema5": 739.46,
+      "ema20": 843.59
+    },
+    {
+      "date": "2026-11-11",
+      "open": 776.99,
+      "high": 827.42,
+      "low": 762.9,
+      "close": 811.14,
+      "volume": 36711600,
+      "ema5": 763.35,
+      "ema20": 840.5
+    },
+    {
+      "date": "2026-11-12",
+      "open": 769.16,
+      "high": 799.54,
+      "low": 764.42,
+      "close": 798.28,
+      "volume": 27638400,
+      "ema5": 775.0,
+      "ema20": 836.48
+    },
+    {
+      "date": "2026-11-13",
+      "open": 782.54,
+      "high": 796.02,
+      "low": 750.1,
+      "close": 778.16,
+      "volume": 27921000,
+      "ema5": 776.05,
+      "ema20": 830.93
+    },
+    {
+      "date": "2026-11-16",
+      "open": 734.02,
+      "high": 738.97,
+      "low": 716.24,
+      "close": 718.88,
+      "volume": 27126700,
+      "ema5": 756.99,
+      "ema20": 820.26
+    },
+    {
+      "date": "2026-11-17",
+      "open": 726.06,
+      "high": 726.85,
+      "low": 666.75,
+      "close": 712.28,
+      "volume": 33502600,
+      "ema5": 742.09,
+      "ema20": 809.97
+    },
+    {
+      "date": "2026-11-18",
+      "open": 718.36,
+      "high": 722.82,
+      "low": 687.19,
+      "close": 705.13,
+      "volume": 27515600,
+      "ema5": 729.77,
+      "ema20": 799.99
+    },
+    {
+      "date": "2026-11-19",
+      "open": 740.18,
+      "high": 759.86,
+      "low": 689.14,
+      "close": 690.3,
+      "volume": 35401500,
+      "ema5": 716.61,
+      "ema20": 789.54
+    },
+    {
+      "date": "2026-11-20",
+      "open": 665.33,
+      "high": 668.87,
+      "low": 585.13,
+      "close": 594.39,
+      "volume": 59423100,
+      "ema5": 675.87,
+      "ema20": 770.96
+    },
+    {
+      "date": "2026-11-23",
+      "open": 690.58,
+      "high": 720.55,
+      "low": 666.53,
+      "close": 707.56,
+      "volume": 49973900,
+      "ema5": 686.44,
+      "ema20": 764.92
+    },
+    {
+      "date": "2026-11-24",
+      "open": 669.26,
+      "high": 671.94,
+      "low": 622.1,
+      "close": 629.67,
+      "volume": 39141400,
+      "ema5": 667.51,
+      "ema20": 752.04
+    },
+    {
+      "date": "2026-11-25",
+      "open": 574.85,
+      "high": 604.83,
+      "low": 548.02,
+      "close": 601.13,
+      "volume": 52988400,
+      "ema5": 645.39,
+      "ema20": 737.66
+    },
+    {
+      "date": "2026-11-27",
+      "open": 630.01,
+      "high": 654.31,
+      "low": 607.15,
+      "close": 646.82,
+      "volume": 26904900,
+      "ema5": 645.86,
+      "ema20": 729.01
+    },
+    {
+      "date": "2026-11-30",
+      "open": 674.62,
+      "high": 703.36,
+      "low": 669.71,
+      "close": 690.32,
+      "volume": 41741800,
+      "ema5": 660.68,
+      "ema20": 725.33
+    },
+    {
+      "date": "2026-12-01",
+      "open": 707.44,
+      "high": 738.15,
+      "low": 686.5,
+      "close": 731.44,
+      "volume": 37034600,
+      "ema5": 684.27,
+      "ema20": 725.91
+    },
+    {
+      "date": "2026-12-02",
+      "open": 713.41,
+      "high": 759.57,
+      "low": 712.79,
+      "close": 719.37,
+      "volume": 32932700,
+      "ema5": 695.97,
+      "ema20": 725.29
+    },
+    {
+      "date": "2026-12-03",
+      "open": 738.32,
+      "high": 774.65,
+      "low": 735.86,
+      "close": 760.95,
+      "volume": 34951600,
+      "ema5": 717.63,
+      "ema20": 728.68
+    },
+    {
+      "date": "2026-12-04",
+      "open": 719.36,
+      "high": 743.28,
+      "low": 705.47,
+      "close": 726.94,
+      "volume": 36436000,
+      "ema5": 720.73,
+      "ema20": 728.52
+    },
+    {
+      "date": "2026-12-07",
+      "open": 682.0,
+      "high": 682.0,
+      "low": 653.75,
+      "close": 677.99,
+      "volume": 31010300,
+      "ema5": 706.48,
+      "ema20": 723.7
+    },
+    {
+      "date": "2026-12-08",
+      "open": 682.18,
+      "high": 688.42,
+      "low": 658.22,
+      "close": 665.02,
+      "volume": 25325500,
+      "ema5": 692.66,
+      "ema20": 718.12
+    },
+    {
+      "date": "2026-12-09",
+      "open": 664.52,
+      "high": 739.61,
+      "low": 663.88,
+      "close": 738.93,
+      "volume": 50280700,
+      "ema5": 708.09,
+      "ema20": 720.1
+    },
+    {
+      "date": "2026-12-10",
+      "open": 725.47,
+      "high": 776.58,
+      "low": 704.86,
+      "close": 709.63,
+      "volume": 46810900,
+      "ema5": 708.6,
+      "ema20": 719.1
+    },
+    {
+      "date": "2026-12-11",
+      "open": 727.64,
+      "high": 764.27,
+      "low": 719.42,
+      "close": 756.6,
+      "volume": 43519000,
+      "ema5": 724.6,
+      "ema20": 722.67
+    },
+    {
+      "date": "2026-12-14",
+      "open": 765.11,
+      "high": 806.18,
+      "low": 738.12,
+      "close": 739.5,
+      "volume": 42058300,
+      "ema5": 729.57,
+      "ema20": 724.28
+    },
+    {
+      "date": "2026-12-15",
+      "open": 757.25,
+      "high": 776.44,
+      "low": 741.85,
+      "close": 743.11,
+      "volume": 42411300,
+      "ema5": 734.08,
+      "ema20": 726.07
+    },
+    {
+      "date": "2026-12-16",
+      "open": 788.28,
+      "high": 810.95,
+      "low": 777.55,
+      "close": 801.63,
+      "volume": 43392100,
+      "ema5": 756.6,
+      "ema20": 733.27
+    },
+    {
+      "date": "2026-12-17",
+      "open": 816.49,
+      "high": 876.83,
+      "low": 811.51,
+      "close": 859.64,
+      "volume": 52451600,
+      "ema5": 790.95,
+      "ema20": 745.3
+    },
+    {
+      "date": "2026-12-18",
+      "open": 797.72,
+      "high": 812.58,
+      "low": 764.23,
+      "close": 806.21,
+      "volume": 70158600,
+      "ema5": 796.03,
+      "ema20": 751.1
+    },
+    {
+      "date": "2026-12-21",
+      "open": 803.33,
+      "high": 807.61,
+      "low": 781.51,
+      "close": 799.84,
+      "volume": 29984200,
+      "ema5": 797.3,
+      "ema20": 755.74
+    },
+    {
+      "date": "2026-12-22",
+      "open": 758.13,
+      "high": 777.25,
+      "low": 747.7,
+      "close": 773.77,
+      "volume": 29367900,
+      "ema5": 789.46,
+      "ema20": 757.46
+    },
+    {
+      "date": "2026-12-23",
+      "open": 760.82,
+      "high": 778.5,
+      "low": 755.35,
+      "close": 770.88,
+      "volume": 23589100,
+      "ema5": 783.26,
+      "ema20": 758.74
+    },
+    {
+      "date": "2026-12-24",
+      "open": 764.87,
+      "high": 783.2,
+      "low": 755.13,
+      "close": 760.04,
+      "volume": 15601300,
+      "ema5": 775.52,
+      "ema20": 758.86
+    },
+    {
+      "date": "2026-12-28",
+      "open": 725.78,
+      "high": 752.88,
+      "low": 725.32,
+      "close": 746.26,
+      "volume": 24320000,
+      "ema5": 765.77,
+      "ema20": 757.66
+    },
+    {
+      "date": "2026-12-29",
+      "open": 739.08,
+      "high": 746.87,
+      "low": 708.87,
+      "close": 712.35,
+      "volume": 28843500,
+      "ema5": 747.96,
+      "ema20": 753.35
+    },
+    {
+      "date": "2026-12-30",
+      "open": 716.28,
+      "high": 720.25,
+      "low": 694.16,
+      "close": 698.22,
+      "volume": 25215400,
+      "ema5": 731.38,
+      "ema20": 748.1
+    },
+    {
+      "date": "2026-12-31",
+      "open": 685.67,
+      "high": 698.0,
+      "low": 672.47,
+      "close": 680.03,
+      "volume": 26664600,
+      "ema5": 714.26,
+      "ema20": 741.61
+    }
+  ],
+  "name": "Micron Technology Inc.",
+  "category": "Pure Memory & Storage",
+  "role": "US pure-play DRAM, NAND and HBM memory leader",
+  "technicals": {
+    "rvol_20d": 0.74,
+    "crr": 0.3,
+    "bb_width": 0.261,
+    "ema5": 714.26,
+    "ema20": 741.61,
+    "volume": 26664600,
+    "vol_sma20": 36119595,
+    "high": 698.0,
+    "low": 672.47,
+    "open": 685.67
+  }
+}
